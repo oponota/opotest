@@ -101,8 +101,10 @@ Google está activado en Supabase.
 2. APIs & Services > OAuth consent screen (Google Auth Platform > Branding):
       Tipo: External. Nombre de la app: OpoNota.
       Email de soporte: oponota.contacto@gmail.com.
-      Logotipo: assets/marca/oponota-icono-1024.png (opcional).
-      Dominios autorizados: pages.dev y supabase.co
+      Logotipo: NO lo pongas (con logotipo Google exige una verificación
+      que tarda días; sin él, con solo email/profile/openid, no hace falta).
+      Dominios autorizados: oponota.pages.dev (pages.dev a secas no lo
+      acepta, es un dominio público) y supabase.co
       Enlace a la política de privacidad: https://oponota.pages.dev/privacidad.html
       Permisos (scopes): solo email, profile y openid.
    Después, en Audience, pulsa "Publish app" para que pueda entrar cualquiera
