@@ -1,5 +1,188 @@
--- Banco de preguntas, parte 8 de 21. Ejecútalo en Supabase → SQL Editor DESPUÉS de 1-configuracion.sql y 8-oposiciones.sql.
+-- Banco de preguntas, parte 8 de 24. Ejecútalo en Supabase → SQL Editor DESPUÉS de 1-configuracion.sql y 8-oposiciones.sql.
 insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,articulo,explicacion,examen) values
+('aux-age:29-3f6321aa0d','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Atención al público | 36 | 20 | 15 | 25
+Excel avanzado | 20 | 12 | 6 | 40
+Protección de datos | 28 | 28 | 21 | 30
+Contratación pública | 20 | 16 | 12 | 15
+Inglés | 48 | 44 | 22 | 40
+¿Qué porcentaje de los inscritos aprobó Contratación pública?','["75 %", "50 %", "100 %", "60 %"]'::jsonb,0,'Psicotécnicos','12 / 16 × 100 = 75 %.',null),
+('aux-age:29-7015ddda9b','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Atención al público | 36 | 20 | 15 | 25
+Excel avanzado | 20 | 12 | 6 | 40
+Protección de datos | 28 | 28 | 21 | 30
+Contratación pública | 20 | 16 | 12 | 15
+Inglés | 48 | 44 | 22 | 40
+¿Cuál es la media de inscritos por curso?','["29", "22", "24", "26"]'::jsonb,2,'Psicotécnicos','(20 + 12 + 28 + 16 + 44) / 5 = 120 / 5 = 24.',null),
+('aux-age:29-00813db643','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Atención al público | 36 | 20 | 15 | 25
+Excel avanzado | 20 | 12 | 6 | 40
+Protección de datos | 28 | 28 | 21 | 30
+Contratación pública | 20 | 16 | 12 | 15
+Inglés | 48 | 44 | 22 | 40
+¿Cuántas plazas quedaron libres en total?','["32", "37", "27", "42"]'::jsonb,0,'Psicotécnicos','Plazas menos inscritos en cada curso: 16 + 8 + 0 + 4 + 4 = 32.',null),
+('aux-age:29-a9956e4003','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Atención al público | 36 | 20 | 15 | 25
+Excel avanzado | 20 | 12 | 6 | 40
+Protección de datos | 28 | 28 | 21 | 30
+Contratación pública | 20 | 16 | 12 | 15
+Inglés | 48 | 44 | 22 | 40
+¿Qué curso tiene el mayor porcentaje de plazas ocupadas?','["Inglés", "Contratación pública", "Protección de datos", "Atención al público"]'::jsonb,2,'Psicotécnicos','Inscritos / plazas: Atención al público, 56 %; Excel avanzado, 60 %; Protección de datos, 100 %; Contratación pública, 80 %; Inglés, 92 %.',null),
+('aux-age:29-fe1d0cfe9f','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Atención al público | 36 | 20 | 15 | 25
+Excel avanzado | 20 | 12 | 6 | 40
+Protección de datos | 28 | 28 | 21 | 30
+Contratación pública | 20 | 16 | 12 | 15
+Inglés | 48 | 44 | 22 | 40
+Si cada aprobado de Inglés recibe un certificado con las horas del curso, ¿cuántas horas de formación certifica ese curso en total?','["840", "920", "1.760", "880"]'::jsonb,3,'Psicotécnicos','22 aprobados × 40 horas = 880 horas.',null),
+('aux-age:29-56751b9240','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Atención al público | 36 | 20 | 15 | 25
+Excel avanzado | 20 | 12 | 6 | 40
+Protección de datos | 28 | 28 | 21 | 30
+Contratación pública | 20 | 16 | 12 | 15
+Inglés | 48 | 44 | 22 | 40
+¿En qué curso hubo más inscritos sin aprobar?','["Inglés", "Contratación pública", "Protección de datos", "Atención al público"]'::jsonb,0,'Psicotécnicos','Inscritos menos aprobados: Atención al público, 5; Excel avanzado, 6; Protección de datos, 7; Contratación pública, 4; Inglés, 22.',null),
+('aux-age:29-3e2e37ee1b','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Igualdad | 24 | 20 | 15 | 15
+Atención al público | 48 | 32 | 24 | 15
+Excel avanzado | 32 | 20 | 15 | 30
+Prevención de riesgos | 28 | 20 | 15 | 30
+Protección de datos | 48 | 48 | 36 | 15
+¿Qué porcentaje de los inscritos aprobó Atención al público?','["100 %", "75 %", "50 %", "65 %"]'::jsonb,1,'Psicotécnicos','24 / 32 × 100 = 75 %.',null),
+('aux-age:29-6908b3929a','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Igualdad | 24 | 20 | 15 | 15
+Atención al público | 48 | 32 | 24 | 15
+Excel avanzado | 32 | 20 | 15 | 30
+Prevención de riesgos | 28 | 20 | 15 | 30
+Protección de datos | 48 | 48 | 36 | 15
+¿Cuál es la media de inscritos por curso?','["28", "26", "33", "30"]'::jsonb,0,'Psicotécnicos','(20 + 32 + 20 + 20 + 48) / 5 = 140 / 5 = 28.',null),
+('aux-age:29-2e010c81ce','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Igualdad | 24 | 20 | 15 | 15
+Atención al público | 48 | 32 | 24 | 15
+Excel avanzado | 32 | 20 | 15 | 30
+Prevención de riesgos | 28 | 20 | 15 | 30
+Protección de datos | 48 | 48 | 36 | 15
+¿Cuántas plazas quedaron libres en total?','["45", "35", "50", "40"]'::jsonb,3,'Psicotécnicos','Plazas menos inscritos en cada curso: 4 + 16 + 12 + 8 + 0 = 40.',null),
+('aux-age:29-c7a29aaab0','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Igualdad | 24 | 20 | 15 | 15
+Atención al público | 48 | 32 | 24 | 15
+Excel avanzado | 32 | 20 | 15 | 30
+Prevención de riesgos | 28 | 20 | 15 | 30
+Protección de datos | 48 | 48 | 36 | 15
+¿Qué curso tiene el mayor porcentaje de plazas ocupadas?','["Protección de datos", "Igualdad", "Atención al público", "Prevención de riesgos"]'::jsonb,0,'Psicotécnicos','Inscritos / plazas: Igualdad, 83 %; Atención al público, 67 %; Excel avanzado, 62 %; Prevención de riesgos, 71 %; Protección de datos, 100 %.',null),
+('aux-age:29-35b094c796','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Igualdad | 24 | 20 | 15 | 15
+Atención al público | 48 | 32 | 24 | 15
+Excel avanzado | 32 | 20 | 15 | 30
+Prevención de riesgos | 28 | 20 | 15 | 30
+Protección de datos | 48 | 48 | 36 | 15
+Si cada aprobado de Protección de datos recibe un certificado con las horas del curso, ¿cuántas horas de formación certifica ese curso en total?','["720", "525", "540", "555"]'::jsonb,2,'Psicotécnicos','36 aprobados × 15 horas = 540 horas.',null),
+('aux-age:29-729378beb5','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Igualdad | 24 | 20 | 15 | 15
+Atención al público | 48 | 32 | 24 | 15
+Excel avanzado | 32 | 20 | 15 | 30
+Prevención de riesgos | 28 | 20 | 15 | 30
+Protección de datos | 48 | 48 | 36 | 15
+¿En qué curso hubo más inscritos sin aprobar?','["Igualdad", "Prevención de riesgos", "Excel avanzado", "Protección de datos"]'::jsonb,3,'Psicotécnicos','Inscritos menos aprobados: Igualdad, 5; Atención al público, 8; Excel avanzado, 5; Prevención de riesgos, 5; Protección de datos, 12.',null),
+('aux-age:29-75bcf9ddd9','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Protección de datos | 48 | 24 | 18 | 40
+Administración electrónica | 32 | 24 | 6 | 10
+Atención al público | 48 | 28 | 14 | 20
+Prevención de riesgos | 24 | 16 | 8 | 30
+Igualdad | 32 | 28 | 21 | 15
+¿Qué porcentaje de los inscritos aprobó Atención al público?','["25 %", "29 %", "75 %", "50 %"]'::jsonb,3,'Psicotécnicos','14 / 28 × 100 = 50 %.',null),
+('aux-age:29-6a1bb88cce','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Protección de datos | 48 | 24 | 18 | 40
+Administración electrónica | 32 | 24 | 6 | 10
+Atención al público | 48 | 28 | 14 | 20
+Prevención de riesgos | 24 | 16 | 8 | 30
+Igualdad | 32 | 28 | 21 | 15
+¿Cuál es la media de inscritos por curso?','["24", "29", "26", "22"]'::jsonb,0,'Psicotécnicos','(24 + 24 + 28 + 16 + 28) / 5 = 120 / 5 = 24.',null),
+('aux-age:29-b6dc091617','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Protección de datos | 48 | 24 | 18 | 40
+Administración electrónica | 32 | 24 | 6 | 10
+Atención al público | 48 | 28 | 14 | 20
+Prevención de riesgos | 24 | 16 | 8 | 30
+Igualdad | 32 | 28 | 21 | 15
+¿Cuántas plazas quedaron libres en total?','["59", "69", "74", "64"]'::jsonb,3,'Psicotécnicos','Plazas menos inscritos en cada curso: 24 + 8 + 20 + 8 + 4 = 64.',null),
+('aux-age:29-32e7c89803','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Protección de datos | 48 | 24 | 18 | 40
+Administración electrónica | 32 | 24 | 6 | 10
+Atención al público | 48 | 28 | 14 | 20
+Prevención de riesgos | 24 | 16 | 8 | 30
+Igualdad | 32 | 28 | 21 | 15
+¿Qué curso tiene el mayor porcentaje de plazas ocupadas?','["Protección de datos", "Administración electrónica", "Igualdad", "Prevención de riesgos"]'::jsonb,2,'Psicotécnicos','Inscritos / plazas: Protección de datos, 50 %; Administración electrónica, 75 %; Atención al público, 58 %; Prevención de riesgos, 67 %; Igualdad, 88 %.',null),
+('aux-age:29-17a35db1c5','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Protección de datos | 48 | 24 | 18 | 40
+Administración electrónica | 32 | 24 | 6 | 10
+Atención al público | 48 | 28 | 14 | 20
+Prevención de riesgos | 24 | 16 | 8 | 30
+Igualdad | 32 | 28 | 21 | 15
+Si cada aprobado de Atención al público recibe un certificado con las horas del curso, ¿cuántas horas de formación certifica ese curso en total?','["280", "560", "260", "300"]'::jsonb,0,'Psicotécnicos','14 aprobados × 20 horas = 280 horas.',null),
+('aux-age:29-434c90096c','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Protección de datos | 48 | 24 | 18 | 40
+Administración electrónica | 32 | 24 | 6 | 10
+Atención al público | 48 | 28 | 14 | 20
+Prevención de riesgos | 24 | 16 | 8 | 30
+Igualdad | 32 | 28 | 21 | 15
+¿En qué curso hubo más inscritos sin aprobar?','["Administración electrónica", "Igualdad", "Atención al público", "Prevención de riesgos"]'::jsonb,0,'Psicotécnicos','Inscritos menos aprobados: Protección de datos, 6; Administración electrónica, 18; Atención al público, 14; Prevención de riesgos, 8; Igualdad, 7.',null),
+('aux-age:29-ccda8a3236','aux-age',29,'En un registro, cada documento recibe una clave con la letra del tipo, el número de la unidad y las dos últimas cifras del año (por ejemplo, I1-25 es un documento de tipo informe de Educación de 2025).
+Tipo | Letra
+Informe | I
+Factura | F
+Contrato | C
+Queja | Q
+Números de las unidades:
+Unidad | Número
+Educación | 1
+Hacienda | 5
+Personal | 2
+Vivienda | 9
+¿Qué clave lleva una factura de Vivienda de 2023?','["C9-23", "F9-24", "F9-23", "F1-23"]'::jsonb,2,'Psicotécnicos','Factura = F; Vivienda = 9; año 2023 → F9-23.',null),
+('aux-age:29-86e8777e38','aux-age',29,'En un registro, cada documento recibe una clave con la letra del tipo, el número de la unidad y las dos últimas cifras del año (por ejemplo, I1-25 es un documento de tipo informe de Educación de 2025).
+Tipo | Letra
+Informe | I
+Factura | F
+Contrato | C
+Queja | Q
+Números de las unidades:
+Unidad | Número
+Educación | 1
+Hacienda | 5
+Personal | 2
+Vivienda | 9
+¿A qué documento corresponde la clave Q5-25?','["Queja de Personal de 2025", "Informe de Hacienda de 2025", "Queja de Hacienda de 2024", "Queja de Hacienda de 2025"]'::jsonb,3,'Psicotécnicos','Q = queja; 5 = Hacienda; 25 = 2025.',null),
+('aux-age:29-1789140256','aux-age',29,'En un registro, cada documento recibe una clave con la letra del tipo, el número de la unidad y las dos últimas cifras del año (por ejemplo, I1-25 es un documento de tipo informe de Educación de 2025).
+Tipo | Letra
+Informe | I
+Factura | F
+Contrato | C
+Queja | Q
+Números de las unidades:
+Unidad | Número
+Educación | 1
+Hacienda | 5
+Personal | 2
+Vivienda | 9
+¿Qué clave lleva un contrato de Personal de 2024?','["C2-25", "Q2-24", "C9-24", "C2-24"]'::jsonb,3,'Psicotécnicos','Contrato = C; Personal = 2; año 2024 → C2-24.',null),
 ('aux-age:29-a3c005770e','aux-age',29,'En un registro, cada documento recibe una clave con la letra del tipo, el número de la unidad y las dos últimas cifras del año (por ejemplo, I1-25 es un documento de tipo informe de Educación de 2025).
 Tipo | Letra
 Informe | I
@@ -464,7 +647,9 @@ Según la clave, ¿qué cadena corresponde a las letras LSLL?','["0010 1011 0010
 ('adm-cm:1-00c1237ea5','adm-cm',1,'Según el art. 15 de la Constitución, la pena de muerte:','["Queda abolida, salvo lo que dispongan las leyes penales militares para tiempos de guerra", "Queda abolida, salvo para los delitos de terrorismo que determine una ley orgánica", "Queda abolida en todo caso, sin ninguna excepción en el texto constitucional", "Queda abolida, salvo lo que dispongan las leyes penales militares en estado de sitio"]'::jsonb,0,'Art. 15 CE','Queda abolida la pena de muerte, salvo lo que puedan disponer las leyes penales militares para tiempos de guerra.',null),
 ('adm-cm:1-8cb4301aa3','adm-cm',1,'¿Cuánto puede durar como máximo la detención preventiva antes de poner al detenido en libertad o a disposición judicial?','["24 horas", "72 horas", "48 horas", "5 días"]'::jsonb,1,'Art. 17.2 CE','La detención preventiva no puede durar más de lo estrictamente necesario y, como máximo, 72 horas.',null),
 ('adm-cm:1-57a3c8ce85','adm-cm',1,'¿Qué procedimiento regula la ley para la inmediata puesta a disposición judicial de toda persona detenida ilegalmente?','["El recurso de amparo", "El recurso de inconstitucionalidad", "El habeas corpus", "La cuestión prejudicial"]'::jsonb,2,'Art. 17.4 CE','La ley regula el procedimiento de habeas corpus.',null),
-('adm-cm:1-d958c4d2e9','adm-cm',1,'¿En qué casos se puede entrar en un domicilio según la Constitución?','["Con consentimiento del titular, resolución judicial o autorización de la autoridad gubernativa", "Solo con resolución judicial o en caso de flagrante delito", "Con consentimiento del titular o resolución judicial, pero nunca sin ellos", "Con consentimiento del titular, resolución judicial o en caso de flagrante delito"]'::jsonb,3,'Art. 18.2 CE','Ninguna entrada o registro sin consentimiento del titular o resolución judicial, salvo flagrante delito.',null),
+('adm-cm:1-d958c4d2e9','adm-cm',1,'¿En qué casos se puede entrar en un domicilio según la Constitución?','["Con consentimiento del titular, resolución judicial o autorización de la autoridad gubernativa", "Solo con resolución judicial o en caso de flagrante delito", "Con consentimiento del titular o resolución judicial, pero nunca sin ellos", "Con consentimiento del titular, resolución judicial o en caso de flagrante delito"]'::jsonb,3,'Art. 18.2 CE','Ninguna entrada o registro sin consentimiento del titular o resolución judicial, salvo flagrante delito.',null)
+on conflict (id) do update set oposicion=excluded.oposicion,tema=excluded.tema,pregunta=excluded.pregunta,opciones=excluded.opciones,correcta=excluded.correcta,articulo=excluded.articulo,explicacion=excluded.explicacion,examen=excluded.examen;
+insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,articulo,explicacion,examen) values
 ('adm-cm:1-028c2e8135','adm-cm',1,'El secuestro de publicaciones y otros medios de información solo puede acordarse:','["En virtud de resolución judicial", "Por orden del Ministerio del Interior", "Por acuerdo del Consejo de Ministros", "Por la autoridad gubernativa en casos urgentes"]'::jsonb,0,'Art. 20.5 CE','Solo podrá acordarse el secuestro en virtud de resolución judicial.',null),
 ('adm-cm:1-411d51fe2b','adm-cm',1,'Para reuniones en lugares de tránsito público y manifestaciones se exige:','["Autorización previa de la autoridad", "Comunicación previa a la autoridad", "Autorización judicial", "Nada: son totalmente libres"]'::jsonb,1,'Art. 21.2 CE','Se da comunicación previa a la autoridad, que solo puede prohibirlas por razones fundadas de alteración del orden público.',null),
 ('adm-cm:1-842e043691','adm-cm',1,'¿Qué asociaciones prohíbe expresamente la Constitución?','["Las secretas y las que persigan fines políticos", "Las no inscritas en el registro y las de carácter paramilitar", "Las secretas y las de carácter paramilitar", "Las de carácter paramilitar y las formadas solo por extranjeros"]'::jsonb,2,'Art. 22.5 CE','Se prohíben las asociaciones secretas y las de carácter paramilitar.',null),
@@ -485,9 +670,7 @@ Según la clave, ¿qué cadena corresponde a las letras LSLL?','["0010 1011 0010
 ('adm-cm:1-d64bacfa99','adm-cm',1,'Según el art. 17.1, toda persona tiene derecho a:','["Una vivienda en propiedad", "La asistencia jurídica gratuita en cualquier caso", "La libertad y a la seguridad", "Un trabajo remunerado"]'::jsonb,2,'Art. 17.1 CE','Toda persona tiene derecho a la libertad y a la seguridad.',null),
 ('adm-cm:1-e36511ea71','adm-cm',1,'Según el art. 31.2, la programación y ejecución del gasto público responden a los criterios de:','["Rentabilidad y beneficio", "Discrecionalidad política", "Prioridad territorial", "Eficiencia y economía"]'::jsonb,3,'Art. 31.2 CE','El gasto público realizará una asignación equitativa de los recursos públicos, y su programación y ejecución responderán a los criterios de eficiencia y economía.',null),
 ('adm-cm:1-856c208ab7','adm-cm',1,'Según el art. 18.4, la ley limitará el uso de:','["El derecho de reunión y manifestación", "Los medios de comunicación social de titularidad pública", "La informática, para garantizar el honor y la intimidad", "Las armas de fuego, para garantizar la seguridad ciudadana"]'::jsonb,2,'Art. 18.4 CE','La ley limitará el uso de la informática para garantizar el honor y la intimidad personal y familiar.',null),
-('adm-cm:1-bf0c4b3778','adm-cm',1,'El ejercicio de la libertad de expresión e información:','["Requiere autorización previa en los medios de titularidad pública", "No puede restringirse mediante ningún tipo de censura previa", "Puede someterse a censura previa en estados de alarma, excepción y sitio, por ley orgánica", "Solo se ejerce por periodistas"]'::jsonb,1,'Art. 20.2 CE','El ejercicio de estos derechos no puede restringirse mediante ningún tipo de censura previa.',null)
-on conflict (id) do update set oposicion=excluded.oposicion,tema=excluded.tema,pregunta=excluded.pregunta,opciones=excluded.opciones,correcta=excluded.correcta,articulo=excluded.articulo,explicacion=excluded.explicacion,examen=excluded.examen;
-insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,articulo,explicacion,examen) values
+('adm-cm:1-bf0c4b3778','adm-cm',1,'El ejercicio de la libertad de expresión e información:','["Requiere autorización previa en los medios de titularidad pública", "No puede restringirse mediante ningún tipo de censura previa", "Puede someterse a censura previa en estados de alarma, excepción y sitio, por ley orgánica", "Solo se ejerce por periodistas"]'::jsonb,1,'Art. 20.2 CE','El ejercicio de estos derechos no puede restringirse mediante ningún tipo de censura previa.',null),
 ('adm-cm:1-24ba763e72','adm-cm',1,'El secreto de las comunicaciones puede levantarse:','["Por decisión del Gobierno", "Mediante resolución judicial", "Por orden policial", "Nunca en ningún caso"]'::jsonb,1,'Art. 18.3 CE','Se garantiza el secreto de las comunicaciones, salvo resolución judicial.',null),
 ('adm-cm:1-04b7634ba8','adm-cm',1,'Las demás lenguas españolas distintas del castellano:','["Solo son oficiales en el ámbito educativo de cada Comunidad Autónoma", "Son también oficiales en las respectivas Comunidades Autónomas de acuerdo con sus Estatutos", "Son oficiales en todo el territorio nacional, junto al castellano", "Son oficiales en las respectivas Comunidades Autónomas, pero solo cuando lo establezca una ley orgánica estatal"]'::jsonb,1,'Art. 3.2 CE','Son oficiales en sus Comunidades Autónomas de acuerdo con sus Estatutos.',null),
 ('adm-cm:1-506b8ac6e1','adm-cm',1,'Mediante ley podrán regularse los deberes de los ciudadanos en los casos de:','["Cambio de Gobierno o estado de alarma", "Grave riesgo, catástrofe o calamidad pública", "Huelga general", "Crisis económica grave declarada por el Gobierno"]'::jsonb,1,'Art. 30.4 CE','Podrán regularse los deberes de los ciudadanos en los casos de grave riesgo, catástrofe o calamidad pública.',null),
@@ -616,7 +799,9 @@ insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,artic
 ('adm-cm:2-42f7afcbef','adm-cm',2,'Para adoptar acuerdos, las Cámaras deben estar reunidas reglamentariamente y con asistencia de:','["La mayoría de sus miembros", "Cualquier número de miembros", "Dos tercios de sus miembros", "Un tercio de sus miembros"]'::jsonb,0,'Art. 79.1 CE','Los acuerdos se aprueban, en general, por mayoría de los miembros presentes (art. 79.2).',null),
 ('adm-cm:2-ac6d05454d','adm-cm',2,'Según el art. 79.3 CE, el voto de Senadores y Diputados:','["Es personal, pero puede delegarse en otro miembro del mismo grupo", "Es personal, pero el portavoz puede emitirlo por todo el grupo", "Es indelegable, salvo enfermedad acreditada ante la Mesa", "Es personal e indelegable"]'::jsonb,3,'Art. 79.3 CE','Así lo dispone el art. 79.3 CE.',null),
 ('adm-cm:2-2649ce91d5','adm-cm',2,'Las sesiones plenarias de las Cámaras serán públicas:','["Salvo acuerdo en contrario de cada Cámara por mayoría absoluta o con arreglo al Reglamento", "Salvo acuerdo en contrario de la Mesa de cada Cámara", "En todo caso, sin excepción", "Salvo que lo solicite el Gobierno por razones de seguridad nacional, aunque no lo acuerde la Cámara"]'::jsonb,0,'Art. 80 CE','Así lo dispone el art. 80 CE.',null),
-('adm-cm:2-a899c2ae85','adm-cm',2,'¿Quién tiene la iniciativa legislativa según el art. 87.1 CE?','["El Gobierno y el Congreso, pero no el Senado", "El Gobierno, el Congreso, el Senado y el Consejo General del Poder Judicial", "El Congreso y el Senado, y el Gobierno solo en materia presupuestaria", "El Gobierno, el Congreso y el Senado"]'::jsonb,3,'Art. 87.1 CE','Las Asambleas de las CCAA pueden solicitar al Gobierno la adopción de un proyecto o remitir a la Mesa del Congreso una proposición (art. 87.2), y existe la iniciativa popular (art. 87.3).',null),
+('adm-cm:2-a899c2ae85','adm-cm',2,'¿Quién tiene la iniciativa legislativa según el art. 87.1 CE?','["El Gobierno y el Congreso, pero no el Senado", "El Gobierno, el Congreso, el Senado y el Consejo General del Poder Judicial", "El Congreso y el Senado, y el Gobierno solo en materia presupuestaria", "El Gobierno, el Congreso y el Senado"]'::jsonb,3,'Art. 87.1 CE','Las Asambleas de las CCAA pueden solicitar al Gobierno la adopción de un proyecto o remitir a la Mesa del Congreso una proposición (art. 87.2), y existe la iniciativa popular (art. 87.3).',null)
+on conflict (id) do update set oposicion=excluded.oposicion,tema=excluded.tema,pregunta=excluded.pregunta,opciones=excluded.opciones,correcta=excluded.correcta,articulo=excluded.articulo,explicacion=excluded.explicacion,examen=excluded.examen;
+insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,articulo,explicacion,examen) values
 ('adm-cm:2-5815a98c03','adm-cm',2,'¿Cuántas firmas acreditadas exige como mínimo la iniciativa legislativa popular?','["100.000", "1.000.000", "250.000", "500.000"]'::jsonb,3,'Art. 87.3 CE','No procede en materias propias de ley orgánica, tributarias, de carácter internacional ni en lo relativo a la prerrogativa de gracia.',null),
 ('adm-cm:2-1bafb22362','adm-cm',2,'Una Asamblea de Comunidad Autónoma que remite una proposición de ley a la Mesa del Congreso puede delegar su defensa ante esta Cámara en:','["Un máximo de tres miembros de la Asamblea", "Los Senadores designados por la Comunidad", "Un máximo de cinco miembros de la Asamblea", "El Presidente de la Comunidad Autónoma"]'::jsonb,0,'Art. 87.2 CE','Así lo dispone el art. 87.2 CE.',null),
 ('adm-cm:2-cdbfecbbb1','adm-cm',2,'¿En qué plazo puede el Senado oponer su veto o introducir enmiendas a un proyecto aprobado por el Congreso?','["Dos meses desde la aprobación en el Congreso, o un mes si el proyecto se declara urgente", "Dos meses desde el día de la recepción del texto, o veinte días naturales si el proyecto se declara urgente", "Un mes desde la recepción del texto, o diez días naturales si el proyecto se declara urgente", "Tres meses desde la recepción del texto, sin reducción por urgencia"]'::jsonb,1,'Art. 90.2 y 90.3 CE','El veto debe aprobarse por mayoría absoluta del Senado.',null),
@@ -637,9 +822,7 @@ insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,artic
 ('adm-cm:3-28a4c7bb3f','adm-cm',3,'Las sentencias del Tribunal Constitucional tienen el valor de cosa juzgada:','["A partir del día siguiente de su publicación, y no cabe recurso alguno contra ellas", "A partir de su notificación a las partes, y contra ellas cabe recurso de súplica ante el Pleno", "A partir de su publicación en el BOE con los votos particulares, pero cabe recurso ante el Tribunal Supremo", "A partir de los veinte días de su publicación, y no cabe recurso contra ellas"]'::jsonb,0,'Art. 164.1 CE','Se publican en el BOE con los votos particulares, si los hubiere.',null),
 ('adm-cm:3-a855a606c5','adm-cm',3,'¿Qué órgano NO puede proponer magistrados del Tribunal Constitucional?','["El Gobierno", "El Senado", "El Consejo General del Poder Judicial", "El Tribunal Supremo"]'::jsonb,3,'Art. 159.1 CE','Proponen el Congreso, el Senado, el Gobierno y el CGPJ.',null),
 ('adm-cm:3-ccf2a123c6','adm-cm',3,'Según el art. 117.1 CE, la justicia emana del pueblo y se administra:','["En nombre del pueblo español por Jueces, Magistrados y Fiscales integrantes del poder judicial", "En nombre del Rey por el Consejo General del Poder Judicial", "En nombre de las Cortes Generales por Jueces y Magistrados", "En nombre del Rey por Jueces y Magistrados integrantes del poder judicial"]'::jsonb,3,'Art. 117.1 CE','Los Jueces y Magistrados son independientes, inamovibles, responsables y están sometidos únicamente al imperio de la ley.',null),
-('adm-cm:3-a26059838c','adm-cm',3,'¿Cuál de estas notas NO atribuye el art. 117.1 CE a los Jueces y Magistrados?','["Responsabilidad", "Inamovilidad", "Independencia", "Jerarquía"]'::jsonb,3,'Art. 117.1 CE','Son independientes, inamovibles, responsables y sometidos únicamente al imperio de la ley. La dependencia jerárquica es un principio del Ministerio Fiscal (art. 124.2).',null)
-on conflict (id) do update set oposicion=excluded.oposicion,tema=excluded.tema,pregunta=excluded.pregunta,opciones=excluded.opciones,correcta=excluded.correcta,articulo=excluded.articulo,explicacion=excluded.explicacion,examen=excluded.examen;
-insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,articulo,explicacion,examen) values
+('adm-cm:3-a26059838c','adm-cm',3,'¿Cuál de estas notas NO atribuye el art. 117.1 CE a los Jueces y Magistrados?','["Responsabilidad", "Inamovilidad", "Independencia", "Jerarquía"]'::jsonb,3,'Art. 117.1 CE','Son independientes, inamovibles, responsables y sometidos únicamente al imperio de la ley. La dependencia jerárquica es un principio del Ministerio Fiscal (art. 124.2).',null),
 ('adm-cm:3-9aacfeb794','adm-cm',3,'Los Jueces y Magistrados no podrán ser separados, suspendidos, trasladados ni jubilados:','["En ningún caso antes de cumplir la edad de jubilación forzosa", "Sino por alguna de las causas y con las garantías previstas en la ley", "Sino por sentencia firme de la Sala de lo Penal del Tribunal Supremo, a instancia del Ministerio Fiscal", "Sino por acuerdo del Ministerio de Justicia, oído el interesado"]'::jsonb,1,'Art. 117.2 CE','Es la garantía de inamovilidad.',null),
 ('adm-cm:3-b1190fe5a7','adm-cm',3,'El ejercicio de la potestad jurisdiccional, juzgando y haciendo ejecutar lo juzgado, corresponde:','["A los Juzgados y Tribunales y, en materia administrativa, a los órganos de la Administración", "A los Juzgados y Tribunales, salvo la ejecución, que corresponde al Gobierno", "Exclusivamente a los Juzgados y Tribunales determinados por las leyes", "Al Consejo General del Poder Judicial y a los Juzgados y Tribunales"]'::jsonb,2,'Art. 117.3 CE','Se ejerce en todo tipo de procesos, según las normas de competencia y procedimiento que las leyes establezcan.',null),
 ('adm-cm:3-e53aaab0d3','adm-cm',3,'Según el art. 117.6 CE, los Tribunales de excepción:','["Pueden crearse por ley orgánica", "Están prohibidos", "Solo pueden crearse durante el estado de sitio", "Dependen del Tribunal Supremo"]'::jsonb,1,'Art. 117.6 CE','La ley regula la jurisdicción militar en el ámbito estrictamente castrense y en los supuestos de estado de sitio (art. 117.5).',null),
@@ -763,29 +946,5 @@ insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,artic
 ('adm-cm:5-92a43ec271','adm-cm',5,'¿Qué fondo prevé el artículo 158.2 de la Constitución para corregir desequilibrios económicos interterritoriales?','["El Fondo de Suficiencia Global", "El Fondo de Compensación", "El Fondo de Garantía de Servicios Públicos Fundamentales", "El Fondo de Cohesión Territorial"]'::jsonb,1,'Art. 158.2 CE','Sus recursos se distribuyen por las Cortes Generales entre las Comunidades Autónomas y provincias.',null),
 ('adm-cm:5-ccacac6acf','adm-cm',5,'Según la Ley 7/1985, son elementos del municipio:','["El territorio, la población y la organización", "El término municipal, el padrón y el presupuesto", "El territorio, los vecinos y el Alcalde", "La población, el patrimonio y el Pleno"]'::jsonb,0,'Art. 11.2 LBRL','El municipio es la entidad local básica de la organización territorial del Estado.',null),
 ('adm-cm:5-808399455a','adm-cm',5,'La Junta de Gobierno Local existe:','["En los municipios de más de 5.000 habitantes y en los de menos si lo disponen su reglamento orgánico o el Pleno", "Solo en los municipios de más de 20.000 habitantes", "En todos los municipios, sea cual sea su población, como órgano de asistencia permanente al Alcalde en sus funciones", "Solo en los municipios de gran población, regulados en el título X de la Ley 7/1985, reguladora de las Bases del Régimen Local"]'::jsonb,0,'Art. 20.1 b) LBRL','El Alcalde, los Tenientes de Alcalde y el Pleno existen en todos los Ayuntamientos.',null),
-('adm-cm:5-2ed8abf22a','adm-cm',5,'¿Qué servicio deben prestar los municipios de más de 50.000 habitantes, además de los exigidos a los más pequeños?','["Transporte colectivo urbano de viajeros", "Biblioteca pública", "Instalaciones deportivas de uso público", "Alumbrado público"]'::jsonb,0,'Art. 26.1 d) LBRL','La biblioteca es obligatoria desde 5.000 habitantes, las instalaciones deportivas desde 20.000 y el alumbrado en todos.',null),
-('adm-cm:6-2b9be6cc02','adm-cm',6,'Según el Estatuto, el territorio de la Comunidad de Madrid:','["Comprende el de los municipios dentro de los límites de la provincia de Madrid", "Es el que fije en cada legislatura una ley aprobada por la Asamblea", "Coincide con el área metropolitana de la capital y sus municipios limítrofes", "Lo delimita el Gobierno de la Nación mediante real decreto"]'::jsonb,0,'Art. 2 EA','El territorio coincide con los límites de la provincia de Madrid.',null),
-('adm-cm:6-e7a0b99a77','adm-cm',6,'¿Cómo es la bandera de la Comunidad de Madrid?','["Roja con cinco estrellas blancas", "Roja carmesí con siete estrellas blancas", "Blanca con siete estrellas rojas", "Carmesí con siete estrellas doradas"]'::jsonb,1,'Art. 4.1 EA','La bandera es roja carmesí, con siete estrellas en blanco de cinco puntas.','nov. 2024 · 1.er ejercicio'),
-('adm-cm:6-196e7c1ca9','adm-cm',6,'¿Qué día es la fiesta de la Comunidad de Madrid según el Estatuto?','["El 15 de mayo", "El 12 de octubre", "El 2 de mayo", "El 9 de noviembre"]'::jsonb,2,'Art. 4.4 EA','Se declara fiesta de la Comunidad el 2 de mayo.',null),
-('adm-cm:6-5e043f2cf7','adm-cm',6,'El himno de la Comunidad de Madrid se establece:','["Por decreto del Gobierno", "Por acuerdo de la Mesa de la Asamblea", "En el propio texto del Estatuto", "Por ley de la Asamblea"]'::jsonb,3,'Art. 4.3 EA','La Comunidad tiene himno propio, establecido por ley de la Asamblea.',null),
-('adm-cm:6-cc8332eb8d','adm-cm',6,'¿Cuál es la capital de la Comunidad de Madrid y sede de sus instituciones?','["Madrid y Alcalá de Henares de forma compartida", "La villa de Madrid, aunque sus organismos pueden ubicarse en otros municipios", "La que fije la Asamblea en cada legislatura", "La villa de Madrid, donde deben estar obligatoriamente todos los organismos"]'::jsonb,1,'Art. 5 EA','La capital es la villa de Madrid, pero los organismos pueden establecerse en otros municipios de la Comunidad.',null),
-('adm-cm:6-f52ad3c8c3','adm-cm',6,'El régimen especial de la villa de Madrid como capital del Estado se regula por:','["Una ley de la Asamblea de Madrid", "Un decreto del Gobierno de la Comunidad", "Una ley votada en Cortes Generales", "El reglamento orgánico del Ayuntamiento"]'::jsonb,2,'Art. 6 EA','La villa de Madrid tiene un régimen especial regulado por ley votada en Cortes.',null),
-('adm-cm:6-5d838a76e1','adm-cm',6,'Las circunscripciones territoriales propias de la Comunidad se pueden crear:','["Por acuerdo de los plenos de los municipios limítrofes afectados", "Por decreto del Consejo de Gobierno, agrupando municipios limítrofes", "Por ley de las Cortes Generales, agrupando municipios limítrofes", "Por ley de la Asamblea, agrupando municipios limítrofes"]'::jsonb,3,'Art. 3.3 EA','La Asamblea puede establecer por ley circunscripciones territoriales propias agrupando municipios limítrofes.',null),
-('adm-cm:6-70eec72b49','adm-cm',6,'¿Cuáles son las instituciones de autogobierno de la Comunidad de Madrid?','["La Asamblea, el Gobierno y el Presidente", "La Asamblea, el Gobierno, el Presidente y el Tribunal Superior de Justicia", "La Asamblea y el Gobierno", "La Asamblea, el Gobierno y el Defensor del Pueblo"]'::jsonb,0,'Art. 8 EA','Los poderes se ejercen a través de la Asamblea, el Gobierno y el Presidente.',null),
-('adm-cm:6-6cd1bc7082','adm-cm',6,'¿Gozan de los derechos políticos de los madrileños los españoles residentes en el extranjero?','["No, porque los derechos políticos exigen vecindad administrativa en Madrid", "Sí, si nacieron en la Comunidad de Madrid, aunque nunca residieran en ella", "Sí, si su última vecindad administrativa fue en Madrid y lo acreditan en el Consulado", "Sí, si residieron en Madrid al menos cinco años antes de marchar al extranjero"]'::jsonb,2,'Art. 7.3 EA','Gozan de ellos si su última vecindad administrativa fue Madrid y lo acreditan en el Consulado de España correspondiente.',null),
-('adm-cm:6-b58c0ab532','adm-cm',6,'¿Cada cuántos años se elige la Asamblea de Madrid?','["Cinco años", "Tres años", "Seis años", "Cuatro años"]'::jsonb,3,'Art. 10.1 EA','La Asamblea se elige por cuatro años.',null),
-('adm-cm:6-8a20953188','adm-cm',6,'¿Cuántos diputados componen la Asamblea de Madrid?','["Uno por cada 50.000 habitantes o fracción superior a 25.000", "Uno por cada 40.000 habitantes o fracción superior a 20.000", "Un número fijo de 129", "Uno por cada 100.000 habitantes"]'::jsonb,0,'Art. 10.2 EA','El número depende de la población: uno por cada 50.000 habitantes o fracción superior a 25.000.','oct. 2026 · 1.er ejercicio'),
-('adm-cm:6-fa9a0cf8ea','adm-cm',6,'¿Cuál es la circunscripción electoral para las elecciones a la Asamblea?','["Cada municipio", "La provincia", "Cada partido judicial", "Cada comarca"]'::jsonb,1,'Art. 10.5 EA','La circunscripción electoral es la provincia.',null),
-('adm-cm:6-aa57815a72','adm-cm',6,'¿Qué porcentaje mínimo de votos necesita una lista para entrar en el reparto de escaños?','["El 3 % de los votos válidos emitidos", "El 5 % del censo electoral", "El 5 % de los votos válidos emitidos", "El 3 % del censo electoral"]'::jsonb,2,'Art. 10.6 EA','Solo entran en el reparto las listas con al menos el 5 % de los sufragios válidamente emitidos.','nov. 2024 · 1.er ejercicio'),
-('adm-cm:6-a856f67158','adm-cm',6,'¿Cuándo se celebran las elecciones a la Asamblea de Madrid?','["El primer domingo de junio", "El último domingo de mayo", "En la fecha que fije libremente el Presidente", "El cuarto domingo de mayo"]'::jsonb,3,'Art. 10.7 EA','Las elecciones se celebran el cuarto domingo de mayo.',null),
-('adm-cm:6-5c8bfd4c7c','adm-cm',6,'Respecto al mandato de los diputados de la Asamblea:','["Están sujetos al mandato imperativo de su partido", "No están sujetos a mandato imperativo", "Están sujetos al mandato de su Grupo Parlamentario", "Solo hay mandato imperativo en las votaciones de investidura"]'::jsonb,1,'Art. 10.3 EA','Los diputados no están ligados por mandato imperativo.',null),
-('adm-cm:6-7b7ed3b404','adm-cm',6,'¿Quiénes son electores y elegibles en las elecciones a la Asamblea?','["Los madrileños mayores de 18 años en pleno uso de sus derechos políticos", "Los madrileños mayores de 16 años", "Cualquier residente en la Comunidad, sea cual sea su nacionalidad", "Los madrileños mayores de 18 años con dos años de residencia"]'::jsonb,0,'Art. 10.8 EA','Son electores y elegibles los madrileños mayores de 18 años en pleno uso de sus derechos políticos.',null),
-('adm-cm:6-bd534d3019','adm-cm',6,'¿Qué mayoría se exige para aprobar el Reglamento de la Asamblea?','["Mayoría simple", "Tres quintos", "Mayoría absoluta", "Dos tercios"]'::jsonb,2,'Art. 12.1 EA','La aprobación y reforma del Reglamento requieren mayoría absoluta de los Diputados.',null),
-('adm-cm:6-e337b9cea4','adm-cm',6,'¿Cuáles son los periodos ordinarios de sesiones de la Asamblea?','["De septiembre a diciembre y de febrero a junio", "De septiembre a diciembre y de enero a junio", "De octubre a diciembre y de febrero a julio", "Un único periodo de septiembre a junio"]'::jsonb,0,'Art. 14.1 EA','Hay dos periodos ordinarios: de septiembre a diciembre y de febrero a junio.',null),
-('adm-cm:6-559740e8e1','adm-cm',6,'¿Qué órgano actúa entre los periodos de sesiones de la Asamblea?','["La Mesa", "La Junta de Portavoces", "El Gobierno", "La Diputación Permanente"]'::jsonb,3,'Art. 14.2 EA','Entre periodos de sesiones actúa la Diputación Permanente.',null),
-('adm-cm:6-3d10c01fb8','adm-cm',6,'Con carácter general, ¿cómo adopta sus acuerdos la Asamblea?','["Por mayoría absoluta de sus miembros, salvo que se exijan mayorías especiales", "Por mayoría de los miembros presentes, salvo que se exijan mayorías especiales", "Por mayoría de tres quintos, salvo que se exija una mayoría distinta", "Por mayoría de los miembros presentes, sin excepción alguna"]'::jsonb,1,'Art. 14.4 EA','Los acuerdos se adoptan por mayoría de los miembros presentes, salvo mayorías especiales.',null),
-('adm-cm:6-661fe9bfab','adm-cm',6,'Según el artículo 15, la iniciativa legislativa corresponde a:','["Los diputados, los Grupos Parlamentarios y la Mesa de la Asamblea", "El Gobierno y la Mesa de la Asamblea", "Los diputados, los Grupos Parlamentarios y el Gobierno", "El Presidente de la Comunidad y los Grupos Parlamentarios"]'::jsonb,2,'Art. 15.2 EA','Corresponde a los diputados, a los Grupos Parlamentarios y al Gobierno. Una ley de la Asamblea puede regular además la iniciativa popular y la de los Ayuntamientos.',null),
-('adm-cm:6-9137362c03','adm-cm',6,'¿Puede la Asamblea delegar la potestad legislativa en el Gobierno?','["No, la potestad legislativa de la Asamblea es indelegable", "Sí, en los términos de los artículos 82 a 84 de la Constitución", "Sí, en los términos que fije cada año la ley de presupuestos", "Solo en materia tributaria y por un plazo máximo de un año"]'::jsonb,1,'Art. 15.3 EA','Solo en los términos de los arts. 82 a 84 de la Constitución.',null),
-('adm-cm:6-70a5f868cd','adm-cm',6,'¿Qué órganos elige la Asamblea de entre sus miembros?','["El Consejo de Gobierno y el Presidente del TSJ", "El Defensor del Pueblo y la Cámara de Cuentas", "La Mesa y la Junta Electoral", "Su Presidente, la Mesa y la Diputación Permanente"]'::jsonb,3,'Art. 13.1 EA','La Asamblea elige de entre sus miembros a su Presidente, a la Mesa y a la Diputación Permanente.',null),
-('adm-cm:6-1a6510eefb','adm-cm',6,'¿Cómo funciona la Asamblea de Madrid?','["En Pleno y por Comisiones", "Solo en Pleno", "Por Secciones territoriales", "En Salas especializadas"]'::jsonb,0,'Art. 13.3 EA','La Asamblea funciona en Pleno y por Comisiones.',null)
+('adm-cm:5-2ed8abf22a','adm-cm',5,'¿Qué servicio deben prestar los municipios de más de 50.000 habitantes, además de los exigidos a los más pequeños?','["Transporte colectivo urbano de viajeros", "Biblioteca pública", "Instalaciones deportivas de uso público", "Alumbrado público"]'::jsonb,0,'Art. 26.1 d) LBRL','La biblioteca es obligatoria desde 5.000 habitantes, las instalaciones deportivas desde 20.000 y el alumbrado en todos.',null)
 on conflict (id) do update set oposicion=excluded.oposicion,tema=excluded.tema,pregunta=excluded.pregunta,opciones=excluded.opciones,correcta=excluded.correcta,articulo=excluded.articulo,explicacion=excluded.explicacion,examen=excluded.examen;

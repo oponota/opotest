@@ -1445,5 +1445,197 @@
     "ambito": "País Vasco",
     "convocatoria": "OPE 2023-2025 y 2026 · BOPV 20/03/2026",
     "proximamente": true
+  },
+  "aux-junta-and": {
+    "nombre": "Auxiliar Administrativo de la Junta de Andalucía",
+    "corto": "Auxiliar · Junta de Andalucía",
+    "grupo": "C2",
+    "ambito": "Andalucía",
+    "eyebrow": "Auxiliar Administrativo · Administración General de la Junta de Andalucía (C2.1000)",
+    "titulo": "Test de los 22 temas para la próxima convocatoria",
+    "sub": "Preguntas tipo examen del programa oficial, con cuatro opciones y cada una con su explicación y el artículo exacto, comprobada con los textos consolidados del BOE y el BOJA.",
+    "plazas": 95,
+    "plazasNota": "última convocatoria (más 18 adicionales)",
+    "examen": "",
+    "examenOficial": false,
+    "examenTxt": "Por convocar (próxima OEP)",
+    "examenLbl": "Examen",
+    "programa": "Resolución de 27/05/2024 (BOJA n.º 106, de 03/06/2024), anexo VI",
+    "temario": [
+      [
+        1,
+        "La Constitución Española de 1978: valores, derechos y libertades, garantías y suspensión"
+      ],
+      [
+        2,
+        "Organización territorial del Estado: Comunidades Autónomas y Administración Local"
+      ],
+      [
+        3,
+        "La Comunidad Autónoma de Andalucía y su Estatuto de Autonomía"
+      ],
+      [
+        4,
+        "Organización institucional de Andalucía y Oficina Andaluza contra el Fraude"
+      ],
+      [
+        5,
+        "Organización de la Administración de la Junta de Andalucía"
+      ],
+      [
+        6,
+        "Fuentes del Derecho administrativo, acto administrativo y recursos"
+      ],
+      [
+        7,
+        "Procedimiento administrativo común"
+      ],
+      [
+        8,
+        "Igualdad de género: conceptos, violencia de género y comunicación no sexista"
+      ],
+      [
+        9,
+        "Enfoque de género en las políticas públicas y transversalidad"
+      ],
+      [
+        10,
+        "El presupuesto de la Comunidad Autónoma de Andalucía"
+      ],
+      [
+        11,
+        "Función pública de la Junta de Andalucía y prevención de riesgos laborales"
+      ],
+      [
+        12,
+        "El sistema español de Seguridad Social"
+      ],
+      [
+        13,
+        "La comunicación y la atención a la ciudadanía"
+      ],
+      [
+        14,
+        "Relaciones de la ciudadanía con la Junta: derechos, información, transparencia, quejas y sugerencias"
+      ],
+      [
+        15,
+        "Documentos administrativos y lenguaje administrativo no sexista"
+      ],
+      [
+        16,
+        "Gestión de documentos: originales y copias, expediente y registros"
+      ],
+      [
+        17,
+        "Archivos: concepto, clases, organización y acceso"
+      ],
+      [
+        18,
+        "Protección de datos personales"
+      ],
+      [
+        19,
+        "La calidad y las cartas de servicios"
+      ],
+      [
+        20,
+        "Sistemas informáticos y sistemas operativos"
+      ],
+      [
+        21,
+        "Ofimática: LibreOffice Writer y Calc"
+      ],
+      [
+        22,
+        "Redes, Internet, correo electrónico y administración electrónica"
+      ]
+    ],
+    "bloques": [
+      {
+        "nombre": "Área jurídico-administrativa",
+        "desde": 1,
+        "hasta": 12
+      },
+      {
+        "nombre": "Organización y gestión administrativa",
+        "desde": 13,
+        "hasta": 19
+      },
+      {
+        "nombre": "Informática y ofimática",
+        "desde": 20,
+        "hasta": 22
+      }
+    ],
+    "sims": [
+      {
+        "id": "and-p1",
+        "nombre": "1.ª parte · Cuestionario",
+        "desc": "75 preguntas de todo el programa (temas 1 a 22) en 135 minutos; un error resta un tercio de acierto. En el examen esta parte vale de 0 a 90 puntos (1,2 por acierto) y hay que sacar al menos 36.",
+        "n": 75,
+        "min": 135,
+        "ex": 1,
+        "desde": 1,
+        "hasta": 22,
+        "elegirTemas": true,
+        "equilibrar": true,
+        "pen": 3,
+        "escala": 90
+      },
+      {
+        "id": "and-p2",
+        "nombre": "2.ª parte · Ofimática (LibreOffice)",
+        "desc": "25 preguntas de LibreOffice Writer y Calc (tema 21) en 45 minutos; un error resta un tercio de acierto. En el examen esta parte vale de 0 a 30 puntos y hay que sacar al menos 12.",
+        "n": 25,
+        "min": 45,
+        "ex": 2,
+        "desde": 21,
+        "hasta": 21,
+        "elegirTemas": false,
+        "equilibrar": false,
+        "pen": 3,
+        "escala": 30
+      }
+    ],
+    "faqExamen": "Ejercicio único de 180 minutos con dos partes eliminatorias. La 1.ª es un cuestionario de 75 preguntas (más 4 de reserva) sobre todo el programa, de 0 a 90 puntos, y hay que sacar al menos 36. La 2.ª son 25 preguntas (más 3 de reserva) de ofimática con LibreOffice, de 0 a 30 puntos, y hay que sacar al menos 12. Cada acierto vale 1,2 puntos y cada error resta un tercio de un acierto; la nota total es de 0 a 120. En la web la nota sale sobre 50 y también en la escala oficial de cada parte.",
+    "planes": [
+      {
+        "id": "legislacion",
+        "nombre": "Legislación",
+        "temas": 19,
+        "desc": [
+          "Temas 1 a 19 (área jurídico-administrativa y gestión)",
+          "Simulacros de la 1.ª parte, con penalización",
+          "Modo práctica, repaso de fallos y gráfica de notas",
+          "Progreso guardado en tu cuenta"
+        ],
+        "precio": "11,99"
+      },
+      {
+        "id": "completo",
+        "nombre": "Completo",
+        "temas": 22,
+        "dest": true,
+        "desc": [
+          "Todo lo de Legislación",
+          "Informática, LibreOffice e Internet (temas 20 a 22)",
+          "Simulacros de las dos partes del examen",
+          "Progreso guardado en tu cuenta"
+        ],
+        "precio": "14,99"
+      }
+    ],
+    "enlaces": [
+      {
+        "t": "Programa de materias (BOJA n.º 106, de 03/06/2024)",
+        "u": "https://juntadeandalucia.es/boja/2024/106/BOJA24-106-00037-45747-01_00302695.pdf"
+      },
+      {
+        "t": "Última convocatoria (BOJA n.º 191, de 01/10/2024)",
+        "u": "https://cdn.juntadeandalucia.es/boja/2024/191/BOJA24-191-00025-51270-01_00308219.pdf"
+      }
+    ],
+    "enlacesTxt": "Programa vigente y bases de la última convocatoria (95 plazas, examen del 16 de marzo de 2025). La siguiente aún no se ha publicado."
   }
 }

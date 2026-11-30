@@ -1,5 +1,23 @@
--- Banco de preguntas, parte 7 de 21. Ejecútalo en Supabase → SQL Editor DESPUÉS de 1-configuracion.sql y 8-oposiciones.sql.
+-- Banco de preguntas, parte 7 de 24. Ejecútalo en Supabase → SQL Editor DESPUÉS de 1-configuracion.sql y 8-oposiciones.sql.
 insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,articulo,explicacion,examen) values
+('aux-age:29-9f6904d471','aux-age',29,'¿Qué número continúa la serie? 3, 2, 5, 7, 12, 19, 31, …','["62", "48", "50", "51"]'::jsonb,2,'Psicotécnicos','Cada término es la suma de los dos anteriores: 19 + 31 = 50.',null),
+('aux-age:29-b6b6561ec6','aux-age',29,'¿Qué número continúa la serie? 4, 5, 9, 14, 23, 37, 60, …','["96", "98", "97", "120"]'::jsonb,2,'Psicotécnicos','Cada término es la suma de los dos anteriores: 37 + 60 = 97.',null),
+('aux-age:29-89e5a3a3ce','aux-age',29,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? C, F, I, L, Ñ, …','["Q", "R", "T", "O"]'::jsonb,0,'Psicotécnicos','Se avanza de 3 en 3 letras (saltando 2): tras la Ñ viene la Q. Recuerda contar la Ñ.',null),
+('aux-age:29-6ab276470e','aux-age',29,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? K, N, P, S, V, …','["X", "Z", "A", "Y"]'::jsonb,3,'Psicotécnicos','Se avanza de 3 en 3 letras (saltando 2): tras la V viene la Y. Recuerda contar la Ñ.',null),
+('aux-age:29-2a1cc296b2','aux-age',29,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? A, C, E, G, I, …','["J", "I", "M", "K"]'::jsonb,3,'Psicotécnicos','Se avanza de 2 en 2 letras (saltando 1): tras la I viene la K. Recuerda contar la Ñ.',null),
+('aux-age:29-2e7e708448','aux-age',29,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? B, F, J, N, Q, …','["Y", "S", "U", "V"]'::jsonb,2,'Psicotécnicos','Se avanza de 4 en 4 letras (saltando 3): tras la Q viene la U. Recuerda contar la Ñ.',null),
+('aux-age:29-82ac1afe25','aux-age',29,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? K, M, Ñ, P, R, …','["T", "R", "S", "V"]'::jsonb,0,'Psicotécnicos','Se avanza de 2 en 2 letras (saltando 1): tras la R viene la T. Recuerda contar la Ñ.',null),
+('aux-age:29-0091d53061','aux-age',29,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? E, I, M, P, T, …','["Y", "Z", "X", "W"]'::jsonb,2,'Psicotécnicos','Se avanza de 4 en 4 letras (saltando 3): tras la T viene la X. Recuerda contar la Ñ.',null),
+('aux-age:29-0cef79d190','aux-age',29,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? G, I, K, M, Ñ, …','["Q", "O", "Ñ", "P"]'::jsonb,3,'Psicotécnicos','Se avanza de 2 en 2 letras (saltando 1): tras la Ñ viene la P. Recuerda contar la Ñ.',null),
+('aux-age:29-6040b4a7c4','aux-age',29,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? F, I, L, Ñ, Q, …','["T", "S", "V", "U"]'::jsonb,0,'Psicotécnicos','Se avanza de 3 en 3 letras (saltando 2): tras la Q viene la T. Recuerda contar la Ñ.',null),
+('aux-age:29-1c8846f09a','aux-age',29,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? H, K, N, P, S, …','["T", "Y", "V", "U"]'::jsonb,2,'Psicotécnicos','Se avanza de 3 en 3 letras (saltando 2): tras la S viene la V. Recuerda contar la Ñ.',null),
+('aux-age:29-bf1705898c','aux-age',29,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? C, E, G, I, K, …','["M", "Ñ", "K", "N"]'::jsonb,0,'Psicotécnicos','Se avanza de 2 en 2 letras (saltando 1): tras la K viene la M. Recuerda contar la Ñ.',null),
+('aux-age:29-fe252e6105','aux-age',29,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? B, E, H, K, N, …','["S", "P", "Ñ", "O"]'::jsonb,1,'Psicotécnicos','Se avanza de 3 en 3 letras (saltando 2): tras la N viene la P. Recuerda contar la Ñ.',null),
+('aux-age:29-cac46df4bd','aux-age',29,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? F, Y, G, W, H, U, …','["H", "S", "I", "J"]'::jsonb,2,'Psicotécnicos','Son dos series intercaladas: una avanza 1 desde la F (F, G, H…) y otra retrocede 2 desde la Y. Toca la primera: I.',null),
+('aux-age:29-dc3eda0b8a','aux-age',29,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? C, T, E, S, G, R, …','["H", "J", "Q", "I"]'::jsonb,3,'Psicotécnicos','Son dos series intercaladas: una avanza 2 desde la C (C, E, G…) y otra retrocede 1 desde la T. Toca la primera: I.',null),
+('aux-age:29-9b8c5053f1','aux-age',29,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? F, S, G, Q, H, O, …','["I", "H", "N", "J"]'::jsonb,0,'Psicotécnicos','Son dos series intercaladas: una avanza 1 desde la F (F, G, H…) y otra retrocede 2 desde la S. Toca la primera: I.',null),
+('aux-age:29-ec538760d3','aux-age',29,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? F, Z, G, X, H, V, …','["H", "T", "I", "J"]'::jsonb,2,'Psicotécnicos','Son dos series intercaladas: una avanza 1 desde la F (F, G, H…) y otra retrocede 2 desde la Z. Toca la primera: I.',null),
+('aux-age:29-fec0640514','aux-age',29,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? D, X, F, V, H, T, …','["J", "K", "L", "I"]'::jsonb,0,'Psicotécnicos','Son dos series intercaladas: una avanza 2 desde la D (D, F, H…) y otra retrocede 2 desde la X. Toca la primera: J.',null),
 ('aux-age:29-9338e856aa','aux-age',29,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? B, T, D, S, F, R, …','["G", "H", "J", "Q"]'::jsonb,1,'Psicotécnicos','Son dos series intercaladas: una avanza 2 desde la B (B, D, F…) y otra retrocede 1 desde la T. Toca la primera: H.',null),
 ('aux-age:29-32d3f81a14','aux-age',29,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? D, Y, F, W, H, U, …','["S", "K", "J", "I"]'::jsonb,2,'Psicotécnicos','Son dos series intercaladas: una avanza 2 desde la D (D, F, H…) y otra retrocede 2 desde la Y. Toca la primera: J.',null),
 ('aux-age:29-e2b919829b','aux-age',29,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? G, Y, H, X, I, W, …','["I", "J", "K", "V"]'::jsonb,1,'Psicotécnicos','Son dos series intercaladas: una avanza 1 desde la G (G, H, I…) y otra retrocede 1 desde la Y. Toca la primera: J.',null),
@@ -425,7 +443,9 @@ Ventanilla 1 | 183 | 73 | 82 | 209
 Ventanilla 2 | 122 | 69 | 77 | 91
 Ventanilla 3 | 163 | 224 | 176 | 168
 Ventanilla 4 | 131 | 220 | 65 | 214
-Sumando los cuatro meses, ¿qué ventanilla atendió menos personas?','["Ventanilla 3", "Ventanilla 4", "Ventanilla 1", "Ventanilla 2"]'::jsonb,3,'Psicotécnicos','Totales: Ventanilla 1, 547; Ventanilla 2, 359; Ventanilla 3, 731; Ventanilla 4, 630.',null),
+Sumando los cuatro meses, ¿qué ventanilla atendió menos personas?','["Ventanilla 3", "Ventanilla 4", "Ventanilla 1", "Ventanilla 2"]'::jsonb,3,'Psicotécnicos','Totales: Ventanilla 1, 547; Ventanilla 2, 359; Ventanilla 3, 731; Ventanilla 4, 630.',null)
+on conflict (id) do update set oposicion=excluded.oposicion,tema=excluded.tema,pregunta=excluded.pregunta,opciones=excluded.opciones,correcta=excluded.correcta,articulo=excluded.articulo,explicacion=excluded.explicacion,examen=excluded.examen;
+insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,articulo,explicacion,examen) values
 ('aux-age:29-4def3765e9','aux-age',29,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
 Ventanilla | Marzo | Abril | Mayo | Junio
 Ventanilla 1 | 183 | 73 | 82 | 209
@@ -521,9 +541,7 @@ Ventanilla 4 | 141 | 121 | 82 | 101
 ('aux-age:29-f6b400d561','aux-age',29,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en tercer lugar? Martín, Marco, Mata, Matas, Marín, Mas','["Marco", "Marín", "Mas", "Martín"]'::jsonb,3,'Psicotécnicos','Orden alfabético: Marco, Marín, Martín, Mas, Mata, Matas. La tilde no cuenta y la Ñ va después de la N.',null),
 ('aux-age:29-a0939e2dd4','aux-age',29,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en tercer lugar? Pereira, Perea, Pena, Peña, Pérez, Peral','["Pena", "Perea", "Peral", "Peña"]'::jsonb,2,'Psicotécnicos','Orden alfabético: Pena, Peña, Peral, Perea, Pereira, Pérez. La tilde no cuenta y la Ñ va después de la N.',null),
 ('aux-age:29-630986f285','aux-age',29,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en cuarto lugar? Salinas, Saez, Sánchez, Salas, Sandoval, Sainz','["Sandoval", "Salas", "Salinas", "Sánchez"]'::jsonb,2,'Psicotécnicos','Orden alfabético: Saez, Sainz, Salas, Salinas, Sánchez, Sandoval. La tilde no cuenta y la Ñ va después de la N.',null),
-('aux-age:29-4819e7cf2d','aux-age',29,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en segundo lugar? Román, Rosa, Romero, Rubio, Rojas, Rojo','["Rosa", "Román", "Rojo", "Rojas"]'::jsonb,2,'Psicotécnicos','Orden alfabético: Rojas, Rojo, Román, Romero, Rosa, Rubio. La tilde no cuenta y la Ñ va después de la N.',null)
-on conflict (id) do update set oposicion=excluded.oposicion,tema=excluded.tema,pregunta=excluded.pregunta,opciones=excluded.opciones,correcta=excluded.correcta,articulo=excluded.articulo,explicacion=excluded.explicacion,examen=excluded.examen;
-insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,articulo,explicacion,examen) values
+('aux-age:29-4819e7cf2d','aux-age',29,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en segundo lugar? Román, Rosa, Romero, Rubio, Rojas, Rojo','["Rosa", "Román", "Rojo", "Rojas"]'::jsonb,2,'Psicotécnicos','Orden alfabético: Rojas, Rojo, Román, Romero, Rosa, Rubio. La tilde no cuenta y la Ñ va después de la N.',null),
 ('aux-age:29-dc930aa4e2','aux-age',29,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en segundo lugar? Nogales, Noguera, Núñez, Nava, Naranjo, Nieto','["Nava", "Nieto", "Núñez", "Naranjo"]'::jsonb,0,'Psicotécnicos','Orden alfabético: Naranjo, Nava, Nieto, Nogales, Noguera, Núñez. La tilde no cuenta y la Ñ va después de la N.',null),
 ('aux-age:29-e566fce8f4','aux-age',29,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en quinto lugar? Calvo, Castro, Camacho, Campos, Casas, Casado','["Casas", "Casado", "Calvo", "Castro"]'::jsonb,0,'Psicotécnicos','Orden alfabético: Calvo, Camacho, Campos, Casado, Casas, Castro. La tilde no cuenta y la Ñ va después de la N.',null),
 ('aux-age:29-c156494e17','aux-age',29,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en segundo lugar? Olmedo, Osorio, Orozco, Olmo, Oliver, Oliva','["Orozco", "Oliver", "Olmedo", "Oliva"]'::jsonb,1,'Psicotécnicos','Orden alfabético: Oliva, Oliver, Olmedo, Olmo, Orozco, Osorio. La tilde no cuenta y la Ñ va después de la N.',null),
@@ -709,7 +727,9 @@ Con esta clave, ¿qué palabra corresponde al código 0585?','["TASA", "ATSA", "
 ('aux-age:29-514fb0f1f7','aux-age',29,'Un equipo cuesta 400 € sin IVA y tiene un descuento del 25 %. ¿Cuánto se paga si después se aplica el IVA del 21 %?','["363 €", "300 €", "384 €", "484 €"]'::jsonb,0,'Psicotécnicos','Con el descuento: 400 × 0,75 = 300 €. Con el IVA: × 1,21 = 363 €.',null),
 ('aux-age:29-50afb5701c','aux-age',29,'Un equipo cuesta 600 € sin IVA y tiene un descuento del 10 %. ¿Cuánto se paga si después se aplica el IVA del 21 %?','["540 €", "666 €", "653,4 €", "726 €"]'::jsonb,2,'Psicotécnicos','Con el descuento: 600 × 0,9 = 540 €. Con el IVA: × 1,21 = 653,4 €.',null),
 ('aux-age:29-76bafafa8e','aux-age',29,'Un equipo cuesta 500 € sin IVA y tiene un descuento del 10 %. ¿Cuánto se paga si después se aplica el IVA del 21 %?','["605 €", "555 €", "450 €", "544,5 €"]'::jsonb,3,'Psicotécnicos','Con el descuento: 500 × 0,9 = 450 €. Con el IVA: × 1,21 = 544,5 €.',null),
-('aux-age:29-56e2acba75','aux-age',29,'Un auxiliar tarda 10 horas en ordenar un archivo y otro tarda 15 horas. Trabajando juntos, ¿cuánto tardan?','["12 horas", "6 horas", "5 horas", "7 horas"]'::jsonb,1,'Psicotécnicos','En una hora hacen 1/10 + 1/15 = 1/6 del trabajo, así que tardan 10 × 15 / (10 + 15) = 6 horas.',null),
+('aux-age:29-56e2acba75','aux-age',29,'Un auxiliar tarda 10 horas en ordenar un archivo y otro tarda 15 horas. Trabajando juntos, ¿cuánto tardan?','["12 horas", "6 horas", "5 horas", "7 horas"]'::jsonb,1,'Psicotécnicos','En una hora hacen 1/10 + 1/15 = 1/6 del trabajo, así que tardan 10 × 15 / (10 + 15) = 6 horas.',null)
+on conflict (id) do update set oposicion=excluded.oposicion,tema=excluded.tema,pregunta=excluded.pregunta,opciones=excluded.opciones,correcta=excluded.correcta,articulo=excluded.articulo,explicacion=excluded.explicacion,examen=excluded.examen;
+insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,articulo,explicacion,examen) values
 ('aux-age:29-7c31ec1e5a','aux-age',29,'Un auxiliar tarda 20 horas en ordenar un archivo y otro tarda 30 horas. Trabajando juntos, ¿cuánto tardan?','["13 horas", "12 horas", "11 horas", "25 horas"]'::jsonb,1,'Psicotécnicos','En una hora hacen 1/20 + 1/30 = 1/12 del trabajo, así que tardan 20 × 30 / (20 + 30) = 12 horas.',null),
 ('aux-age:29-ab314f17a4','aux-age',29,'Un auxiliar tarda 14 horas en ordenar un archivo y otro tarda 35 horas. Trabajando juntos, ¿cuánto tardan?','["10 horas", "24 horas", "9 horas", "11 horas"]'::jsonb,0,'Psicotécnicos','En una hora hacen 1/14 + 1/35 = 1/10 del trabajo, así que tardan 14 × 35 / (14 + 35) = 10 horas.',null),
 ('aux-age:29-873c8896b6','aux-age',29,'Un auxiliar tarda 12 horas en ordenar un archivo y otro tarda 24 horas. Trabajando juntos, ¿cuánto tardan?','["18 horas", "9 horas", "7 horas", "8 horas"]'::jsonb,3,'Psicotécnicos','En una hora hacen 1/12 + 1/24 = 1/8 del trabajo, así que tardan 12 × 24 / (12 + 24) = 8 horas.',null),
@@ -727,9 +747,7 @@ Con esta clave, ¿qué palabra corresponde al código 0585?','["TASA", "ATSA", "
 ('aux-age:29-b000f2ba56','aux-age',29,'Una sesión de formación empieza a las 09:35 y dura 1 hora y 40 minutos. ¿A qué hora termina?','["10:15", "11:15", "11:05", "11:25"]'::jsonb,1,'Psicotécnicos','09:35 + 1 h = 10:35; + 40 min = 11:15.',null),
 ('aux-age:29-acbcc5f781','aux-age',29,'Una sesión de formación empieza a las 11:05 y dura 3 horas y 45 minutos. ¿A qué hora termina?','["13:50", "14:50", "14:40", "15:00"]'::jsonb,1,'Psicotécnicos','11:05 + 3 h = 14:05; + 45 min = 14:50.',null),
 ('aux-age:29-51ffcf6d98','aux-age',29,'Una sesión de formación empieza a las 10:35 y dura 1 hora y 40 minutos. ¿A qué hora termina?','["12:25", "12:05", "11:15", "12:15"]'::jsonb,3,'Psicotécnicos','10:35 + 1 h = 11:35; + 40 min = 12:15.',null),
-('aux-age:29-8badcd6ede','aux-age',29,'Una sesión de formación empieza a las 12:40 y dura 3 horas y 25 minutos. ¿A qué hora termina?','["15:05", "15:55", "16:05", "16:15"]'::jsonb,2,'Psicotécnicos','12:40 + 3 h = 15:40; + 25 min = 16:05.',null)
-on conflict (id) do update set oposicion=excluded.oposicion,tema=excluded.tema,pregunta=excluded.pregunta,opciones=excluded.opciones,correcta=excluded.correcta,articulo=excluded.articulo,explicacion=excluded.explicacion,examen=excluded.examen;
-insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,articulo,explicacion,examen) values
+('aux-age:29-8badcd6ede','aux-age',29,'Una sesión de formación empieza a las 12:40 y dura 3 horas y 25 minutos. ¿A qué hora termina?','["15:05", "15:55", "16:05", "16:15"]'::jsonb,2,'Psicotécnicos','12:40 + 3 h = 15:40; + 25 min = 16:05.',null),
 ('aux-age:29-d3eb345e0d','aux-age',29,'Una sesión de formación empieza a las 11:05 y dura 1 hora y 45 minutos. ¿A qué hora termina?','["11:50", "12:40", "13:00", "12:50"]'::jsonb,3,'Psicotécnicos','11:05 + 1 h = 12:05; + 45 min = 12:50.',null),
 ('aux-age:29-6800d1a77c','aux-age',29,'Una sesión de formación empieza a las 11:45 y dura 3 horas y 25 minutos. ¿A qué hora termina?','["15:00", "14:10", "15:20", "15:10"]'::jsonb,3,'Psicotécnicos','11:45 + 3 h = 14:45; + 25 min = 15:10.',null),
 ('aux-age:29-d4fdc97610','aux-age',29,'Una sesión de formación empieza a las 08:35 y dura 2 horas y 35 minutos. ¿A qué hora termina?','["11:00", "10:10", "11:10", "11:20"]'::jsonb,2,'Psicotécnicos','08:35 + 2 h = 10:35; + 35 min = 11:10.',null),
@@ -1312,188 +1330,5 @@ Administración electrónica | 36 | 24 | 18 | 25
 Protección de datos | 28 | 16 | 8 | 30
 Prevención de riesgos | 36 | 20 | 10 | 25
 Atención al público | 36 | 28 | 21 | 30
-¿En qué curso hubo más inscritos sin aprobar?','["Contratación pública", "Prevención de riesgos", "Administración electrónica", "Protección de datos"]'::jsonb,1,'Psicotécnicos','Inscritos menos aprobados: Contratación pública, 6; Administración electrónica, 6; Protección de datos, 8; Prevención de riesgos, 10; Atención al público, 7.',null),
-('aux-age:29-3f6321aa0d','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
-Curso | Plazas | Inscritos | Aprobados | Horas
-Atención al público | 36 | 20 | 15 | 25
-Excel avanzado | 20 | 12 | 6 | 40
-Protección de datos | 28 | 28 | 21 | 30
-Contratación pública | 20 | 16 | 12 | 15
-Inglés | 48 | 44 | 22 | 40
-¿Qué porcentaje de los inscritos aprobó Contratación pública?','["75 %", "50 %", "100 %", "60 %"]'::jsonb,0,'Psicotécnicos','12 / 16 × 100 = 75 %.',null),
-('aux-age:29-7015ddda9b','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
-Curso | Plazas | Inscritos | Aprobados | Horas
-Atención al público | 36 | 20 | 15 | 25
-Excel avanzado | 20 | 12 | 6 | 40
-Protección de datos | 28 | 28 | 21 | 30
-Contratación pública | 20 | 16 | 12 | 15
-Inglés | 48 | 44 | 22 | 40
-¿Cuál es la media de inscritos por curso?','["29", "22", "24", "26"]'::jsonb,2,'Psicotécnicos','(20 + 12 + 28 + 16 + 44) / 5 = 120 / 5 = 24.',null),
-('aux-age:29-00813db643','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
-Curso | Plazas | Inscritos | Aprobados | Horas
-Atención al público | 36 | 20 | 15 | 25
-Excel avanzado | 20 | 12 | 6 | 40
-Protección de datos | 28 | 28 | 21 | 30
-Contratación pública | 20 | 16 | 12 | 15
-Inglés | 48 | 44 | 22 | 40
-¿Cuántas plazas quedaron libres en total?','["32", "37", "27", "42"]'::jsonb,0,'Psicotécnicos','Plazas menos inscritos en cada curso: 16 + 8 + 0 + 4 + 4 = 32.',null),
-('aux-age:29-a9956e4003','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
-Curso | Plazas | Inscritos | Aprobados | Horas
-Atención al público | 36 | 20 | 15 | 25
-Excel avanzado | 20 | 12 | 6 | 40
-Protección de datos | 28 | 28 | 21 | 30
-Contratación pública | 20 | 16 | 12 | 15
-Inglés | 48 | 44 | 22 | 40
-¿Qué curso tiene el mayor porcentaje de plazas ocupadas?','["Inglés", "Contratación pública", "Protección de datos", "Atención al público"]'::jsonb,2,'Psicotécnicos','Inscritos / plazas: Atención al público, 56 %; Excel avanzado, 60 %; Protección de datos, 100 %; Contratación pública, 80 %; Inglés, 92 %.',null),
-('aux-age:29-fe1d0cfe9f','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
-Curso | Plazas | Inscritos | Aprobados | Horas
-Atención al público | 36 | 20 | 15 | 25
-Excel avanzado | 20 | 12 | 6 | 40
-Protección de datos | 28 | 28 | 21 | 30
-Contratación pública | 20 | 16 | 12 | 15
-Inglés | 48 | 44 | 22 | 40
-Si cada aprobado de Inglés recibe un certificado con las horas del curso, ¿cuántas horas de formación certifica ese curso en total?','["840", "920", "1.760", "880"]'::jsonb,3,'Psicotécnicos','22 aprobados × 40 horas = 880 horas.',null),
-('aux-age:29-56751b9240','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
-Curso | Plazas | Inscritos | Aprobados | Horas
-Atención al público | 36 | 20 | 15 | 25
-Excel avanzado | 20 | 12 | 6 | 40
-Protección de datos | 28 | 28 | 21 | 30
-Contratación pública | 20 | 16 | 12 | 15
-Inglés | 48 | 44 | 22 | 40
-¿En qué curso hubo más inscritos sin aprobar?','["Inglés", "Contratación pública", "Protección de datos", "Atención al público"]'::jsonb,0,'Psicotécnicos','Inscritos menos aprobados: Atención al público, 5; Excel avanzado, 6; Protección de datos, 7; Contratación pública, 4; Inglés, 22.',null),
-('aux-age:29-3e2e37ee1b','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
-Curso | Plazas | Inscritos | Aprobados | Horas
-Igualdad | 24 | 20 | 15 | 15
-Atención al público | 48 | 32 | 24 | 15
-Excel avanzado | 32 | 20 | 15 | 30
-Prevención de riesgos | 28 | 20 | 15 | 30
-Protección de datos | 48 | 48 | 36 | 15
-¿Qué porcentaje de los inscritos aprobó Atención al público?','["100 %", "75 %", "50 %", "65 %"]'::jsonb,1,'Psicotécnicos','24 / 32 × 100 = 75 %.',null),
-('aux-age:29-6908b3929a','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
-Curso | Plazas | Inscritos | Aprobados | Horas
-Igualdad | 24 | 20 | 15 | 15
-Atención al público | 48 | 32 | 24 | 15
-Excel avanzado | 32 | 20 | 15 | 30
-Prevención de riesgos | 28 | 20 | 15 | 30
-Protección de datos | 48 | 48 | 36 | 15
-¿Cuál es la media de inscritos por curso?','["28", "26", "33", "30"]'::jsonb,0,'Psicotécnicos','(20 + 32 + 20 + 20 + 48) / 5 = 140 / 5 = 28.',null),
-('aux-age:29-2e010c81ce','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
-Curso | Plazas | Inscritos | Aprobados | Horas
-Igualdad | 24 | 20 | 15 | 15
-Atención al público | 48 | 32 | 24 | 15
-Excel avanzado | 32 | 20 | 15 | 30
-Prevención de riesgos | 28 | 20 | 15 | 30
-Protección de datos | 48 | 48 | 36 | 15
-¿Cuántas plazas quedaron libres en total?','["45", "35", "50", "40"]'::jsonb,3,'Psicotécnicos','Plazas menos inscritos en cada curso: 4 + 16 + 12 + 8 + 0 = 40.',null),
-('aux-age:29-c7a29aaab0','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
-Curso | Plazas | Inscritos | Aprobados | Horas
-Igualdad | 24 | 20 | 15 | 15
-Atención al público | 48 | 32 | 24 | 15
-Excel avanzado | 32 | 20 | 15 | 30
-Prevención de riesgos | 28 | 20 | 15 | 30
-Protección de datos | 48 | 48 | 36 | 15
-¿Qué curso tiene el mayor porcentaje de plazas ocupadas?','["Protección de datos", "Igualdad", "Atención al público", "Prevención de riesgos"]'::jsonb,0,'Psicotécnicos','Inscritos / plazas: Igualdad, 83 %; Atención al público, 67 %; Excel avanzado, 62 %; Prevención de riesgos, 71 %; Protección de datos, 100 %.',null),
-('aux-age:29-35b094c796','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
-Curso | Plazas | Inscritos | Aprobados | Horas
-Igualdad | 24 | 20 | 15 | 15
-Atención al público | 48 | 32 | 24 | 15
-Excel avanzado | 32 | 20 | 15 | 30
-Prevención de riesgos | 28 | 20 | 15 | 30
-Protección de datos | 48 | 48 | 36 | 15
-Si cada aprobado de Protección de datos recibe un certificado con las horas del curso, ¿cuántas horas de formación certifica ese curso en total?','["720", "525", "540", "555"]'::jsonb,2,'Psicotécnicos','36 aprobados × 15 horas = 540 horas.',null),
-('aux-age:29-729378beb5','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
-Curso | Plazas | Inscritos | Aprobados | Horas
-Igualdad | 24 | 20 | 15 | 15
-Atención al público | 48 | 32 | 24 | 15
-Excel avanzado | 32 | 20 | 15 | 30
-Prevención de riesgos | 28 | 20 | 15 | 30
-Protección de datos | 48 | 48 | 36 | 15
-¿En qué curso hubo más inscritos sin aprobar?','["Igualdad", "Prevención de riesgos", "Excel avanzado", "Protección de datos"]'::jsonb,3,'Psicotécnicos','Inscritos menos aprobados: Igualdad, 5; Atención al público, 8; Excel avanzado, 5; Prevención de riesgos, 5; Protección de datos, 12.',null),
-('aux-age:29-75bcf9ddd9','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
-Curso | Plazas | Inscritos | Aprobados | Horas
-Protección de datos | 48 | 24 | 18 | 40
-Administración electrónica | 32 | 24 | 6 | 10
-Atención al público | 48 | 28 | 14 | 20
-Prevención de riesgos | 24 | 16 | 8 | 30
-Igualdad | 32 | 28 | 21 | 15
-¿Qué porcentaje de los inscritos aprobó Atención al público?','["25 %", "29 %", "75 %", "50 %"]'::jsonb,3,'Psicotécnicos','14 / 28 × 100 = 50 %.',null),
-('aux-age:29-6a1bb88cce','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
-Curso | Plazas | Inscritos | Aprobados | Horas
-Protección de datos | 48 | 24 | 18 | 40
-Administración electrónica | 32 | 24 | 6 | 10
-Atención al público | 48 | 28 | 14 | 20
-Prevención de riesgos | 24 | 16 | 8 | 30
-Igualdad | 32 | 28 | 21 | 15
-¿Cuál es la media de inscritos por curso?','["24", "29", "26", "22"]'::jsonb,0,'Psicotécnicos','(24 + 24 + 28 + 16 + 28) / 5 = 120 / 5 = 24.',null),
-('aux-age:29-b6dc091617','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
-Curso | Plazas | Inscritos | Aprobados | Horas
-Protección de datos | 48 | 24 | 18 | 40
-Administración electrónica | 32 | 24 | 6 | 10
-Atención al público | 48 | 28 | 14 | 20
-Prevención de riesgos | 24 | 16 | 8 | 30
-Igualdad | 32 | 28 | 21 | 15
-¿Cuántas plazas quedaron libres en total?','["59", "69", "74", "64"]'::jsonb,3,'Psicotécnicos','Plazas menos inscritos en cada curso: 24 + 8 + 20 + 8 + 4 = 64.',null),
-('aux-age:29-32e7c89803','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
-Curso | Plazas | Inscritos | Aprobados | Horas
-Protección de datos | 48 | 24 | 18 | 40
-Administración electrónica | 32 | 24 | 6 | 10
-Atención al público | 48 | 28 | 14 | 20
-Prevención de riesgos | 24 | 16 | 8 | 30
-Igualdad | 32 | 28 | 21 | 15
-¿Qué curso tiene el mayor porcentaje de plazas ocupadas?','["Protección de datos", "Administración electrónica", "Igualdad", "Prevención de riesgos"]'::jsonb,2,'Psicotécnicos','Inscritos / plazas: Protección de datos, 50 %; Administración electrónica, 75 %; Atención al público, 58 %; Prevención de riesgos, 67 %; Igualdad, 88 %.',null),
-('aux-age:29-17a35db1c5','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
-Curso | Plazas | Inscritos | Aprobados | Horas
-Protección de datos | 48 | 24 | 18 | 40
-Administración electrónica | 32 | 24 | 6 | 10
-Atención al público | 48 | 28 | 14 | 20
-Prevención de riesgos | 24 | 16 | 8 | 30
-Igualdad | 32 | 28 | 21 | 15
-Si cada aprobado de Atención al público recibe un certificado con las horas del curso, ¿cuántas horas de formación certifica ese curso en total?','["280", "560", "260", "300"]'::jsonb,0,'Psicotécnicos','14 aprobados × 20 horas = 280 horas.',null),
-('aux-age:29-434c90096c','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
-Curso | Plazas | Inscritos | Aprobados | Horas
-Protección de datos | 48 | 24 | 18 | 40
-Administración electrónica | 32 | 24 | 6 | 10
-Atención al público | 48 | 28 | 14 | 20
-Prevención de riesgos | 24 | 16 | 8 | 30
-Igualdad | 32 | 28 | 21 | 15
-¿En qué curso hubo más inscritos sin aprobar?','["Administración electrónica", "Igualdad", "Atención al público", "Prevención de riesgos"]'::jsonb,0,'Psicotécnicos','Inscritos menos aprobados: Protección de datos, 6; Administración electrónica, 18; Atención al público, 14; Prevención de riesgos, 8; Igualdad, 7.',null),
-('aux-age:29-ccda8a3236','aux-age',29,'En un registro, cada documento recibe una clave con la letra del tipo, el número de la unidad y las dos últimas cifras del año (por ejemplo, I1-25 es un documento de tipo informe de Educación de 2025).
-Tipo | Letra
-Informe | I
-Factura | F
-Contrato | C
-Queja | Q
-Números de las unidades:
-Unidad | Número
-Educación | 1
-Hacienda | 5
-Personal | 2
-Vivienda | 9
-¿Qué clave lleva una factura de Vivienda de 2023?','["C9-23", "F9-24", "F9-23", "F1-23"]'::jsonb,2,'Psicotécnicos','Factura = F; Vivienda = 9; año 2023 → F9-23.',null),
-('aux-age:29-86e8777e38','aux-age',29,'En un registro, cada documento recibe una clave con la letra del tipo, el número de la unidad y las dos últimas cifras del año (por ejemplo, I1-25 es un documento de tipo informe de Educación de 2025).
-Tipo | Letra
-Informe | I
-Factura | F
-Contrato | C
-Queja | Q
-Números de las unidades:
-Unidad | Número
-Educación | 1
-Hacienda | 5
-Personal | 2
-Vivienda | 9
-¿A qué documento corresponde la clave Q5-25?','["Queja de Personal de 2025", "Informe de Hacienda de 2025", "Queja de Hacienda de 2024", "Queja de Hacienda de 2025"]'::jsonb,3,'Psicotécnicos','Q = queja; 5 = Hacienda; 25 = 2025.',null),
-('aux-age:29-1789140256','aux-age',29,'En un registro, cada documento recibe una clave con la letra del tipo, el número de la unidad y las dos últimas cifras del año (por ejemplo, I1-25 es un documento de tipo informe de Educación de 2025).
-Tipo | Letra
-Informe | I
-Factura | F
-Contrato | C
-Queja | Q
-Números de las unidades:
-Unidad | Número
-Educación | 1
-Hacienda | 5
-Personal | 2
-Vivienda | 9
-¿Qué clave lleva un contrato de Personal de 2024?','["C2-25", "Q2-24", "C9-24", "C2-24"]'::jsonb,3,'Psicotécnicos','Contrato = C; Personal = 2; año 2024 → C2-24.',null)
+¿En qué curso hubo más inscritos sin aprobar?','["Contratación pública", "Prevención de riesgos", "Administración electrónica", "Protección de datos"]'::jsonb,1,'Psicotécnicos','Inscritos menos aprobados: Contratación pública, 6; Administración electrónica, 6; Protección de datos, 8; Prevención de riesgos, 10; Atención al público, 7.',null)
 on conflict (id) do update set oposicion=excluded.oposicion,tema=excluded.tema,pregunta=excluded.pregunta,opciones=excluded.opciones,correcta=excluded.correcta,articulo=excluded.articulo,explicacion=excluded.explicacion,examen=excluded.examen;

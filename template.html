@@ -1626,7 +1626,16 @@ const BOE_ELI="https://www.boe.es/eli/es/";
 const LEXNAV="https://www.lexnavarra.navarra.es/detalle.asp?r="; // LexNavarra, sin anclas por artículo
 const SEDE_MAD="https://sede.madrid.es/eli/es-md-01860896/"; // normas municipales de Madrid (Cibelex), sin anclas por artículo
 const BOC="https://www.gobiernodecanarias.org/boc/"; // normas de Canarias solo publicadas en el BOC, sin anclas por artículo
+const BOJA="https://www.juntadeandalucia.es/boja/"; // normas de Andalucía solo publicadas en el BOJA, sin anclas por artículo
 const NORMAS=[
+  // Auxiliar Administrativo de la Junta de Andalucía (aux-junta-and): las normas andaluzas llevan «Andalucía» en la referencia
+  [/\bEAAnd\b/,"https://www.boe.es/buscar/act.php?id=BOE-A-2007-5825"],
+  [/\bLey 6\/2006 Andalucía\b/,"https://www.boe.es/buscar/act.php?id=BOE-A-2006-20848"],[/\bLey 9\/2007 Andalucía\b/,"https://www.boe.es/buscar/act.php?id=BOE-A-2007-19819"],
+  [/\bLey 5\/2023 Andalucía\b/,"https://www.boe.es/buscar/act.php?id=BOE-A-2023-16066"],[/\bLey 12\/2007 Andalucía\b/,"https://www.boe.es/buscar/act.php?id=BOE-A-2008-2492"],
+  [/\bLey 13\/2007 Andalucía\b/,"https://www.boe.es/buscar/act.php?id=BOE-A-2008-2493"],[/\bTRLGHP Andalucía\b/,"https://www.boe.es/buscar/act.php?id=BOE-A-2010-5303"],
+  [/\bLey 7\/2011 Andalucía\b/,"https://www.boe.es/buscar/act.php?id=BOE-A-2011-18654"],[/\bLey 1\/2014 Andalucía\b/,"https://www.boe.es/buscar/act.php?id=BOE-A-2014-7534"],
+  [/\bLey 2\/2021 Andalucía\b/,"https://www.boe.es/buscar/act.php?id=BOE-A-2021-11380"],
+  [/\bDecreto 317\/2003 Andalucía\b/,BOJA+"2003/225/d3.pdf"],
   // Administrativo del Gobierno de Navarra (admin-navarra): las normas forales llevan «Navarra» en la referencia
   [/\bLORAFNA\b/,"https://www.boe.es/buscar/act.php?id=BOE-A-1982-20824"],
   [/\bLF 14\/2004 Navarra\b/,"https://www.boe.es/eli/es-nc/lf/2004/12/03/14/con"],[/\bLF 11\/2019 Navarra\b/,"https://www.boe.es/eli/es-nc/lf/2019/03/11/11/con"],
@@ -1683,10 +1692,12 @@ function fuente(ref){
   for(const [re,url] of NORMAS)if(re.test(ref)){
     if(url.startsWith(SEDE_MAD))return{url,txt:"Ver la norma en la sede del Ayuntamiento"};
     if(url.startsWith(BOC))return{url,txt:"Ver la norma en el BOC"};
+    if(url.startsWith(BOJA))return{url,txt:"Ver la norma en el BOJA"};
     if(url.startsWith(LEXNAV))return{url,txt:"Ver la norma en LexNavarra"};
     const m=ref.match(/^Arts?\.\s*(\d+)(\s*bis)?/);
     return{url:url+(m?"#a"+m[1]+(m[2]?"bis":""):""),txt:m?"Ver el artículo en el BOE":"Ver la norma en el BOE"};
   }
+  if(/LibreOffice/.test(ref))return{url:"https://help.libreoffice.org/latest/es/",txt:"Ayuda oficial de LibreOffice"};
   if(/Word|Excel|Windows|Access|Outlook|Teams|Microsoft|Explorador|OneDrive|SharePoint|Power BI/.test(ref))return{url:"https://support.microsoft.com/es-es",txt:"Documentación de Microsoft"};
   return null;
 }
