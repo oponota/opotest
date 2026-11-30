@@ -458,5 +458,50 @@
   "correcta": 2,
   "fuente": "Excel de Microsoft 365 · funciones oficiales",
   "explicacion": "Sintaxis: =SI(prueba_lógica;valor_si_verdadero;valor_si_falso)."
+ },
+ {
+  "id": "pd-32-and-dia",
+  "oposicion": "Auxiliar Administrativo · Junta de Andalucía",
+  "etiqueta": "Tema 3 · Estatuto de Andalucía",
+  "pregunta": "¿Qué día es el Día de Andalucía según su Estatuto?",
+  "opciones": [
+   "El 4 de diciembre",
+   "El 20 de octubre",
+   "El 19 de marzo",
+   "El 28 de febrero"
+  ],
+  "correcta": 3,
+  "fuente": "Art. 3.4 Estatuto de Andalucía (LO 2/2007)",
+  "explicacion": "El Día de Andalucía es el 28 de febrero, fecha del referéndum de autonomía de 1980."
+ },
+ {
+  "id": "pd-33-and-parlamento",
+  "oposicion": "Auxiliar Administrativo · Junta de Andalucía",
+  "etiqueta": "Tema 4 · Parlamento de Andalucía",
+  "pregunta": "¿Cuál es el número mínimo de diputados del Parlamento de Andalucía según el Estatuto?",
+  "opciones": [
+   "109",
+   "105",
+   "120",
+   "100"
+  ],
+  "correcta": 0,
+  "fuente": "Art. 101.1 Estatuto de Andalucía (LO 2/2007)",
+  "explicacion": "El Parlamento está integrado por un número no inferior a 109 diputados, elegidos por sufragio universal, igual, libre, directo y secreto."
+ },
+ {
+  "id": "pd-34-and-calc-f4",
+  "oposicion": "Auxiliar Administrativo · Junta de Andalucía",
+  "etiqueta": "Tema 21 · LibreOffice Calc",
+  "pregunta": "En LibreOffice Calc, ¿qué hace F4 mientras se escribe una referencia en una fórmula?",
+  "opciones": [
+   "Abre el asistente de funciones",
+   "Inserta la función SUMA",
+   "Alterna referencia relativa y absoluta",
+   "Repite la última acción"
+  ],
+  "correcta": 2,
+  "fuente": "LibreOffice Calc · Teclas de función",
+  "explicacion": "F4 recorre las formas relativa y absoluta de la referencia: A1, $A$1, $A1 y A$1."
  }
 ]
