@@ -10784,8 +10784,8 @@ null
 "¿Con qué antelación debe pedirse la prolongación de la permanencia en el servicio activo en la Ley 4/2021 valenciana?",
 [
 "Entre dos y cuatro meses antes de cumplir la edad de jubilación",
+"En el mes siguiente a cumplir la edad de jubilación",
 "Entre seis meses y un año antes de cumplir la edad de jubilación forzosa",
-"Entre seis meses y un año antes de cumplir la edad",
 "Entre uno y dos meses antes de cumplir la edad"
 ],
 0,
@@ -11135,8 +11135,8 @@ null
 [
 "Periodos mínimos de diez días naturales",
 "Periodos mínimos de siete días naturales consecutivos",
-"Periodos mínimos de quince días naturales",
-"Periodos mínimos de quince días naturales consecutivos"
+"Periodos mínimos de quince días naturales consecutivos",
+"Periodos mínimos de cinco días hábiles consecutivos"
 ],
 1,
 "Art. 51.1 b) Decreto 42/2019 Comunitat Valenciana",
