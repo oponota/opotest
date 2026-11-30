@@ -1,467 +1,5 @@
--- Banco de preguntas, parte 19 de 27. Ejecútalo en Supabase → SQL Editor DESPUÉS de 1-configuracion.sql y 8-oposiciones.sql.
+-- Banco de preguntas, parte 19 de 30. Ejecútalo en Supabase → SQL Editor DESPUÉS de 1-configuracion.sql y 8-oposiciones.sql.
 insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,articulo,explicacion,examen) values
-('admin-navarra:28-20a23cafcd','admin-navarra',28,'Señala el sinónimo de «efímero»:','["Pasajero", "Esencial", "Eficaz", "Duradero"]'::jsonb,0,'Psicotécnicos','Efímero es lo que dura poco: pasajero, fugaz.',null),
-('admin-navarra:28-323f0be97d','admin-navarra',28,'Señala el sinónimo de «exhaustivo»:','["Superficial", "Minucioso", "Agotado", "Excesivo"]'::jsonb,1,'Psicotécnicos','Exhaustivo es lo que se hace con todo detalle.',null),
-('admin-navarra:28-0a0f9109f7','admin-navarra',28,'Señala el sinónimo de «inherente»:','["Accesorio", "Heredado", "Consustancial", "Inerte"]'::jsonb,2,'Psicotécnicos','Inherente es lo que por su naturaleza está unido a algo.',null),
-('admin-navarra:28-723ac5fb00','admin-navarra',28,'Señala el sinónimo de «diligente»:','["Lento", "Directivo", "Delicado", "Cuidadoso"]'::jsonb,3,'Psicotécnicos','Diligente es quien actúa con cuidado, prontitud y esmero.',null),
-('admin-navarra:28-03e3d4a0ea','admin-navarra',28,'Señala el sinónimo de «prolijo»:','["Prolífico", "Extenso", "Breve", "Limpio"]'::jsonb,1,'Psicotécnicos','Prolijo significa largo, dilatado en exceso. Prolífico es «que produce mucho».',null),
-('admin-navarra:28-1d753f19b7','admin-navarra',28,'Señala el sinónimo de «subsanar»:','["Corregir", "Sanear", "Sustituir", "Suspender"]'::jsonb,0,'Psicotécnicos','Subsanar es reparar o remediar un defecto.',null),
-('admin-navarra:28-5e26faf336','admin-navarra',28,'Señala el sinónimo de «perentorio»:','["Urgente", "Aplazable", "Perpetuo", "Pertinente"]'::jsonb,0,'Psicotécnicos','Perentorio es lo urgente o apremiante.',null),
-('admin-navarra:28-a4145f92cd','admin-navarra',28,'Señala el sinónimo de «ecuánime»:','["Arbitrario", "Imparcial", "Equivalente", "Unánime"]'::jsonb,1,'Psicotécnicos','Ecuánime es quien actúa con equidad e imparcialidad.',null),
-('admin-navarra:28-720e76cb01','admin-navarra',28,'Señala el sinónimo de «exiguo»:','["Exigente", "Escaso", "Abundante", "Excesivo"]'::jsonb,1,'Psicotécnicos','Exiguo es insuficiente, escaso.',null),
-('admin-navarra:28-a63707c560','admin-navarra',28,'Señala el sinónimo de «dilucidar»:','["Dilatar", "Diluir", "Aclarar", "Complicar"]'::jsonb,2,'Psicotécnicos','Dilucidar es aclarar y explicar un asunto.',null),
-('admin-navarra:28-d342672910','admin-navarra',28,'Señala el antónimo de «prolijo»:','["Conciso", "Extenso", "Detallado", "Minucioso"]'::jsonb,0,'Psicotécnicos','Lo contrario de prolijo (largo, excesivo) es conciso o breve.',null),
-('admin-navarra:28-9bf6cd9f3a','admin-navarra',28,'Señala el antónimo de «escaso»:','["Limitado", "Insuficiente", "Exiguo", "Abundante"]'::jsonb,3,'Psicotécnicos','Las otras tres palabras son sinónimos de escaso.',null),
-('admin-navarra:28-2f8613bf03','admin-navarra',28,'Señala el antónimo de «efímero»:','["Breve", "Fugaz", "Transitorio", "Perdurable"]'::jsonb,3,'Psicotécnicos','Las otras tres palabras son sinónimos de efímero.',null),
-('admin-navarra:28-1030baa436','admin-navarra',28,'Señala el antónimo de «diáfano»:','["Claro", "Nítido", "Transparente", "Opaco"]'::jsonb,3,'Psicotécnicos','Diáfano es claro o transparente; su contrario es opaco.',null),
-('admin-navarra:28-359aa8c141','admin-navarra',28,'Señala el antónimo de «sosegado»:','["Sereno", "Inquieto", "Tranquilo", "Calmado"]'::jsonb,1,'Psicotécnicos','Sosegado es tranquilo; su contrario es inquieto.',null),
-('admin-navarra:28-21a104fab0','admin-navarra',28,'Señala el antónimo de «pródigo»:','["Tacaño", "Espléndido", "Generoso", "Derrochador"]'::jsonb,0,'Psicotécnicos','Pródigo es quien gasta o da con generosidad; su contrario es tacaño.',null),
-('admin-navarra:28-ca3ed8cd7a','admin-navarra',28,'¿Qué palabra está escrita correctamente?','["Absorber", "Absorver", "Abzorber", "Avsorber"]'::jsonb,0,'Psicotécnicos','Absorber se escribe con b en ambas sílabas («absorción» con c).',null),
-('admin-navarra:28-db56e590b9','admin-navarra',28,'¿Cuál de estas palabras está bien escrita?','["Exhaustivo", "Eshaustivo", "Exhaustibo", "Exaustivo"]'::jsonb,0,'Psicotécnicos','Exhaustivo se escribe con h intercalada y con v.',null),
-('admin-navarra:28-9f53e5feda','admin-navarra',28,'Indica la palabra correctamente escrita:','["Adecuádo", "Hadecuado", "Adequado", "Adecuado"]'::jsonb,3,'Psicotécnicos','Adecuado se escribe con c y sin tilde (palabra llana terminada en vocal).',null),
-('admin-navarra:28-b22845ad9c','admin-navarra',28,'¿Cuál de las siguientes palabras está escrita sin faltas?','["Desahucio", "Desaucio", "Deshaucio", "Desahúcio"]'::jsonb,0,'Psicotécnicos','Desahucio lleva h intercalada entre la a y la u, y no lleva tilde.',null),
-('admin-navarra:28-cc82f5c3f2','admin-navarra',28,'¿Qué palabra NO pertenece al grupo? Martillo, destornillador, alicates, pincel, llave inglesa','["Alicates", "Destornillador", "Martillo", "Pincel"]'::jsonb,3,'Psicotécnicos','Todas son herramientas de bricolaje o mecánica salvo el pincel, que es un útil de pintura.',null),
-('admin-navarra:28-256f425878','admin-navarra',28,'¿Qué palabra NO pertenece al grupo? Ley, reglamento, orden ministerial, sentencia, real decreto','["Real decreto", "Reglamento", "Sentencia", "Orden ministerial"]'::jsonb,2,'Psicotécnicos','Todas son normas jurídicas salvo la sentencia, que es una resolución judicial.',null),
-('admin-navarra:28-10d72cf2d6','admin-navarra',28,'Libro es a biblioteca como cuadro es a:','["Pintor", "Museo", "Marco", "Pincel"]'::jsonb,1,'Psicotécnicos','Los libros se guardan y exponen en bibliotecas; los cuadros, en museos.',null),
-('admin-navarra:28-bcd0bd6c81','admin-navarra',28,'Juez es a sentencia como legislador es a:','["Tribunal", "Ley", "Parlamento", "Juicio"]'::jsonb,1,'Psicotécnicos','El juez dicta sentencias; el legislador aprueba leyes.',null),
-('admin-navarra:28-f5c2cbff66','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
-Unidad | Marzo | Abril | Mayo | Junio
-Registro | 196 | 117 | 125 | 226
-Personal | 67 | 191 | 85 | 187
-Contratación | 107 | 109 | 68 | 206
-Información | 121 | 65 | 207 | 86
-¿Cuántos expedientes más tramitó Registro en marzo que en abril?','["99", "79", "84", "78"]'::jsonb,1,'Psicotécnicos','196 − 117 = 79.',null),
-('admin-navarra:28-1ca5dae077','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
-Unidad | Marzo | Abril | Mayo | Junio
-Registro | 196 | 117 | 125 | 226
-Personal | 67 | 191 | 85 | 187
-Contratación | 107 | 109 | 68 | 206
-Información | 121 | 65 | 207 | 86
-¿Cuántos expedientes tramitó Información en total entre marzo y junio?','["479", "499", "488", "468"]'::jsonb,0,'Psicotécnicos','121 + 65 + 207 + 86 = 479.',null),
-('admin-navarra:28-bc37acdc72','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
-Unidad | Marzo | Abril | Mayo | Junio
-Registro | 196 | 117 | 125 | 226
-Personal | 67 | 191 | 85 | 187
-Contratación | 107 | 109 | 68 | 206
-Información | 121 | 65 | 207 | 86
-¿En qué mes hubo más expedientes sumando las cuatro filas?','["Marzo", "Abril", "Junio", "Mayo"]'::jsonb,2,'Psicotécnicos','Totales por mes: marzo, 491; abril, 482; mayo, 485; junio, 705.',null),
-('admin-navarra:28-4411978b94','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
-Sede | Febrero | Marzo | Abril | Mayo
-Sede A | 115 | 99 | 144 | 108
-Sede B | 137 | 158 | 133 | 183
-Sede C | 107 | 85 | 219 | 84
-Sede D | 121 | 223 | 192 | 212
-¿Cuántas solicitudes registró Sede D en total entre febrero y mayo?','["748", "738", "757", "627"]'::jsonb,0,'Psicotécnicos','121 + 223 + 192 + 212 = 748.',null),
-('admin-navarra:28-8a6c2000d9','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
-Sede | Febrero | Marzo | Abril | Mayo
-Sede A | 115 | 99 | 144 | 108
-Sede B | 137 | 158 | 133 | 183
-Sede C | 107 | 85 | 219 | 84
-Sede D | 121 | 223 | 192 | 212
-¿Cuántas solicitudes más registró Sede C en febrero que en marzo?','["21", "32", "22", "17"]'::jsonb,2,'Psicotécnicos','107 − 85 = 22.',null),
-('admin-navarra:28-db30ed5d2b','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
-Sede | Febrero | Marzo | Abril | Mayo
-Sede A | 115 | 99 | 144 | 108
-Sede B | 137 | 158 | 133 | 183
-Sede C | 107 | 85 | 219 | 84
-Sede D | 121 | 223 | 192 | 212
-¿Cuántas solicitudes hubo en total en mayo?','["578", "587", "596", "607"]'::jsonb,1,'Psicotécnicos','108 + 183 + 84 + 212 = 587.',null),
-('admin-navarra:28-3b7a9edf38','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
-Ventanilla | Marzo | Abril | Mayo | Junio
-Ventanilla 1 | 155 | 194 | 234 | 98
-Ventanilla 2 | 153 | 204 | 141 | 228
-Ventanilla 3 | 117 | 102 | 170 | 192
-Ventanilla 4 | 207 | 134 | 240 | 105
-¿Cuántas personas hubo en total en mayo?','["795", "785", "775", "805"]'::jsonb,1,'Psicotécnicos','234 + 141 + 170 + 240 = 785.',null),
-('admin-navarra:28-662d729be4','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
-Ventanilla | Marzo | Abril | Mayo | Junio
-Ventanilla 1 | 155 | 194 | 234 | 98
-Ventanilla 2 | 153 | 204 | 141 | 228
-Ventanilla 3 | 117 | 102 | 170 | 192
-Ventanilla 4 | 207 | 134 | 240 | 105
-¿Qué porcentaje del total de personas de junio corresponde a Ventanilla 1, redondeado a la unidad?','["21 %", "16 %", "22 %", "13 %"]'::jsonb,1,'Psicotécnicos','98 / 623 × 100 = 15,7 %, que redondeado es 16 %.',null),
-('admin-navarra:28-8f8212c08c','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
-Ventanilla | Marzo | Abril | Mayo | Junio
-Ventanilla 1 | 155 | 194 | 234 | 98
-Ventanilla 2 | 153 | 204 | 141 | 228
-Ventanilla 3 | 117 | 102 | 170 | 192
-Ventanilla 4 | 207 | 134 | 240 | 105
-¿Cuántas personas atendió Ventanilla 3 en total entre marzo y junio?','["571", "601", "581", "464"]'::jsonb,2,'Psicotécnicos','117 + 102 + 170 + 192 = 581.',null),
-('admin-navarra:28-c84b9525ad','admin-navarra',28,'La tabla recoge los documentos digitalizados por cuatro auxiliares:
-Auxiliar | Marzo | Abril | Mayo | Junio
-Ana | 224 | 61 | 213 | 83
-Luis | 235 | 86 | 189 | 202
-Marta | 62 | 220 | 205 | 120
-Jorge | 163 | 150 | 157 | 199
-Sumando los cuatro meses, ¿qué auxiliar digitalizó más documentos?','["Luis", "Ana", "Jorge", "Marta"]'::jsonb,0,'Psicotécnicos','Totales: Ana, 581; Luis, 712; Marta, 607; Jorge, 669.',null),
-('admin-navarra:28-dc883c25fd','admin-navarra',28,'La tabla recoge los documentos digitalizados por cuatro auxiliares:
-Auxiliar | Marzo | Abril | Mayo | Junio
-Ana | 224 | 61 | 213 | 83
-Luis | 235 | 86 | 189 | 202
-Marta | 62 | 220 | 205 | 120
-Jorge | 163 | 150 | 157 | 199
-¿Cuántos documentos más digitalizó Jorge en marzo que en abril?','["3", "13", "18", "23"]'::jsonb,1,'Psicotécnicos','163 − 150 = 13.',null),
-('admin-navarra:28-7c7163bc9e','admin-navarra',28,'La tabla recoge los documentos digitalizados por cuatro auxiliares:
-Auxiliar | Marzo | Abril | Mayo | Junio
-Ana | 224 | 61 | 213 | 83
-Luis | 235 | 86 | 189 | 202
-Marta | 62 | 220 | 205 | 120
-Jorge | 163 | 150 | 157 | 199
-¿Cuántos documentos hubo en total en junio?','["595", "624", "604", "613"]'::jsonb,2,'Psicotécnicos','83 + 202 + 120 + 199 = 604.',null),
-('admin-navarra:28-e32decceae','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
-Unidad | Febrero | Marzo | Abril | Mayo
-Registro | 176 | 162 | 109 | 214
-Personal | 148 | 97 | 143 | 198
-Contratación | 126 | 189 | 100 | 93
-Información | 205 | 112 | 203 | 200
-¿Cuántos expedientes más tramitó Registro en mayo que en febrero?','["58", "38", "39", "37"]'::jsonb,1,'Psicotécnicos','214 − 176 = 38.',null),
-('admin-navarra:28-bada7f57e0','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
-Unidad | Febrero | Marzo | Abril | Mayo
-Registro | 176 | 162 | 109 | 214
-Personal | 148 | 97 | 143 | 198
-Contratación | 126 | 189 | 100 | 93
-Información | 205 | 112 | 203 | 200
-¿Cuántos expedientes hubo en total en mayo?','["705", "715", "685", "696"]'::jsonb,0,'Psicotécnicos','214 + 198 + 93 + 200 = 705.',null),
-('admin-navarra:28-819b3c9547','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
-Unidad | Febrero | Marzo | Abril | Mayo
-Registro | 176 | 162 | 109 | 214
-Personal | 148 | 97 | 143 | 198
-Contratación | 126 | 189 | 100 | 93
-Información | 205 | 112 | 203 | 200
-¿Cuántos expedientes tramitó Personal en total entre febrero y mayo?','["595", "586", "438", "575"]'::jsonb,1,'Psicotécnicos','148 + 97 + 143 + 198 = 586.',null),
-('admin-navarra:28-08ec8246e0','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
-Sede | Enero | Febrero | Marzo | Abril
-Sede A | 137 | 62 | 101 | 84
-Sede B | 136 | 236 | 109 | 77
-Sede C | 62 | 170 | 107 | 115
-Sede D | 125 | 135 | 174 | 129
-¿Cuántas solicitudes registró Sede D en total entre enero y abril?','["543", "438", "583", "563"]'::jsonb,3,'Psicotécnicos','125 + 135 + 174 + 129 = 563.',null),
-('admin-navarra:28-be1d8ca1b8','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
-Sede | Enero | Febrero | Marzo | Abril
-Sede A | 137 | 62 | 101 | 84
-Sede B | 136 | 236 | 109 | 77
-Sede C | 62 | 170 | 107 | 115
-Sede D | 125 | 135 | 174 | 129
-¿En qué mes hubo más solicitudes sumando las cuatro filas?','["Enero", "Marzo", "Abril", "Febrero"]'::jsonb,3,'Psicotécnicos','Totales por mes: enero, 460; febrero, 603; marzo, 491; abril, 405.',null),
-('admin-navarra:28-a0b799f879','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
-Sede | Enero | Febrero | Marzo | Abril
-Sede A | 137 | 62 | 101 | 84
-Sede B | 136 | 236 | 109 | 77
-Sede C | 62 | 170 | 107 | 115
-Sede D | 125 | 135 | 174 | 129
-Sumando los cuatro meses, ¿qué sede registró menos solicitudes?','["Sede A", "Sede B", "Sede D", "Sede C"]'::jsonb,0,'Psicotécnicos','Totales: Sede A, 384; Sede B, 558; Sede C, 454; Sede D, 563.',null),
-('admin-navarra:28-3b91af77ae','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
-Ventanilla | Marzo | Abril | Mayo | Junio
-Ventanilla 1 | 163 | 162 | 71 | 208
-Ventanilla 2 | 194 | 128 | 153 | 100
-Ventanilla 3 | 133 | 70 | 157 | 96
-Ventanilla 4 | 186 | 73 | 123 | 210
-¿Qué porcentaje del total de personas de abril corresponde a Ventanilla 3, redondeado a la unidad?','["19 %", "11 %", "10 %", "16 %"]'::jsonb,3,'Psicotécnicos','70 / 433 × 100 = 16,2 %, que redondeado es 16 %.',null),
-('admin-navarra:28-ffc8c3a7fa','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
-Ventanilla | Marzo | Abril | Mayo | Junio
-Ventanilla 1 | 163 | 162 | 71 | 208
-Ventanilla 2 | 194 | 128 | 153 | 100
-Ventanilla 3 | 133 | 70 | 157 | 96
-Ventanilla 4 | 186 | 73 | 123 | 210
-Sumando los cuatro meses, ¿qué ventanilla atendió más personas?','["Ventanilla 3", "Ventanilla 4", "Ventanilla 2", "Ventanilla 1"]'::jsonb,3,'Psicotécnicos','Totales: Ventanilla 1, 604; Ventanilla 2, 575; Ventanilla 3, 456; Ventanilla 4, 592.',null),
-('admin-navarra:28-bf8e84dbe0','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
-Ventanilla | Marzo | Abril | Mayo | Junio
-Ventanilla 1 | 163 | 162 | 71 | 208
-Ventanilla 2 | 194 | 128 | 153 | 100
-Ventanilla 3 | 133 | 70 | 157 | 96
-Ventanilla 4 | 186 | 73 | 123 | 210
-¿Cuántas personas atendió Ventanilla 4 en total entre marzo y junio?','["602", "592", "581", "406"]'::jsonb,1,'Psicotécnicos','186 + 73 + 123 + 210 = 592.',null),
-('admin-navarra:28-b24b514544','admin-navarra',28,'La tabla recoge los documentos digitalizados por cuatro auxiliares:
-Auxiliar | Marzo | Abril | Mayo | Junio
-Ana | 193 | 68 | 66 | 215
-Luis | 128 | 89 | 109 | 112
-Marta | 239 | 87 | 179 | 151
-Jorge | 151 | 187 | 139 | 119
-¿En qué mes hubo más documentos sumando las cuatro filas?','["Mayo", "Marzo", "Abril", "Junio"]'::jsonb,1,'Psicotécnicos','Totales por mes: marzo, 711; abril, 431; mayo, 493; junio, 597.',null),
-('admin-navarra:28-996053545b','admin-navarra',28,'La tabla recoge los documentos digitalizados por cuatro auxiliares:
-Auxiliar | Marzo | Abril | Mayo | Junio
-Ana | 193 | 68 | 66 | 215
-Luis | 128 | 89 | 109 | 112
-Marta | 239 | 87 | 179 | 151
-Jorge | 151 | 187 | 139 | 119
-¿Cuántos documentos digitalizó Jorge en total entre marzo y junio?','["616", "606", "445", "596"]'::jsonb,3,'Psicotécnicos','151 + 187 + 139 + 119 = 596.',null),
-('admin-navarra:28-4f4e58eaf8','admin-navarra',28,'La tabla recoge los documentos digitalizados por cuatro auxiliares:
-Auxiliar | Marzo | Abril | Mayo | Junio
-Ana | 193 | 68 | 66 | 215
-Luis | 128 | 89 | 109 | 112
-Marta | 239 | 87 | 179 | 151
-Jorge | 151 | 187 | 139 | 119
-¿Cuántos documentos más digitalizó Jorge en abril que en mayo?','["53", "43", "48", "58"]'::jsonb,2,'Psicotécnicos','187 − 139 = 48.',null),
-('admin-navarra:28-d1cfcc644c','admin-navarra',28,'La tabla recoge los documentos digitalizados por cuatro auxiliares:
-Auxiliar | Marzo | Abril | Mayo | Junio
-Ana | 193 | 68 | 66 | 215
-Luis | 128 | 89 | 109 | 112
-Marta | 239 | 87 | 179 | 151
-Jorge | 151 | 187 | 139 | 119
-¿Qué porcentaje del total de documentos de abril corresponde a Marta, redondeado a la unidad?','["17 %", "15 %", "26 %", "20 %"]'::jsonb,3,'Psicotécnicos','87 / 431 × 100 = 20,2 %, que redondeado es 20 %.',null),
-('admin-navarra:28-b51daede4b','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
-Unidad | Febrero | Marzo | Abril | Mayo
-Registro | 198 | 154 | 73 | 196
-Personal | 103 | 140 | 100 | 128
-Contratación | 104 | 184 | 235 | 60
-Información | 192 | 171 | 74 | 82
-¿En qué mes hubo más expedientes sumando las cuatro filas?','["Abril", "Mayo", "Febrero", "Marzo"]'::jsonb,3,'Psicotécnicos','Totales por mes: febrero, 597; marzo, 649; abril, 482; mayo, 466.',null),
-('admin-navarra:28-02a3ef22a9','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
-Unidad | Febrero | Marzo | Abril | Mayo
-Registro | 198 | 154 | 73 | 196
-Personal | 103 | 140 | 100 | 128
-Contratación | 104 | 184 | 235 | 60
-Información | 192 | 171 | 74 | 82
-¿Qué porcentaje del total de expedientes de febrero corresponde a Personal, redondeado a la unidad?','["14 %", "23 %", "17 %", "20 %"]'::jsonb,2,'Psicotécnicos','103 / 597 × 100 = 17,3 %, que redondeado es 17 %.',null),
-('admin-navarra:28-6a591aba48','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
-Unidad | Febrero | Marzo | Abril | Mayo
-Registro | 198 | 154 | 73 | 196
-Personal | 103 | 140 | 100 | 128
-Contratación | 104 | 184 | 235 | 60
-Información | 192 | 171 | 74 | 82
-¿Cuántos expedientes tramitó Registro en total entre febrero y mayo?','["621", "423", "601", "630"]'::jsonb,0,'Psicotécnicos','198 + 154 + 73 + 196 = 621.',null),
-('admin-navarra:28-6294a933f9','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
-Unidad | Febrero | Marzo | Abril | Mayo
-Registro | 198 | 154 | 73 | 196
-Personal | 103 | 140 | 100 | 128
-Contratación | 104 | 184 | 235 | 60
-Información | 192 | 171 | 74 | 82
-Sumando los cuatro meses, ¿qué unidad tramitó menos expedientes?','["Personal", "Información", "Registro", "Contratación"]'::jsonb,0,'Psicotécnicos','Totales: Registro, 621; Personal, 471; Contratación, 583; Información, 519.',null),
-('admin-navarra:28-ed5961649b','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
-Sede | Febrero | Marzo | Abril | Mayo
-Sede A | 150 | 174 | 220 | 231
-Sede B | 228 | 170 | 214 | 150
-Sede C | 112 | 149 | 104 | 64
-Sede D | 235 | 71 | 120 | 161
-¿Cuántas solicitudes hubo en total en marzo?','["564", "584", "573", "555"]'::jsonb,0,'Psicotécnicos','174 + 170 + 149 + 71 = 564.',null),
-('admin-navarra:28-2350a07ff1','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
-Sede | Febrero | Marzo | Abril | Mayo
-Sede A | 150 | 174 | 220 | 231
-Sede B | 228 | 170 | 214 | 150
-Sede C | 112 | 149 | 104 | 64
-Sede D | 235 | 71 | 120 | 161
-Sumando los cuatro meses, ¿qué sede registró menos solicitudes?','["Sede D", "Sede A", "Sede B", "Sede C"]'::jsonb,3,'Psicotécnicos','Totales: Sede A, 775; Sede B, 762; Sede C, 429; Sede D, 587.',null),
-('admin-navarra:28-e81be73b69','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
-Sede | Febrero | Marzo | Abril | Mayo
-Sede A | 150 | 174 | 220 | 231
-Sede B | 228 | 170 | 214 | 150
-Sede C | 112 | 149 | 104 | 64
-Sede D | 235 | 71 | 120 | 161
-¿En qué mes hubo más solicitudes sumando las cuatro filas?','["Mayo", "Marzo", "Abril", "Febrero"]'::jsonb,3,'Psicotécnicos','Totales por mes: febrero, 725; marzo, 564; abril, 658; mayo, 606.',null),
-('admin-navarra:28-310ffcb56a','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
-Ventanilla | Febrero | Marzo | Abril | Mayo
-Ventanilla 1 | 154 | 88 | 218 | 215
-Ventanilla 2 | 220 | 94 | 182 | 65
-Ventanilla 3 | 142 | 141 | 64 | 82
-Ventanilla 4 | 198 | 85 | 163 | 130
-¿Cuántas personas más atendió Ventanilla 2 en abril que en marzo?','["88", "108", "87", "98"]'::jsonb,0,'Psicotécnicos','182 − 94 = 88.',null),
-('admin-navarra:28-a92bbcef95','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
-Ventanilla | Febrero | Marzo | Abril | Mayo
-Ventanilla 1 | 154 | 88 | 218 | 215
-Ventanilla 2 | 220 | 94 | 182 | 65
-Ventanilla 3 | 142 | 141 | 64 | 82
-Ventanilla 4 | 198 | 85 | 163 | 130
-Sumando los cuatro meses, ¿qué ventanilla atendió menos personas?','["Ventanilla 4", "Ventanilla 2", "Ventanilla 3", "Ventanilla 1"]'::jsonb,2,'Psicotécnicos','Totales: Ventanilla 1, 675; Ventanilla 2, 561; Ventanilla 3, 429; Ventanilla 4, 576.',null),
-('admin-navarra:28-b8cae3f6ac','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
-Ventanilla | Febrero | Marzo | Abril | Mayo
-Ventanilla 1 | 154 | 88 | 218 | 215
-Ventanilla 2 | 220 | 94 | 182 | 65
-Ventanilla 3 | 142 | 141 | 64 | 82
-Ventanilla 4 | 198 | 85 | 163 | 130
-¿Cuántas personas hubo en total en mayo?','["492", "502", "483", "501"]'::jsonb,0,'Psicotécnicos','215 + 65 + 82 + 130 = 492.',null),
-('admin-navarra:28-1a03f51338','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
-Ventanilla | Febrero | Marzo | Abril | Mayo
-Ventanilla 1 | 154 | 88 | 218 | 215
-Ventanilla 2 | 220 | 94 | 182 | 65
-Ventanilla 3 | 142 | 141 | 64 | 82
-Ventanilla 4 | 198 | 85 | 163 | 130
-¿Cuántas personas atendió Ventanilla 1 en total entre febrero y mayo?','["675", "521", "685", "664"]'::jsonb,0,'Psicotécnicos','154 + 88 + 218 + 215 = 675.',null),
-('admin-navarra:28-eec4d91d8b','admin-navarra',28,'La tabla recoge los documentos digitalizados por cuatro auxiliares:
-Auxiliar | Marzo | Abril | Mayo | Junio
-Ana | 103 | 126 | 71 | 61
-Luis | 87 | 215 | 222 | 108
-Marta | 137 | 91 | 227 | 212
-Jorge | 237 | 139 | 191 | 118
-¿Cuántos documentos digitalizó Marta en total entre marzo y junio?','["687", "667", "676", "530"]'::jsonb,1,'Psicotécnicos','137 + 91 + 227 + 212 = 667.',null),
-('admin-navarra:28-c9bb986b93','admin-navarra',28,'La tabla recoge los documentos digitalizados por cuatro auxiliares:
-Auxiliar | Marzo | Abril | Mayo | Junio
-Ana | 103 | 126 | 71 | 61
-Luis | 87 | 215 | 222 | 108
-Marta | 137 | 91 | 227 | 212
-Jorge | 237 | 139 | 191 | 118
-¿Cuántos documentos más digitalizó Luis en mayo que en marzo?','["135", "125", "136", "134"]'::jsonb,0,'Psicotécnicos','222 − 87 = 135.',null),
-('admin-navarra:28-57edc96197','admin-navarra',28,'La tabla recoge los documentos digitalizados por cuatro auxiliares:
-Auxiliar | Marzo | Abril | Mayo | Junio
-Ana | 103 | 126 | 71 | 61
-Luis | 87 | 215 | 222 | 108
-Marta | 137 | 91 | 227 | 212
-Jorge | 237 | 139 | 191 | 118
-¿En qué mes hubo más documentos sumando las cuatro filas?','["Mayo", "Marzo", "Abril", "Junio"]'::jsonb,0,'Psicotécnicos','Totales por mes: marzo, 564; abril, 571; mayo, 711; junio, 499.',null),
-('admin-navarra:28-0caf60a709','admin-navarra',28,'La tabla recoge los documentos digitalizados por cuatro auxiliares:
-Auxiliar | Marzo | Abril | Mayo | Junio
-Ana | 103 | 126 | 71 | 61
-Luis | 87 | 215 | 222 | 108
-Marta | 137 | 91 | 227 | 212
-Jorge | 237 | 139 | 191 | 118
-Sumando los cuatro meses, ¿qué auxiliar digitalizó menos documentos?','["Marta", "Luis", "Jorge", "Ana"]'::jsonb,3,'Psicotécnicos','Totales: Ana, 361; Luis, 632; Marta, 667; Jorge, 685.',null),
-('admin-navarra:28-4ef2b64f3f','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
-Unidad | Marzo | Abril | Mayo | Junio
-Registro | 198 | 204 | 116 | 220
-Personal | 126 | 218 | 217 | 170
-Contratación | 136 | 150 | 122 | 162
-Información | 154 | 153 | 88 | 61
-¿Cuántos expedientes hubo en total en mayo?','["543", "533", "523", "553"]'::jsonb,0,'Psicotécnicos','116 + 217 + 122 + 88 = 543.',null),
-('admin-navarra:28-883272714e','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
-Unidad | Marzo | Abril | Mayo | Junio
-Registro | 198 | 204 | 116 | 220
-Personal | 126 | 218 | 217 | 170
-Contratación | 136 | 150 | 122 | 162
-Información | 154 | 153 | 88 | 61
-¿En qué mes hubo más expedientes sumando las cuatro filas?','["Marzo", "Mayo", "Abril", "Junio"]'::jsonb,2,'Psicotécnicos','Totales por mes: marzo, 614; abril, 725; mayo, 543; junio, 613.',null),
-('admin-navarra:28-26fdfa0b1d','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
-Unidad | Marzo | Abril | Mayo | Junio
-Registro | 198 | 204 | 116 | 220
-Personal | 126 | 218 | 217 | 170
-Contratación | 136 | 150 | 122 | 162
-Información | 154 | 153 | 88 | 61
-¿Cuántos expedientes más tramitó Registro en abril que en mayo?','["87", "108", "78", "88"]'::jsonb,3,'Psicotécnicos','204 − 116 = 88.',null),
-('admin-navarra:28-9c50733745','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
-Sede | Febrero | Marzo | Abril | Mayo
-Sede A | 211 | 62 | 206 | 95
-Sede B | 240 | 120 | 143 | 221
-Sede C | 69 | 186 | 147 | 121
-Sede D | 224 | 115 | 66 | 87
-¿Cuántas solicitudes registró Sede C en total entre febrero y mayo?','["523", "532", "513", "503"]'::jsonb,0,'Psicotécnicos','69 + 186 + 147 + 121 = 523.',null),
-('admin-navarra:28-426745c33b','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
-Sede | Febrero | Marzo | Abril | Mayo
-Sede A | 211 | 62 | 206 | 95
-Sede B | 240 | 120 | 143 | 221
-Sede C | 69 | 186 | 147 | 121
-Sede D | 224 | 115 | 66 | 87
-¿En qué mes hubo más solicitudes sumando las cuatro filas?','["Marzo", "Mayo", "Abril", "Febrero"]'::jsonb,3,'Psicotécnicos','Totales por mes: febrero, 744; marzo, 483; abril, 562; mayo, 524.',null),
-('admin-navarra:28-833b7fb619','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
-Sede | Febrero | Marzo | Abril | Mayo
-Sede A | 211 | 62 | 206 | 95
-Sede B | 240 | 120 | 143 | 221
-Sede C | 69 | 186 | 147 | 121
-Sede D | 224 | 115 | 66 | 87
-Sumando los cuatro meses, ¿qué sede registró menos solicitudes?','["Sede D", "Sede A", "Sede C", "Sede B"]'::jsonb,0,'Psicotécnicos','Totales: Sede A, 574; Sede B, 724; Sede C, 523; Sede D, 492.',null),
-('admin-navarra:28-3e2e661b6b','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
-Sede | Febrero | Marzo | Abril | Mayo
-Sede A | 211 | 62 | 206 | 95
-Sede B | 240 | 120 | 143 | 221
-Sede C | 69 | 186 | 147 | 121
-Sede D | 224 | 115 | 66 | 87
-¿Cuántas solicitudes más registró Sede C en abril que en mayo?','["27", "16", "26", "21"]'::jsonb,2,'Psicotécnicos','147 − 121 = 26.',null),
-('admin-navarra:28-c1b336bd7a','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
-Ventanilla | Marzo | Abril | Mayo | Junio
-Ventanilla 1 | 183 | 73 | 82 | 209
-Ventanilla 2 | 122 | 69 | 77 | 91
-Ventanilla 3 | 163 | 224 | 176 | 168
-Ventanilla 4 | 131 | 220 | 65 | 214
-¿Cuántas personas más atendió Ventanilla 1 en marzo que en mayo?','["100", "102", "101", "106"]'::jsonb,2,'Psicotécnicos','183 − 82 = 101.',null),
-('admin-navarra:28-d742f99359','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
-Ventanilla | Marzo | Abril | Mayo | Junio
-Ventanilla 1 | 183 | 73 | 82 | 209
-Ventanilla 2 | 122 | 69 | 77 | 91
-Ventanilla 3 | 163 | 224 | 176 | 168
-Ventanilla 4 | 131 | 220 | 65 | 214
-Sumando los cuatro meses, ¿qué ventanilla atendió menos personas?','["Ventanilla 3", "Ventanilla 4", "Ventanilla 1", "Ventanilla 2"]'::jsonb,3,'Psicotécnicos','Totales: Ventanilla 1, 547; Ventanilla 2, 359; Ventanilla 3, 731; Ventanilla 4, 630.',null),
-('admin-navarra:28-a432f92446','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
-Ventanilla | Marzo | Abril | Mayo | Junio
-Ventanilla 1 | 183 | 73 | 82 | 209
-Ventanilla 2 | 122 | 69 | 77 | 91
-Ventanilla 3 | 163 | 224 | 176 | 168
-Ventanilla 4 | 131 | 220 | 65 | 214
-¿Cuántas personas hubo en total en mayo?','["400", "409", "380", "420"]'::jsonb,0,'Psicotécnicos','82 + 77 + 176 + 65 = 400.',null),
-('admin-navarra:28-750d9c8fb8','admin-navarra',28,'La tabla recoge los documentos digitalizados por cuatro auxiliares:
-Auxiliar | Febrero | Marzo | Abril | Mayo
-Ana | 60 | 142 | 106 | 218
-Luis | 169 | 100 | 103 | 193
-Marta | 180 | 79 | 231 | 137
-Jorge | 121 | 91 | 221 | 167
-¿Cuántos documentos hubo en total en marzo?','["412", "402", "421", "432"]'::jsonb,0,'Psicotécnicos','142 + 100 + 79 + 91 = 412.',null),
-('admin-navarra:28-5f55221c3d','admin-navarra',28,'La tabla recoge los documentos digitalizados por cuatro auxiliares:
-Auxiliar | Febrero | Marzo | Abril | Mayo
-Ana | 60 | 142 | 106 | 218
-Luis | 169 | 100 | 103 | 193
-Marta | 180 | 79 | 231 | 137
-Jorge | 121 | 91 | 221 | 167
-¿Qué porcentaje del total de documentos de abril corresponde a Ana, redondeado a la unidad?','["10 %", "13 %", "19 %", "16 %"]'::jsonb,3,'Psicotécnicos','106 / 661 × 100 = 16,0 %, que redondeado es 16 %.',null),
-('admin-navarra:28-ddba7292d9','admin-navarra',28,'La tabla recoge los documentos digitalizados por cuatro auxiliares:
-Auxiliar | Febrero | Marzo | Abril | Mayo
-Ana | 60 | 142 | 106 | 218
-Luis | 169 | 100 | 103 | 193
-Marta | 180 | 79 | 231 | 137
-Jorge | 121 | 91 | 221 | 167
-¿Cuántos documentos digitalizó Marta en total entre febrero y mayo?','["636", "616", "617", "627"]'::jsonb,3,'Psicotécnicos','180 + 79 + 231 + 137 = 627.',null),
-('admin-navarra:28-126e336319','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
-Unidad | Enero | Febrero | Marzo | Abril
-Registro | 209 | 75 | 169 | 161
-Personal | 134 | 211 | 219 | 90
-Contratación | 201 | 170 | 155 | 156
-Información | 105 | 187 | 78 | 201
-¿En qué mes hubo más expedientes sumando las cuatro filas?','["Febrero", "Abril", "Enero", "Marzo"]'::jsonb,2,'Psicotécnicos','Totales por mes: enero, 649; febrero, 643; marzo, 621; abril, 608.',null),
-('admin-navarra:28-0fcfaee0b1','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
-Unidad | Enero | Febrero | Marzo | Abril
-Registro | 209 | 75 | 169 | 161
-Personal | 134 | 211 | 219 | 90
-Contratación | 201 | 170 | 155 | 156
-Información | 105 | 187 | 78 | 201
-¿Qué porcentaje del total de expedientes de marzo corresponde a Registro, redondeado a la unidad?','["21 %", "30 %", "27 %", "22 %"]'::jsonb,2,'Psicotécnicos','169 / 621 × 100 = 27,2 %, que redondeado es 27 %.',null),
-('admin-navarra:28-8efbf32170','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
-Unidad | Enero | Febrero | Marzo | Abril
-Registro | 209 | 75 | 169 | 161
-Personal | 134 | 211 | 219 | 90
-Contratación | 201 | 170 | 155 | 156
-Información | 105 | 187 | 78 | 201
-¿Cuántos expedientes más tramitó Registro en enero que en febrero?','["124", "154", "135", "134"]'::jsonb,3,'Psicotécnicos','209 − 75 = 134.',null),
-('admin-navarra:28-c4253dc0e9','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
-Unidad | Enero | Febrero | Marzo | Abril
-Registro | 209 | 75 | 169 | 161
-Personal | 134 | 211 | 219 | 90
-Contratación | 201 | 170 | 155 | 156
-Información | 105 | 187 | 78 | 201
-Sumando los cuatro meses, ¿qué unidad tramitó más expedientes?','["Información", "Contratación", "Registro", "Personal"]'::jsonb,1,'Psicotécnicos','Totales: Registro, 614; Personal, 654; Contratación, 682; Información, 571.',null),
-('admin-navarra:28-cb2ce17cd6','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
-Sede | Enero | Febrero | Marzo | Abril
-Sede A | 116 | 100 | 225 | 138
-Sede B | 82 | 233 | 130 | 182
-Sede C | 78 | 152 | 197 | 197
-Sede D | 143 | 222 | 121 | 187
-¿Cuántas solicitudes registró Sede A en total entre enero y abril?','["568", "588", "579", "569"]'::jsonb,2,'Psicotécnicos','116 + 100 + 225 + 138 = 579.',null),
-('admin-navarra:28-e1a22e99a4','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
-Sede | Enero | Febrero | Marzo | Abril
-Sede A | 116 | 100 | 225 | 138
-Sede B | 82 | 233 | 130 | 182
-Sede C | 78 | 152 | 197 | 197
-Sede D | 143 | 222 | 121 | 187
-¿Cuántas solicitudes más registró Sede D en febrero que en abril?','["34", "35", "36", "30"]'::jsonb,1,'Psicotécnicos','222 − 187 = 35.',null),
-('admin-navarra:28-597363cb4d','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
-Sede | Enero | Febrero | Marzo | Abril
-Sede A | 116 | 100 | 225 | 138
-Sede B | 82 | 233 | 130 | 182
-Sede C | 78 | 152 | 197 | 197
-Sede D | 143 | 222 | 121 | 187
-¿En qué mes hubo más solicitudes sumando las cuatro filas?','["Abril", "Enero", "Marzo", "Febrero"]'::jsonb,3,'Psicotécnicos','Totales por mes: enero, 419; febrero, 707; marzo, 673; abril, 704.',null),
-('admin-navarra:28-d6a75fd093','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
-Ventanilla | Marzo | Abril | Mayo | Junio
-Ventanilla 1 | 210 | 179 | 159 | 178
-Ventanilla 2 | 88 | 90 | 137 | 214
-Ventanilla 3 | 201 | 198 | 224 | 78
-Ventanilla 4 | 141 | 121 | 82 | 101
-Sumando los cuatro meses, ¿qué ventanilla atendió menos personas?','["Ventanilla 4", "Ventanilla 2", "Ventanilla 1", "Ventanilla 3"]'::jsonb,0,'Psicotécnicos','Totales: Ventanilla 1, 726; Ventanilla 2, 529; Ventanilla 3, 701; Ventanilla 4, 445.',null),
-('admin-navarra:28-c66cdc1765','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
-Ventanilla | Marzo | Abril | Mayo | Junio
-Ventanilla 1 | 210 | 179 | 159 | 178
-Ventanilla 2 | 88 | 90 | 137 | 214
-Ventanilla 3 | 201 | 198 | 224 | 78
-Ventanilla 4 | 141 | 121 | 82 | 101
-¿Cuántas personas atendió Ventanilla 1 en total entre marzo y junio?','["726", "716", "736", "516"]'::jsonb,0,'Psicotécnicos','210 + 179 + 159 + 178 = 726.',null),
-('admin-navarra:28-00c9b070ad','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en quinto lugar? Gascón, Garrido, Garcés, Garzón, Gallego, Gálvez','["Gallego", "Garzón", "Garrido", "Gascón"]'::jsonb,1,'Psicotécnicos','Orden alfabético: Gallego, Gálvez, Garcés, Garrido, Garzón, Gascón. La tilde no cuenta y la Ñ va después de la N.',null),
-('admin-navarra:28-24fca88a85','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en tercer lugar? Martín, Marco, Mata, Matas, Marín, Mas','["Marco", "Marín", "Mas", "Martín"]'::jsonb,3,'Psicotécnicos','Orden alfabético: Marco, Marín, Martín, Mas, Mata, Matas. La tilde no cuenta y la Ñ va después de la N.',null),
-('admin-navarra:28-610b9dbeac','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en tercer lugar? Pereira, Perea, Pena, Peña, Pérez, Peral','["Pena", "Perea", "Peral", "Peña"]'::jsonb,2,'Psicotécnicos','Orden alfabético: Pena, Peña, Peral, Perea, Pereira, Pérez. La tilde no cuenta y la Ñ va después de la N.',null),
-('admin-navarra:28-346299c1c7','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en cuarto lugar? Salinas, Saez, Sánchez, Salas, Sandoval, Sainz','["Sandoval", "Salas", "Salinas", "Sánchez"]'::jsonb,2,'Psicotécnicos','Orden alfabético: Saez, Sainz, Salas, Salinas, Sánchez, Sandoval. La tilde no cuenta y la Ñ va después de la N.',null),
 ('admin-navarra:28-53e232412f','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en segundo lugar? Román, Rosa, Romero, Rubio, Rojas, Rojo','["Rosa", "Román", "Rojo", "Rojas"]'::jsonb,2,'Psicotécnicos','Orden alfabético: Rojas, Rojo, Román, Romero, Rosa, Rubio. La tilde no cuenta y la Ñ va después de la N.',null),
 ('admin-navarra:28-c2afe4e95c','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en segundo lugar? Nogales, Noguera, Núñez, Nava, Naranjo, Nieto','["Nava", "Nieto", "Núñez", "Naranjo"]'::jsonb,0,'Psicotécnicos','Orden alfabético: Naranjo, Nava, Nieto, Nogales, Noguera, Núñez. La tilde no cuenta y la Ñ va después de la N.',null),
 ('admin-navarra:28-72cf125b5f','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en quinto lugar? Calvo, Castro, Camacho, Campos, Casas, Casado','["Casas", "Casado", "Calvo", "Castro"]'::jsonb,0,'Psicotécnicos','Orden alfabético: Calvo, Camacho, Campos, Casado, Casas, Castro. La tilde no cuenta y la Ñ va después de la N.',null),
@@ -521,9 +59,7 @@ Ventanilla 4 | 141 | 121 | 82 | 101
 ('admin-navarra:28-a62f055b6f','admin-navarra',28,'Ordenados de menor a mayor, ¿qué número de expediente ocupa el cuarto lugar? 2026/09175, 2026/07159, 2026/05719, 2026/05197, 2026/07591','["2026/05197", "2026/05719", "2026/07591", "2026/09175"]'::jsonb,2,'Psicotécnicos','Orden: 2026/05197, 2026/05719, 2026/07159, 2026/07591, 2026/09175.',null),
 ('admin-navarra:28-7fa7580072','admin-navarra',28,'Ordenados de menor a mayor, ¿qué número de expediente ocupa el cuarto lugar? 2025/08973, 2025/09738, 2025/09873, 2025/03897, 2025/03789','["2025/03789", "2025/09738", "2025/08973", "2025/09873"]'::jsonb,1,'Psicotécnicos','Orden: 2025/03789, 2025/03897, 2025/08973, 2025/09738, 2025/09873.',null),
 ('admin-navarra:28-4e515ba39b','admin-navarra',28,'Ordenados de mayor a menor, ¿qué número de expediente ocupa el tercer lugar? 2026/05179, 2026/07195, 2026/01759, 2026/09157, 2026/09517','["2026/09157", "2026/07195", "2026/01759", "2026/05179"]'::jsonb,1,'Psicotécnicos','Orden: 2026/09517, 2026/09157, 2026/07195, 2026/05179, 2026/01759.',null),
-('admin-navarra:28-cd168d3c30','admin-navarra',28,'Ordenados de mayor a menor, ¿qué número de expediente ocupa el tercer lugar? 2025/08524, 2025/04528, 2025/02548, 2025/04852, 2025/08425','["2025/08425", "2025/08524", "2025/04852", "2025/04528"]'::jsonb,2,'Psicotécnicos','Orden: 2025/08524, 2025/08425, 2025/04852, 2025/04528, 2025/02548.',null)
-on conflict (id) do update set oposicion=excluded.oposicion,tema=excluded.tema,pregunta=excluded.pregunta,opciones=excluded.opciones,correcta=excluded.correcta,articulo=excluded.articulo,explicacion=excluded.explicacion,examen=excluded.examen;
-insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,articulo,explicacion,examen) values
+('admin-navarra:28-cd168d3c30','admin-navarra',28,'Ordenados de mayor a menor, ¿qué número de expediente ocupa el tercer lugar? 2025/08524, 2025/04528, 2025/02548, 2025/04852, 2025/08425','["2025/08425", "2025/08524", "2025/04852", "2025/04528"]'::jsonb,2,'Psicotécnicos','Orden: 2025/08524, 2025/08425, 2025/04852, 2025/04528, 2025/02548.',null),
 ('admin-navarra:28-e0a19a449d','admin-navarra',28,'Ordenados de menor a mayor, ¿qué número de expediente ocupa el tercer lugar? 2026/04206, 2026/06420, 2026/06204, 2026/00246, 2026/06240','["2026/00246", "2026/06204", "2026/06240", "2026/06420"]'::jsonb,1,'Psicotécnicos','Orden: 2026/00246, 2026/04206, 2026/06204, 2026/06240, 2026/06420.',null),
 ('admin-navarra:28-1a5c1a5349','admin-navarra',28,'Ordenados de menor a mayor, ¿qué número de expediente ocupa el tercer lugar? 2025/01597, 2025/01759, 2025/09175, 2025/09751, 2025/09517','["2025/01759", "2025/09175", "2025/09751", "2025/09517"]'::jsonb,1,'Psicotécnicos','Orden: 2025/01597, 2025/01759, 2025/09175, 2025/09517, 2025/09751.',null),
 ('admin-navarra:28-a0f371ab3b','admin-navarra',28,'Ordenados de menor a mayor, ¿qué número de expediente ocupa el tercer lugar? 2025/09840, 2025/04809, 2025/09084, 2025/00984, 2025/04980','["2025/04809", "2025/04980", "2025/09840", "2025/09084"]'::jsonb,1,'Psicotécnicos','Orden: 2025/00984, 2025/04809, 2025/04980, 2025/09084, 2025/09840.',null),
@@ -667,7 +203,9 @@ Con esta clave, ¿qué palabra corresponde al código 0585?','["TASA", "ATSA", "
 ('admin-navarra:28-9a075016a3','admin-navarra',28,'Se reparten 1.000 € entre tres unidades, A, B y C, en proporción a 2, 3 y 5. ¿Cuánto recibe A?','["100 €", "200 €", "300 €", "150 €"]'::jsonb,1,'Psicotécnicos','Hay 2 + 3 + 5 = 10 partes; cada parte vale 1.000 / 10 = 100 €. A recibe 2 × 100 = 200 €.',null),
 ('admin-navarra:28-09027d16a7','admin-navarra',28,'Una sesión de formación empieza a las 09:35 y dura 1 hora y 40 minutos. ¿A qué hora termina?','["10:15", "11:15", "11:05", "11:25"]'::jsonb,1,'Psicotécnicos','09:35 + 1 h = 10:35; + 40 min = 11:15.',null),
 ('admin-navarra:28-2d62c2ec10','admin-navarra',28,'Una sesión de formación empieza a las 11:05 y dura 3 horas y 45 minutos. ¿A qué hora termina?','["13:50", "14:50", "14:40", "15:00"]'::jsonb,1,'Psicotécnicos','11:05 + 3 h = 14:05; + 45 min = 14:50.',null),
-('admin-navarra:28-a2cb511e32','admin-navarra',28,'Una sesión de formación empieza a las 10:35 y dura 1 hora y 40 minutos. ¿A qué hora termina?','["12:25", "12:05", "11:15", "12:15"]'::jsonb,3,'Psicotécnicos','10:35 + 1 h = 11:35; + 40 min = 12:15.',null),
+('admin-navarra:28-a2cb511e32','admin-navarra',28,'Una sesión de formación empieza a las 10:35 y dura 1 hora y 40 minutos. ¿A qué hora termina?','["12:25", "12:05", "11:15", "12:15"]'::jsonb,3,'Psicotécnicos','10:35 + 1 h = 11:35; + 40 min = 12:15.',null)
+on conflict (id) do update set oposicion=excluded.oposicion,tema=excluded.tema,pregunta=excluded.pregunta,opciones=excluded.opciones,correcta=excluded.correcta,articulo=excluded.articulo,explicacion=excluded.explicacion,examen=excluded.examen;
+insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,articulo,explicacion,examen) values
 ('admin-navarra:28-92fbea5fff','admin-navarra',28,'Una sesión de formación empieza a las 12:40 y dura 3 horas y 25 minutos. ¿A qué hora termina?','["15:05", "15:55", "16:05", "16:15"]'::jsonb,2,'Psicotécnicos','12:40 + 3 h = 15:40; + 25 min = 16:05.',null),
 ('admin-navarra:28-d87e818b32','admin-navarra',28,'Una sesión de formación empieza a las 11:05 y dura 1 hora y 45 minutos. ¿A qué hora termina?','["11:50", "12:40", "13:00", "12:50"]'::jsonb,3,'Psicotécnicos','11:05 + 1 h = 12:05; + 45 min = 12:50.',null),
 ('admin-navarra:28-3c34f11bc1','admin-navarra',28,'Una sesión de formación empieza a las 11:45 y dura 3 horas y 25 minutos. ¿A qué hora termina?','["15:00", "14:10", "15:20", "15:10"]'::jsonb,3,'Psicotécnicos','11:45 + 3 h = 14:45; + 25 min = 15:10.',null),
@@ -727,9 +265,7 @@ Con esta clave, ¿qué palabra corresponde al código 0585?','["TASA", "ATSA", "
 ('admin-navarra:28-165f46be88','admin-navarra',28,'Kilogramo es a gramo como kilómetro es a:','["Litro", "Milla", "Centímetro", "Metro"]'::jsonb,3,'Psicotécnicos','Un kilogramo son 1.000 gramos y un kilómetro, 1.000 metros.',null),
 ('admin-navarra:28-c586c80aad','admin-navarra',28,'Escribir es a bolígrafo como cortar es a:','["Tela", "Tijeras", "Papel", "Recorte"]'::jsonb,1,'Psicotécnicos','Es la relación entre una acción y el instrumento con que se hace.',null),
 ('admin-navarra:28-6c919f9760','admin-navarra',28,'¿Qué palabra NO pertenece al grupo? Lunes, miércoles, enero, viernes, domingo','["Viernes", "Lunes", "Domingo", "Enero"]'::jsonb,3,'Psicotécnicos','Todas son días de la semana salvo enero, que es un mes.',null),
-('admin-navarra:28-d855a74c6d','admin-navarra',28,'¿Qué palabra NO pertenece al grupo? Congreso, Senado, Tribunal Supremo, Cortes Generales','["Tribunal Supremo", "Congreso", "Cortes Generales", "Senado"]'::jsonb,0,'Psicotécnicos','Congreso y Senado forman las Cortes Generales (poder legislativo); el Tribunal Supremo es un órgano judicial.',null)
-on conflict (id) do update set oposicion=excluded.oposicion,tema=excluded.tema,pregunta=excluded.pregunta,opciones=excluded.opciones,correcta=excluded.correcta,articulo=excluded.articulo,explicacion=excluded.explicacion,examen=excluded.examen;
-insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,articulo,explicacion,examen) values
+('admin-navarra:28-d855a74c6d','admin-navarra',28,'¿Qué palabra NO pertenece al grupo? Congreso, Senado, Tribunal Supremo, Cortes Generales','["Tribunal Supremo", "Congreso", "Cortes Generales", "Senado"]'::jsonb,0,'Psicotécnicos','Congreso y Senado forman las Cortes Generales (poder legislativo); el Tribunal Supremo es un órgano judicial.',null),
 ('admin-navarra:28-3426660099','admin-navarra',28,'¿Qué palabra NO pertenece al grupo? Word, Excel, PowerPoint, Windows, Outlook','["Excel", "PowerPoint", "Windows", "Outlook"]'::jsonb,2,'Psicotécnicos','Todas son aplicaciones de Microsoft 365 salvo Windows, que es el sistema operativo.',null),
 ('admin-navarra:28-ee96126921','admin-navarra',28,'¿Qué palabra NO pertenece al grupo? Cuadrado, triángulo, rombo, cubo, pentágono','["Cubo", "Pentágono", "Rombo", "Triángulo"]'::jsonb,0,'Psicotécnicos','Todas son figuras planas salvo el cubo, que es un cuerpo geométrico.',null),
 ('admin-navarra:28-9864a282f9','admin-navarra',28,'¿Qué palabra NO pertenece al grupo? Alcalde, concejal, pleno, senador, junta de gobierno local','["Senador", "Concejal", "Alcalde", "Pleno"]'::jsonb,0,'Psicotécnicos','Todos son órganos o cargos municipales salvo el senador.',null),
@@ -1449,7 +985,9 @@ Educación | 1
 Hacienda | 5
 Personal | 2
 Vivienda | 9
-¿Qué clave lleva una factura de Educación de 2026?','["C1-26", "F5-26", "F1-27", "F1-26"]'::jsonb,3,'Psicotécnicos','Factura = F; Educación = 1; año 2026 → F1-26.',null),
+¿Qué clave lleva una factura de Educación de 2026?','["C1-26", "F5-26", "F1-27", "F1-26"]'::jsonb,3,'Psicotécnicos','Factura = F; Educación = 1; año 2026 → F1-26.',null)
+on conflict (id) do update set oposicion=excluded.oposicion,tema=excluded.tema,pregunta=excluded.pregunta,opciones=excluded.opciones,correcta=excluded.correcta,articulo=excluded.articulo,explicacion=excluded.explicacion,examen=excluded.examen;
+insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,articulo,explicacion,examen) values
 ('admin-navarra:28-1a8cf36ec5','admin-navarra',28,'En un registro, cada documento recibe una clave con la letra del tipo, el número de la unidad y las dos últimas cifras del año (por ejemplo, I6-25 es un documento de tipo informe de Sanidad de 2025).
 Tipo | Letra
 Informe | I
@@ -1785,5 +1323,136 @@ Sanidad | 3
 ('admin-navarra:28-9961de94bc','admin-navarra',28,'Entre dos departamentos tienen 36 empleados y uno tiene el triple que el otro. ¿Cuántos tiene el más grande?','["9", "24", "27", "30"]'::jsonb,2,'Psicotécnicos','x + 3x = 36 → x = 9; el grande tiene 3 × 9 = 27.',null),
 ('admin-navarra:28-28096f583c','admin-navarra',28,'Calcula: (−4) × 9 − (−20) ÷ 2','["−24", "26", "−46", "−26"]'::jsonb,3,'Psicotécnicos','Primero multiplicaciones y divisiones: (−4) × 9 = −36; (−20) ÷ 2 = −10. Después: −36 − (−10) = −26.',null),
 ('admin-navarra:28-2937f6c4e1','admin-navarra',28,'Calcula: (−2) × 8 − (−6) ÷ 2','["−19", "−11", "13", "−13"]'::jsonb,3,'Psicotécnicos','Primero multiplicaciones y divisiones: (−2) × 8 = −16; (−6) ÷ 2 = −3. Después: −16 − (−3) = −13.',null),
-('admin-navarra:28-0410f6ab20','admin-navarra',28,'Calcula: (−6) × 8 − (−12) ÷ (−2)','["−42", "−52", "−54", "54"]'::jsonb,2,'Psicotécnicos','Primero multiplicaciones y divisiones: (−6) × 8 = −48; (−12) ÷ (−2) = 6. Después: −48 − 6 = −54.',null)
+('admin-navarra:28-0410f6ab20','admin-navarra',28,'Calcula: (−6) × 8 − (−12) ÷ (−2)','["−42", "−52", "−54", "54"]'::jsonb,2,'Psicotécnicos','Primero multiplicaciones y divisiones: (−6) × 8 = −48; (−12) ÷ (−2) = 6. Después: −48 − 6 = −54.',null),
+('admin-navarra:28-ef4a05e204','admin-navarra',28,'Calcula: (−8) × 2 − (−18) ÷ 2','["−25", "−7", "7", "−5"]'::jsonb,1,'Psicotécnicos','Primero multiplicaciones y divisiones: (−8) × 2 = −16; (−18) ÷ 2 = −9. Después: −16 − (−9) = −7.',null),
+('admin-navarra:28-187990693b','admin-navarra',28,'Calcula: (−5) × 6 − (−12) ÷ (−2)','["−24", "−36", "−34", "36"]'::jsonb,1,'Psicotécnicos','Primero multiplicaciones y divisiones: (−5) × 6 = −30; (−12) ÷ (−2) = 6. Después: −30 − 6 = −36.',null),
+('admin-navarra:28-8278396d86','admin-navarra',28,'Calcula: (−8) × 5 − (−14) ÷ 2','["33", "−33", "−47", "−31"]'::jsonb,1,'Psicotécnicos','Primero multiplicaciones y divisiones: (−8) × 5 = −40; (−14) ÷ 2 = −7. Después: −40 − (−7) = −33.',null),
+('admin-navarra:28-83fa8aaa1f','admin-navarra',28,'Calcula: (−2) × 4 − (−16) ÷ 2','["−16", "2", "−2", "0"]'::jsonb,3,'Psicotécnicos','Primero multiplicaciones y divisiones: (−2) × 4 = −8; (−16) ÷ 2 = −8. Después: −8 − (−8) = 0.',null),
+('admin-navarra:28-290eec76c6','admin-navarra',28,'Calcula: (−5) × 8 − (−24) ÷ (−2)','["−28", "52", "−52", "−50"]'::jsonb,2,'Psicotécnicos','Primero multiplicaciones y divisiones: (−5) × 8 = −40; (−24) ÷ (−2) = 12. Después: −40 − 12 = −52.',null),
+('admin-navarra:28-ad5bfe5747','admin-navarra',28,'Calcula: (−1) × 9 − (−6) ÷ 2','["−12", "−6", "6", "−4"]'::jsonb,1,'Psicotécnicos','Primero multiplicaciones y divisiones: (−1) × 9 = −9; (−6) ÷ 2 = −3. Después: −9 − (−3) = −6.',null),
+('admin-navarra:28-86af07cda7','admin-navarra',28,'Calcula: (−3) × 9 − (−4) ÷ 2','["−25", "−29", "25", "−23"]'::jsonb,0,'Psicotécnicos','Primero multiplicaciones y divisiones: (−3) × 9 = −27; (−4) ÷ 2 = −2. Después: −27 − (−2) = −25.',null),
+('admin-navarra:28-02db83ac8d','admin-navarra',28,'En una caja hay 2 bolas rojas, 5 azules y 2 verdes. Si se saca una al azar, ¿qué probabilidad hay de que sea roja?','["1/3", "7/9", "2/7", "2/9"]'::jsonb,3,'Psicotécnicos','Casos favorables / casos posibles = 2 / 9.',null),
+('admin-navarra:28-595ca58776','admin-navarra',28,'En una caja hay 5 bolas rojas, 3 azules y 6 verdes. Si se saca una al azar, ¿qué probabilidad hay de que sea verde?','["3/7", "3/4", "4/7", "1/2"]'::jsonb,0,'Psicotécnicos','Casos favorables / casos posibles = 6 / 14 = 3/7.',null),
+('admin-navarra:28-c23a9cc16e','admin-navarra',28,'En una caja hay 1 bola roja, 8 azules y 3 verdes. Si se saca una al azar, ¿qué probabilidad hay de que sea azul?','["3/4", "2/3", "1/3", "7/12"]'::jsonb,1,'Psicotécnicos','Casos favorables / casos posibles = 8 / 12 = 2/3.',null),
+('admin-navarra:28-950072841b','admin-navarra',28,'En una caja hay 7 bolas rojas, 4 azules y 6 verdes. Si se saca una al azar, ¿qué probabilidad hay de que sea azul?','["13/17", "4/13", "4/17", "5/17"]'::jsonb,2,'Psicotécnicos','Casos favorables / casos posibles = 4 / 17.',null),
+('admin-navarra:28-18c022019e','admin-navarra',28,'En una caja hay 1 bola roja, 2 azules y 5 verdes. Si se saca una al azar, ¿qué probabilidad hay de que sea azul?','["3/8", "1/4", "3/4", "1/3"]'::jsonb,1,'Psicotécnicos','Casos favorables / casos posibles = 2 / 8 = 1/4.',null),
+('admin-navarra:28-58e6557fb5','admin-navarra',28,'En una caja hay 8 bolas rojas, 7 azules y 4 verdes. Si se saca una al azar, ¿qué probabilidad hay de que sea azul?','["8/19", "7/12", "7/19", "12/19"]'::jsonb,2,'Psicotécnicos','Casos favorables / casos posibles = 7 / 19.',null),
+('admin-navarra:28-13f223ec60','admin-navarra',28,'En una caja hay 5 bolas rojas, 7 azules y 3 verdes. Si se saca una al azar, ¿qué probabilidad hay de que sea verde?','["4/15", "4/5", "1/5", "1/4"]'::jsonb,2,'Psicotécnicos','Casos favorables / casos posibles = 3 / 15 = 1/5.',null),
+('admin-navarra:28-0715527827','admin-navarra',28,'En una caja hay 2 bolas rojas, 7 azules y 3 verdes. Si se saca una al azar, ¿qué probabilidad hay de que sea verde?','["3/4", "3/13", "1/4", "1/3"]'::jsonb,2,'Psicotécnicos','Casos favorables / casos posibles = 3 / 12 = 1/4.',null),
+('admin-navarra:28-8628850884','admin-navarra',28,'En una caja hay 3 bolas rojas, 5 azules y 8 verdes. Si se saca una al azar, ¿qué probabilidad hay de que sea azul?','["3/8", "5/11", "5/16", "11/16"]'::jsonb,2,'Psicotécnicos','Casos favorables / casos posibles = 5 / 16.',null),
+('admin-navarra:28-157a3c68c9','admin-navarra',28,'En una caja hay 2 bolas rojas, 5 azules y 1 bola verde. Si se saca una al azar, ¿qué probabilidad hay de que sea roja?','["3/4", "1/4", "3/8", "1/3"]'::jsonb,1,'Psicotécnicos','Casos favorables / casos posibles = 2 / 8 = 1/4.',null),
+('admin-navarra:28-2d6eac6d37','admin-navarra',28,'Al lanzar un dado normal de seis caras, ¿qué probabilidad hay de sacar un número par?','["3/5", "1/2", "1/6", "2/3"]'::jsonb,1,'Psicotécnicos','Hay 3 casos favorables (2, 4 y 6) de 6 posibles: 3/6 = 1/2.',null),
+('admin-navarra:28-f9ac3f36ca','admin-navarra',28,'Al lanzar un dado normal de seis caras, ¿qué probabilidad hay de sacar un número mayor que 4?','["2/3", "1/2", "1/3", "2/5"]'::jsonb,2,'Psicotécnicos','Hay 2 casos favorables (5 y 6) de 6 posibles: 2/6 = 1/3.',null),
+('admin-navarra:28-d4ca43c6fa','admin-navarra',28,'Al lanzar un dado normal de seis caras, ¿qué probabilidad hay de sacar un múltiplo de 3?','["2/3", "2/5", "1/3", "1/2"]'::jsonb,2,'Psicotécnicos','Hay 2 casos favorables (3 y 6) de 6 posibles: 2/6 = 1/3.',null),
+('admin-navarra:28-ea40548c6b','admin-navarra',28,'Al lanzar un dado normal de seis caras, ¿qué probabilidad hay de sacar un número menor que 3?','["2/5", "1/3", "2/3", "1/2"]'::jsonb,1,'Psicotécnicos','Hay 2 casos favorables (1 y 2) de 6 posibles: 2/6 = 1/3.',null),
+('admin-navarra:28-943910773e','admin-navarra',28,'Al lanzar un dado normal de seis caras, ¿qué probabilidad hay de sacar un número primo?','["3/5", "2/3", "1/6", "1/2"]'::jsonb,3,'Psicotécnicos','Hay 3 casos favorables (2, 3 y 5) de 6 posibles: 3/6 = 1/2.',null),
+('admin-navarra:28-fa1bcf80a9','admin-navarra',28,'Al lanzar un dado normal de seis caras, ¿qué probabilidad hay de sacar un 6?','["1/3", "5/6", "1/5", "1/6"]'::jsonb,3,'Psicotécnicos','Hay 1 caso favorable (solo el 6) de 6 posibles: 1/6.',null),
+('admin-navarra:28-a9c0958ed9','admin-navarra',28,'Se lanzan dos monedas. ¿Qué probabilidad hay de que salgan dos caras?','["3/4", "1/4", "1/2", "1/3"]'::jsonb,1,'Psicotécnicos','Los resultados posibles son cara-cara, cara-cruz, cruz-cara y cruz-cruz; solo uno es favorable: 1/4.',null),
+('admin-navarra:28-0bd2d46770','admin-navarra',28,'Se lanzan dos monedas. ¿Qué probabilidad hay de que salga al menos una cruz?','["1/2", "2/3", "1/4", "3/4"]'::jsonb,3,'Psicotécnicos','De los 4 resultados (CC, CX, XC, XX) tres tienen alguna cruz: 3/4.',null),
+('admin-navarra:28-729043a7de','admin-navarra',28,'Se lanzan dos dados. ¿Qué probabilidad hay de que sumen 7?','["1/6", "1/12", "1/9", "7/36"]'::jsonb,0,'Psicotécnicos','Hay 6 combinaciones que suman 7 (1-6, 2-5, 3-4, 4-3, 5-2, 6-1) de 36 posibles: 6/36 = 1/6.',null),
+('admin-navarra:28-3a552bcfec','admin-navarra',28,'Clave:
+I | G | H | D | T | L
+0101 | 1011 | 0100 | 0111 | 0001 | 1110
+Según la clave, ¿qué letras corresponden a la cadena 0001 0001 1110 0001?','["DTLT", "TDLT", "TLTT", "TTLT"]'::jsonb,3,'Psicotécnicos','Grupo a grupo: 0001=T, 0001=T, 1110=L, 0001=T → TTLT.',null),
+('admin-navarra:28-8eff1ff69c','admin-navarra',28,'Clave:
+D | M | A | J | C | T
+1010 | 0010 | 1100 | 1110 | 0101 | 0100
+Según la clave, ¿qué cadena corresponde a las letras TCTJ?','["0100 0101 0100 1010", "0101 0100 0100 1110", "0100 1010 0100 1110", "0100 0101 0100 1110"]'::jsonb,3,'Psicotécnicos','Letra a letra: T=0100, C=0101, T=0100, J=1110 → 0100 0101 0100 1110.',null),
+('admin-navarra:28-5139b1aee8','admin-navarra',28,'Clave:
+F | J | B | O | R | C
+1100 | 1110 | 0000 | 0101 | 1011 | 0100
+Según la clave, ¿qué letras corresponden a la cadena 0000 0100 0000 1100?','["BRBF", "BCBF", "BFBF", "BBCF"]'::jsonb,1,'Psicotécnicos','Grupo a grupo: 0000=B, 0100=C, 0000=B, 1100=F → BCBF.',null),
+('admin-navarra:28-58fb76091c','admin-navarra',28,'Clave:
+P | H | T | I | N | M
+1100 | 0101 | 0011 | 1101 | 1000 | 1011
+Según la clave, ¿qué cadena corresponde a las letras NNHP?','["1011 1000 0101 1100", "1000 1000 0101 1100", "1100 1000 0101 1000", "1000 1000 0101 0101"]'::jsonb,1,'Psicotécnicos','Letra a letra: N=1000, N=1000, H=0101, P=1100 → 1000 1000 0101 1100.',null),
+('admin-navarra:28-8416af6b2c','admin-navarra',28,'Clave:
+B | I | T | D | H | M
+0111 | 0000 | 1001 | 1011 | 0101 | 1010
+Según la clave, ¿qué letras corresponden a la cadena 1001 0101 0111 0000?','["THBI", "THTI", "TTBI", "THDI"]'::jsonb,0,'Psicotécnicos','Grupo a grupo: 1001=T, 0101=H, 0111=B, 0000=I → THBI.',null),
+('admin-navarra:28-617787263f','admin-navarra',28,'Clave:
+J | S | P | G | A | T
+1101 | 1010 | 0001 | 0110 | 1100 | 0000
+Según la clave, ¿qué cadena corresponde a las letras ASPS?','["1100 1010 0000 1010", "1100 1010 0001 1010", "0001 1010 0001 1010", "1100 0110 0001 1010"]'::jsonb,1,'Psicotécnicos','Letra a letra: A=1100, S=1010, P=0001, S=1010 → 1100 1010 0001 1010.',null),
+('admin-navarra:28-6fa9bfe750','admin-navarra',28,'Clave:
+B | L | H | M | T | F
+0011 | 0110 | 0010 | 1000 | 0111 | 0001
+Según la clave, ¿qué letras corresponden a la cadena 0011 0010 0011 0011?','["BHBB", "MHBB", "BBHB", "BHBH"]'::jsonb,0,'Psicotécnicos','Grupo a grupo: 0011=B, 0010=H, 0011=B, 0011=B → BHBB.',null),
+('admin-navarra:28-ffcddcd783','admin-navarra',28,'Clave:
+F | R | E | H | N | A
+0111 | 1000 | 0001 | 1100 | 0101 | 1111
+Según la clave, ¿qué cadena corresponde a las letras HEFR?','["1100 0001 0111 1000", "1000 0001 0111 1100", "0001 1100 0111 1000", "1100 0001 0001 1000"]'::jsonb,0,'Psicotécnicos','Letra a letra: H=1100, E=0001, F=0111, R=1000 → 1100 0001 0111 1000.',null),
+('admin-navarra:28-9561c1d191','admin-navarra',28,'Clave:
+P | D | C | J | S | T
+0111 | 1111 | 0011 | 0010 | 0000 | 0110
+Según la clave, ¿qué letras corresponden a la cadena 0011 0110 1111 0000?','["CTDJ", "CDTS", "CTDS", "CTCS"]'::jsonb,2,'Psicotécnicos','Grupo a grupo: 0011=C, 0110=T, 1111=D, 0000=S → CTDS.',null),
+('admin-navarra:28-da916ae078','admin-navarra',28,'Clave:
+T | F | H | C | D | I
+1001 | 0011 | 0101 | 0010 | 1101 | 1100
+Según la clave, ¿qué cadena corresponde a las letras FHII?','["0011 0101 1100 1100", "0011 0101 1100 1001", "0011 1100 0101 1100", "0010 0101 1100 1100"]'::jsonb,0,'Psicotécnicos','Letra a letra: F=0011, H=0101, I=1100, I=1100 → 0011 0101 1100 1100.',null),
+('admin-navarra:28-ab9a795bdd','admin-navarra',28,'Clave:
+R | A | B | F | M | E
+0101 | 0100 | 0110 | 0010 | 1000 | 1001
+Según la clave, ¿qué letras corresponden a la cadena 1000 1001 1000 1001?','["MEMF", "MERE", "MEME", "AEME"]'::jsonb,2,'Psicotécnicos','Grupo a grupo: 1000=M, 1001=E, 1000=M, 1001=E → MEME.',null),
+('admin-navarra:28-ed35becb7e','admin-navarra',28,'Clave:
+E | L | I | M | S | O
+1000 | 0010 | 1100 | 1110 | 1011 | 0100
+Según la clave, ¿qué cadena corresponde a las letras LSLL?','["0010 1011 0010 1110", "0010 1011 0010 0010", "1011 0010 0010 0010", "0010 1011 0010 1011"]'::jsonb,1,'Psicotécnicos','Letra a letra: L=0010, S=1011, L=0010, L=0010 → 0010 1011 0010 0010.',null),
+('admin-navarra:28-e03c5d8602','admin-navarra',28,'¿Qué significa «fehaciente»?','["Que prueba algo de forma indudable", "Que muestra entusiasmo y alegría", "Que se hace con prisa y sin cuidado", "Que se refiere a la fe religiosa"]'::jsonb,0,'Psicotécnicos','«Fehaciente» significa: que prueba algo de forma indudable.',null),
+('admin-navarra:28-0dee8c5f05','admin-navarra',28,'¿Qué significa «subsidiario»?','["Que se repite de forma periódica", "Que recibe una subvención pública", "Que está situado debajo de otro", "Que suple a otra cosa principal"]'::jsonb,3,'Psicotécnicos','«Subsidiario» significa: que suple a otra cosa principal.',null),
+('admin-navarra:28-ba89c355c0','admin-navarra',28,'¿Qué significa «taxativo»?','["Que avanza con mucha lentitud", "Que está sujeto al pago de tasas e impuestos", "Que se dice de forma vaga", "Que limita y no admite discusión"]'::jsonb,3,'Psicotécnicos','«Taxativo» significa: que limita y no admite discusión.',null),
+('admin-navarra:28-b351edeb1b','admin-navarra',28,'¿Qué significa «dádiva»?','["Cantidad que se cobra como multa", "Cosa que se da gratuitamente", "Duda sobre una decisión", "Deuda que está pendiente de pago"]'::jsonb,1,'Psicotécnicos','«Dádiva» significa: cosa que se da gratuitamente.',null),
+('admin-navarra:28-326e0876c8','admin-navarra',28,'¿Qué significa «ínfulas»?','["Inflamación de una herida", "Presunción o vanidad", "Falta de ganas de trabajar", "Influencia sobre los demás"]'::jsonb,1,'Psicotécnicos','«Ínfulas» significa: presunción o vanidad.',null),
+('admin-navarra:28-9a523beca4','admin-navarra',28,'¿Qué significa «ambiguo»?','["Que es propio de un ambiente", "Que puede entenderse de varios modos", "Que se mueve a la vez en dos direcciones opuestas", "Que tiene mucha ambición"]'::jsonb,1,'Psicotécnicos','«Ambiguo» significa: que puede entenderse de varios modos.',null),
+('admin-navarra:28-3f9a3e3f75','admin-navarra',28,'¿Qué significa «inexorable»?','["Que no tiene ningún valor", "Que no se puede explicar", "Que todavía no ha terminado", "Que no se puede evitar"]'::jsonb,3,'Psicotécnicos','«Inexorable» significa: que no se puede evitar.',null),
+('admin-navarra:28-1259667c98','admin-navarra',28,'¿Qué significa «exhortar»?','["Expulsar a alguien de un lugar", "Animar a alguien a hacer algo", "Extraer algo por la fuerza", "Exagerar los hechos al contarlos"]'::jsonb,1,'Psicotécnicos','«Exhortar» significa: animar a alguien a hacer algo.',null),
+('admin-navarra:28-a89f9b64cf','admin-navarra',28,'¿Qué significa «paliar»?','["Hablar en voz muy baja", "Empeorar una situación que ya era complicada", "Pelear con palabras", "Atenuar o mitigar un daño"]'::jsonb,3,'Psicotécnicos','«Paliar» significa: atenuar o mitigar un daño.',null),
+('admin-navarra:28-bba19b989e','admin-navarra',28,'¿Qué significa «ufano»?','["Triste y sin ánimo", "Que tiene mucha prisa", "Que desconoce por completo un asunto o materia", "Orgulloso y satisfecho de sí mismo"]'::jsonb,3,'Psicotécnicos','«Ufano» significa: orgulloso y satisfecho de sí mismo.',null),
+('admin-navarra:28-be4e3d8653','admin-navarra',28,'¿Qué significa «lacónico»?','["Que usa pocas palabras", "Que trabaja con lentitud", "Que tiene un color oscuro", "Que siente mucha tristeza"]'::jsonb,0,'Psicotécnicos','«Lacónico» significa: que usa pocas palabras.',null),
+('admin-navarra:28-b16d8c3964','admin-navarra',28,'¿Qué significa «diatriba»?','["División de un territorio en partes", "Alabanza pública de una persona", "Conversación tranquila entre dos o más personas", "Escrito o discurso violento contra alguien"]'::jsonb,3,'Psicotécnicos','«Diatriba» significa: escrito o discurso violento contra alguien.',null),
+('admin-navarra:28-45f1b765f8','admin-navarra',28,'¿Qué significa «enmendar»?','["Pedir dinero prestado a un familiar o amigo", "Corregir un error o defecto", "Enviar algo a otra persona", "Añadir un adorno a algo"]'::jsonb,1,'Psicotécnicos','«Enmendar» significa: corregir un error o defecto.',null),
+('admin-navarra:28-ad6ff44021','admin-navarra',28,'¿Qué significa «pernicioso»?','["Muy duradero", "Muy rápido", "Muy perjudicial", "Muy detallista y cuidadoso"]'::jsonb,2,'Psicotécnicos','«Pernicioso» significa: muy perjudicial.',null),
+('admin-navarra:28-94342bc8a4','admin-navarra',28,'¿Qué significa «escueto»?','["Escondido y secreto", "Breve y sin rodeos", "Abundante y variado", "Estricto y severo"]'::jsonb,1,'Psicotécnicos','«Escueto» significa: breve y sin rodeos.',null),
+('admin-navarra:28-b4e61811db','admin-navarra',28,'¿Qué significa «dirimir»?','["Resolver una controversia", "Aplazar una decisión hasta otro momento", "Disminuir una cantidad", "Dirigir una reunión"]'::jsonb,0,'Psicotécnicos','«Dirimir» significa: resolver una controversia.',null),
+('admin-navarra:28-eb7b542a69','admin-navarra',28,'¿Qué significa «coercitivo»?','["Que es lógico y coherente", "Que obliga o reprime", "Que colabora con otros", "Que se desarrolla despacio"]'::jsonb,1,'Psicotécnicos','«Coercitivo» significa: que obliga o reprime.',null),
+('admin-navarra:28-c9322e1e91','admin-navarra',28,'¿Qué significa «fútil»?','["De gran utilidad", "De larga duración", "De mucha dificultad", "De poca importancia"]'::jsonb,3,'Psicotécnicos','«Fútil» significa: de poca importancia.',null),
+('admin-navarra:28-015f526855','admin-navarra',28,'¿Qué significa «venial»?','["Que se puede vender", "Que es muy grave", "Leve y fácil de perdonar", "Que se repite cada año"]'::jsonb,2,'Psicotécnicos','«Venial» significa: leve y fácil de perdonar.',null),
+('admin-navarra:28-4da6774f59','admin-navarra',28,'¿Qué significa «acérrimo»?','["Muy antiguo o viejo", "Muy ácido o amargo", "Muy tenaz o decidido", "Muy cercano o próximo"]'::jsonb,2,'Psicotécnicos','«Acérrimo» significa: muy tenaz o decidido.',null),
+('admin-navarra:28-ba3010d182','admin-navarra',28,'¿Qué significa «compulsar»?','["Cotejar una copia con su original", "Pulsar una tecla varias veces", "Obligar a alguien a hacer algo", "Comprar algo de forma impulsiva"]'::jsonb,0,'Psicotécnicos','«Compulsar» significa: cotejar una copia con su original.',null),
+('admin-navarra:28-6de3988bc0','admin-navarra',28,'¿Qué significa «recusar»?','["Negarse a pagar una deuda", "Volver a acusar a una persona", "Corregir un error ya publicado", "Rechazar a quien no ofrece imparcialidad"]'::jsonb,3,'Psicotécnicos','«Recusar» significa: rechazar a quien no ofrece imparcialidad.',null),
+('admin-navarra:28-69392be1e0','admin-navarra',28,'¿Qué significa «notificar»?','["Firmar ante un notario", "Publicar algo en un periódico", "Comunicar formalmente una resolución", "Anotar algo en un registro"]'::jsonb,2,'Psicotécnicos','«Notificar» significa: comunicar formalmente una resolución.',null),
+('admin-navarra:28-4f4a5b92ac','admin-navarra',28,'¿Qué significa «caducidad»?','["Caída de un documento en un archivo", "Pérdida de un objeto por descuido", "Cuidado especial de un expediente", "Fin de un derecho o trámite por el paso del tiempo"]'::jsonb,3,'Psicotécnicos','«Caducidad» significa: fin de un derecho o trámite por el paso del tiempo.',null),
+('admin-navarra:28-f0fff72c50','admin-navarra',28,'¿Qué significa «desestimar»?','["Retrasar una petición", "Aceptar en parte una petición", "Calcular el valor de algo", "Denegar una petición"]'::jsonb,3,'Psicotécnicos','«Desestimar» significa: denegar una petición.',null),
+('admin-navarra:28-31c73af119','admin-navarra',28,'¿Qué significa «diligencia»?','["Cuidado y rapidez al hacer algo", "Orden de detener a alguien", "Pereza al hacer las tareas", "Reunión de varios dirigentes"]'::jsonb,0,'Psicotécnicos','«Diligencia» significa: cuidado y rapidez al hacer algo.',null),
+('aux-canarias:1-5dff5cec94','aux-canarias',1,'¿Cuáles son los valores superiores del ordenamiento jurídico según la Constitución?','["La libertad, la justicia, la igualdad y el pluralismo político", "La libertad, la seguridad, la igualdad y la solidaridad", "La justicia, la paz, la igualdad y la democracia", "La libertad, la justicia, la dignidad y el pluralismo político"]'::jsonb,0,'Art. 1.1 CE','España propugna como valores superiores la libertad, la justicia, la igualdad y el pluralismo político.',null),
+('aux-canarias:1-9977a4a04e','aux-canarias',1,'Según la Constitución, la soberanía nacional reside en:','["Las Cortes Generales", "El pueblo español", "El Rey", "La Nación y las Comunidades Autónomas"]'::jsonb,1,'Art. 1.2 CE','La soberanía nacional reside en el pueblo español, del que emanan los poderes del Estado.',null),
+('aux-canarias:1-d2e96286bc','aux-canarias',1,'La forma política del Estado español es:','["La Monarquía constitucional", "El Estado autonómico", "La Monarquía parlamentaria", "La República federal"]'::jsonb,2,'Art. 1.3 CE','La forma política del Estado español es la Monarquía parlamentaria.',null),
+('aux-canarias:1-b8fdb4cc03','aux-canarias',1,'Respecto al castellano, todos los españoles tienen:','["Solo el derecho a usarlo", "Solo el deber de conocerlo", "El derecho a conocerlo y el deber de usarlo", "El deber de conocerlo y el derecho a usarlo"]'::jsonb,3,'Art. 3.1 CE','Todos los españoles tienen el deber de conocer el castellano y el derecho a usarlo.',null),
+('aux-canarias:1-51f294df53','aux-canarias',1,'¿Cómo es la bandera de España según la Constitución?','["Tres franjas horizontales roja, amarilla y roja, siendo la amarilla de doble anchura que cada roja", "Tres franjas horizontales roja, amarilla y roja, las tres de la misma anchura entre sí", "Tres franjas verticales roja, amarilla y roja, siendo la amarilla de doble anchura que cada roja", "Tres franjas horizontales amarilla, roja y amarilla, siendo la roja de doble anchura que cada amarilla"]'::jsonb,0,'Art. 4.1 CE','Tres franjas horizontales roja, amarilla y roja, siendo la amarilla de doble anchura que cada una de las rojas.',null),
+('aux-canarias:1-45e58009d5','aux-canarias',1,'¿Cuál es la capital del Estado según la Constitución?','["La ciudad de Madrid y su área metropolitana", "La villa de Madrid", "La que determine una ley orgánica", "La sede del Gobierno, sea cual sea"]'::jsonb,1,'Art. 5 CE','La capital del Estado es la villa de Madrid.',null),
+('aux-canarias:1-fd57cc4d5c','aux-canarias',1,'Según el art. 6, los partidos políticos:','["Son órganos del Estado", "Necesitan autorización administrativa previa", "Expresan el pluralismo político", "Pueden tener estructura interna no democrática"]'::jsonb,2,'Art. 6 CE','Los partidos expresan el pluralismo político y su estructura interna y funcionamiento deben ser democráticos.',null),
+('aux-canarias:1-1058f470d5','aux-canarias',1,'¿Cuál de estos principios NO garantiza el art. 9.3 de la Constitución?','["La publicidad de las normas", "La jerarquía normativa", "La interdicción de la arbitrariedad de los poderes públicos", "La retroactividad de las disposiciones sancionadoras desfavorables"]'::jsonb,3,'Art. 9.3 CE','Se garantiza lo contrario: la irretroactividad de las disposiciones sancionadoras no favorables o restrictivas de derechos individuales.',null),
+('aux-canarias:1-b9d3c67c0a','aux-canarias',1,'Las normas sobre derechos fundamentales se interpretan de conformidad con:','["La Declaración Universal de Derechos Humanos y los tratados ratificados por España", "La jurisprudencia del Tribunal Supremo y los tratados ratificados por España, en ese orden de prelación", "La Declaración Universal de Derechos Humanos y las leyes orgánicas que los desarrollen", "La doctrina del Tribunal Constitucional y los Estatutos de Autonomía vigentes"]'::jsonb,0,'Art. 10.2 CE','Se interpretan conforme a la Declaración Universal de Derechos Humanos y los tratados y acuerdos internacionales ratificados por España.',null),
+('aux-canarias:1-042bab81ff','aux-canarias',1,'Según la Constitución, ¿puede un español de origen ser privado de su nacionalidad?','["Sí, por sentencia firme", "No, en ningún caso", "Sí, si adquiere otra nacionalidad", "Sí, por decisión del Gobierno"]'::jsonb,1,'Art. 11.2 CE','Ningún español de origen podrá ser privado de su nacionalidad.',null),
+('aux-canarias:1-37b11936c7','aux-canarias',1,'¿A qué edad son mayores de edad los españoles según la Constitución?','["16 años", "21 años", "18 años", "La fija cada Comunidad Autónoma"]'::jsonb,2,'Art. 12 CE','Los españoles son mayores de edad a los dieciocho años.',null),
+('aux-canarias:1-4818eecba1','aux-canarias',1,'Los extranjeros pueden ejercer el derecho de sufragio activo y pasivo:','["En las elecciones municipales y autonómicas, atendiendo a criterios de reciprocidad", "En las elecciones municipales, sin necesidad de criterios de reciprocidad", "En las elecciones municipales y europeas, siempre que residan en España", "En las elecciones municipales, atendiendo a criterios de reciprocidad"]'::jsonb,3,'Art. 13.2 CE','Solo los españoles son titulares del art. 23, salvo el sufragio activo y pasivo en las elecciones municipales con reciprocidad. Este apartado se reformó en 1992.',null),
+('aux-canarias:1-961708e5ba','aux-canarias',1,'Según el art. 15 de la Constitución, la pena de muerte:','["Queda abolida, salvo lo que dispongan las leyes penales militares para tiempos de guerra", "Queda abolida, salvo para los delitos de terrorismo que determine una ley orgánica", "Queda abolida en todo caso, sin ninguna excepción en el texto constitucional", "Queda abolida, salvo lo que dispongan las leyes penales militares en estado de sitio"]'::jsonb,0,'Art. 15 CE','Queda abolida la pena de muerte, salvo lo que puedan disponer las leyes penales militares para tiempos de guerra.',null),
+('aux-canarias:1-76fd5ff5f8','aux-canarias',1,'¿Cuánto puede durar como máximo la detención preventiva antes de poner al detenido en libertad o a disposición judicial?','["24 horas", "72 horas", "48 horas", "5 días"]'::jsonb,1,'Art. 17.2 CE','La detención preventiva no puede durar más de lo estrictamente necesario y, como máximo, 72 horas.',null),
+('aux-canarias:1-af2e596818','aux-canarias',1,'¿Qué procedimiento regula la ley para la inmediata puesta a disposición judicial de toda persona detenida ilegalmente?','["El recurso de amparo", "El recurso de inconstitucionalidad", "El habeas corpus", "La cuestión prejudicial"]'::jsonb,2,'Art. 17.4 CE','La ley regula el procedimiento de habeas corpus.',null),
+('aux-canarias:1-6931c53d26','aux-canarias',1,'¿En qué casos se puede entrar en un domicilio según la Constitución?','["Con consentimiento del titular, resolución judicial o autorización de la autoridad gubernativa", "Solo con resolución judicial o en caso de flagrante delito", "Con consentimiento del titular o resolución judicial, pero nunca sin ellos", "Con consentimiento del titular, resolución judicial o en caso de flagrante delito"]'::jsonb,3,'Art. 18.2 CE','Ninguna entrada o registro sin consentimiento del titular o resolución judicial, salvo flagrante delito.',null),
+('aux-canarias:1-32aedf4516','aux-canarias',1,'El secuestro de publicaciones y otros medios de información solo puede acordarse:','["En virtud de resolución judicial", "Por orden del Ministerio del Interior", "Por acuerdo del Consejo de Ministros", "Por la autoridad gubernativa en casos urgentes"]'::jsonb,0,'Art. 20.5 CE','Solo podrá acordarse el secuestro en virtud de resolución judicial.',null),
+('aux-canarias:1-7ff8116aaf','aux-canarias',1,'Para reuniones en lugares de tránsito público y manifestaciones se exige:','["Autorización previa de la autoridad", "Comunicación previa a la autoridad", "Autorización judicial", "Nada: son totalmente libres"]'::jsonb,1,'Art. 21.2 CE','Se da comunicación previa a la autoridad, que solo puede prohibirlas por razones fundadas de alteración del orden público.',null),
+('aux-canarias:1-1aaf2f3520','aux-canarias',1,'¿Qué asociaciones prohíbe expresamente la Constitución?','["Las secretas y las que persigan fines políticos", "Las no inscritas en el registro y las de carácter paramilitar", "Las secretas y las de carácter paramilitar", "Las de carácter paramilitar y las formadas solo por extranjeros"]'::jsonb,2,'Art. 22.5 CE','Se prohíben las asociaciones secretas y las de carácter paramilitar.',null),
+('aux-canarias:1-51906ec9a1','aux-canarias',1,'El art. 23.2 reconoce el derecho a acceder a las funciones y cargos públicos:','["En condiciones de igualdad, según el orden de antigüedad que fijen las leyes", "En condiciones de igualdad, siempre que se posea la nacionalidad española de origen", "Conforme a los méritos que libremente aprecie cada Administración", "En condiciones de igualdad, con los requisitos que señalen las leyes"]'::jsonb,3,'Art. 23.2 CE','Los ciudadanos tienen derecho a acceder en condiciones de igualdad a las funciones y cargos públicos, con los requisitos que señalen las leyes.',null),
+('aux-canarias:1-9b3c013cf7','aux-canarias',1,'Según el art. 24.2, todos tienen derecho:','["Al Juez ordinario predeterminado por la ley", "A elegir el juez que les juzgue", "A ser juzgados por un jurado en todo caso", "A un tribunal especial según su profesión"]'::jsonb,0,'Art. 24.2 CE','Todos tienen derecho al Juez ordinario predeterminado por la ley, a la defensa y a la asistencia de letrado, entre otros.',null),
+('aux-canarias:1-ff3c8b18af','aux-canarias',1,'La Administración civil puede imponer sanciones que impliquen privación de libertad:','["Sí, en casos graves", "No, en ningún caso", "Sí, con autorización judicial posterior", "Solo durante el estado de alarma"]'::jsonb,1,'Art. 25.3 CE','La Administración civil no podrá imponer sanciones que, directa o subsidiariamente, impliquen privación de libertad.',null),
+('aux-canarias:1-ec4f29b6a2','aux-canarias',1,'Según la Constitución, la enseñanza básica es:','["Voluntaria y gratuita", "Obligatoria y de pago", "Obligatoria y gratuita", "Voluntaria y de pago"]'::jsonb,2,'Art. 27.4 CE','La enseñanza básica es obligatoria y gratuita.',null),
+('aux-canarias:1-32601cfbc7','aux-canarias',1,'El derecho a la huelga de los trabajadores se reconoce en:','["El art. 37.2", "El art. 35.1", "El art. 7", "El art. 28.2"]'::jsonb,3,'Art. 28.2 CE','El art. 28.2 reconoce el derecho a la huelga de los trabajadores para la defensa de sus intereses.',null),
+('aux-canarias:1-d55acc2e90','aux-canarias',1,'Según el art. 30.1, defender a España es para los españoles:','["Un derecho y un deber", "Solo un deber", "Solo un derecho", "Una obligación exclusiva de las Fuerzas Armadas"]'::jsonb,0,'Art. 30.1 CE','Los españoles tienen el derecho y el deber de defender a España.',null),
+('aux-canarias:1-b51cc37e96','aux-canarias',1,'El art. 32.1 reconoce el derecho a contraer matrimonio:','["Al hombre y la mujer, a partir de la edad que fije cada Comunidad Autónoma", "Al hombre y la mujer, con plena igualdad jurídica", "Al hombre y la mujer, previa autorización del Registro Civil", "A los españoles mayores de edad, en forma civil o religiosa"]'::jsonb,1,'Art. 32.1 CE','El hombre y la mujer tienen derecho a contraer matrimonio con plena igualdad jurídica.',null),
+('aux-canarias:1-05a3954d03','aux-canarias',1,'¿Qué artículo modificó la reforma constitucional de 2024?','["El art. 135, sobre estabilidad presupuestaria", "El art. 13.2, sobre el sufragio de los extranjeros en elecciones municipales", "El art. 49, sobre las personas con discapacidad", "El art. 69.3, sobre la elección de los senadores provinciales"]'::jsonb,2,'Art. 49 CE','La reforma de febrero de 2024 modificó el art. 49. Las anteriores fueron la de 1992 (art. 13.2) y la de 2011 (art. 135); la de mayo de 2026 modificó el art. 69.3.',null),
+('aux-canarias:1-5a80a0d998','aux-canarias',1,'Según el art. 53.1, el ejercicio de los derechos del Capítulo II solo puede regularse:','["Por decreto-ley", "Por reglamento del Gobierno", "Por ley de las Comunidades Autónomas exclusivamente", "Por ley, que deberá respetar su contenido esencial"]'::jsonb,3,'Art. 53.1 CE','Vinculan a todos los poderes públicos y solo por ley, que respete su contenido esencial, podrá regularse su ejercicio.',null),
+('aux-canarias:1-5c0066ba6f','aux-canarias',1,'¿Qué derechos pueden protegerse mediante recurso de amparo ante el Tribunal Constitucional?','["El art. 14, la Sección 1.ª del Capítulo II y la objeción de conciencia del art. 30", "Todos los derechos del Capítulo II del Título I, incluida su Sección 2.ª", "El art. 14 y los principios rectores del Capítulo III del Título I", "La Sección 1.ª del Capítulo II, pero no la igualdad del art. 14"]'::jsonb,0,'Art. 53.2 CE','Cabe amparo para el art. 14, la Sección 1.ª del Capítulo II y la objeción de conciencia del art. 30, en su caso tras acudir a los tribunales ordinarios.',null),
+('aux-canarias:1-09a81868b0','aux-canarias',1,'El Defensor del Pueblo es:','["Alto comisionado del Gobierno, designado por el Consejo de Ministros", "Alto comisionado de las Cortes Generales, designado por estas", "Alto comisionado de las Cortes Generales, designado por el Rey", "Alto comisionado del Consejo General del Poder Judicial"]'::jsonb,1,'Art. 54 CE','Es alto comisionado de las Cortes Generales, designado por ellas para la defensa de los derechos del Título I.',null),
+('aux-canarias:1-7028abb8d8','aux-canarias',1,'Según el art. 55.1, los derechos pueden suspenderse cuando se declare el estado de:','["Alarma", "Alarma, excepción o sitio", "Excepción o sitio", "Solo sitio"]'::jsonb,2,'Art. 55.1 CE','La suspensión general cabe en el estado de excepción o de sitio, no en el de alarma.',null)
 on conflict (id) do update set oposicion=excluded.oposicion,tema=excluded.tema,pregunta=excluded.pregunta,opciones=excluded.opciones,correcta=excluded.correcta,articulo=excluded.articulo,explicacion=excluded.explicacion,examen=excluded.examen;

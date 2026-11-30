@@ -1,35 +1,5 @@
--- Banco de preguntas, parte 7 de 27. Ejecútalo en Supabase → SQL Editor DESPUÉS de 1-configuracion.sql y 8-oposiciones.sql.
+-- Banco de preguntas, parte 7 de 30. Ejecútalo en Supabase → SQL Editor DESPUÉS de 1-configuracion.sql y 8-oposiciones.sql.
 insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,articulo,explicacion,examen) values
-('aux-age:28-a32cdb50b5','aux-age',28,'En los navegadores, Ctrl + T sirve para:','["Volver a abrir la última pestaña cerrada", "Abrir una pestaña nueva", "Cerrar la pestaña actual", "Abrir una ventana privada"]'::jsonb,1,'Atajos del navegador','Ctrl + T abre una pestaña; Ctrl + W la cierra y Ctrl + Mayús + T reabre la última cerrada.',null),
-('aux-age:28-c4ad096f61','aux-age',28,'En los navegadores, Ctrl + W sirve para:','["Guardar la página", "Abrir el historial", "Cerrar la pestaña actual", "Abrir una pestaña nueva"]'::jsonb,2,'Atajos del navegador','Ctrl + W cierra la pestaña activa.',null),
-('aux-age:28-c4e926206f','aux-age',28,'El ancho de banda de una conexión indica:','["La distancia máxima entre el equipo y el router", "La cantidad de datos que puede transmitir por unidad de tiempo", "El número de dispositivos que se pueden conectar", "El tiempo que tarda en cargar por completo una página web concreta"]'::jsonb,1,'Redes','Se mide en bits por segundo (Mbps, Gbps).',null),
-('aux-age:28-76dbec5563','aux-age',28,'Un hipervínculo es:','["Un archivo temporal del navegador", "Un elemento que, al pulsarlo, lleva a otra página o recurso", "Un tipo de dirección IP", "Un programa del navegador que bloquea las ventanas emergentes publicitarias"]'::jsonb,1,'Navegación','Los hipervínculos o enlaces conectan páginas y recursos en la web.',null),
-('aux-age:29-56db979553','aux-age',29,'¿Qué número continúa la serie? 8, 20, 32, 44, 56, …','["80", "70", "66", "68"]'::jsonb,3,'Psicotécnicos','Cada término suma 12 al anterior: 56 + 12 = 68.',null),
-('aux-age:29-d7f2e3695c','aux-age',29,'¿Qué número continúa la serie? 27, 33, 39, 45, 51, …','["57", "51", "55", "58"]'::jsonb,0,'Psicotécnicos','Cada término suma 6 al anterior: 51 + 6 = 57.',null),
-('aux-age:29-b5cf144b10','aux-age',29,'¿Qué número continúa la serie? 23, 31, 39, 47, 55, …','["71", "72", "63", "65"]'::jsonb,2,'Psicotécnicos','Cada término suma 8 al anterior: 55 + 8 = 63.',null),
-('aux-age:29-a6c8194149','aux-age',29,'¿Qué número continúa la serie? 12, 21, 30, 39, 48, …','["59", "48", "55", "57"]'::jsonb,3,'Psicotécnicos','Cada término suma 9 al anterior: 48 + 9 = 57.',null),
-('aux-age:29-1f006010a0','aux-age',29,'¿Qué número continúa la serie? 12, 24, 36, 48, 60, …','["72", "84", "74", "73"]'::jsonb,0,'Psicotécnicos','Cada término suma 12 al anterior: 60 + 12 = 72.',null),
-('aux-age:29-61d9c1a57e','aux-age',29,'¿Qué número continúa la serie? 22, 34, 46, 58, 70, …','["82", "94", "83", "80"]'::jsonb,0,'Psicotécnicos','Cada término suma 12 al anterior: 70 + 12 = 82.',null),
-('aux-age:29-2a622f88bf','aux-age',29,'¿Qué número continúa la serie? 38, 42, 46, 50, 54, …','["60", "56", "58", "59"]'::jsonb,2,'Psicotécnicos','Cada término suma 4 al anterior: 54 + 4 = 58.',null),
-('aux-age:29-ea76575a4d','aux-age',29,'¿Qué número continúa la serie? 6, 18, 30, 42, 54, …','["65", "64", "66", "67"]'::jsonb,2,'Psicotécnicos','Cada término suma 12 al anterior: 54 + 12 = 66.',null),
-('aux-age:29-dbf7cea081','aux-age',29,'¿Qué número continúa la serie? 36, 39, 42, 45, 48, …','["50", "51", "55", "52"]'::jsonb,1,'Psicotécnicos','Cada término suma 3 al anterior: 48 + 3 = 51.',null),
-('aux-age:29-d6ceda9c06','aux-age',29,'¿Qué número continúa la serie? 2, 8, 14, 20, 26, …','["32", "30", "33", "38"]'::jsonb,0,'Psicotécnicos','Cada término suma 6 al anterior: 26 + 6 = 32.',null),
-('aux-age:29-65be495e7c','aux-age',29,'¿Qué número continúa la serie? 34, 45, 56, 67, 78, …','["78", "91", "89", "88"]'::jsonb,2,'Psicotécnicos','Cada término suma 11 al anterior: 78 + 11 = 89.',null),
-('aux-age:29-e4d47eb548','aux-age',29,'¿Qué número continúa la serie? 2, 6, 18, 54, 162, …','["486", "405", "483", "648"]'::jsonb,0,'Psicotécnicos','Cada término se multiplica por 3: 162 × 3 = 486.',null),
-('aux-age:29-0f83f960c4','aux-age',29,'¿Qué número continúa la serie? 4, 12, 36, 108, 324, …','["969", "1.296", "975", "972"]'::jsonb,3,'Psicotécnicos','Cada término se multiplica por 3: 324 × 3 = 972.',null),
-('aux-age:29-3d6edadac1','aux-age',29,'¿Qué número continúa la serie? 2, 4, 8, 16, 32, …','["62", "48", "66", "64"]'::jsonb,3,'Psicotécnicos','Cada término se multiplica por 2: 32 × 2 = 64.',null),
-('aux-age:29-eba57330b9','aux-age',29,'¿Qué número continúa la serie? 4, 8, 16, 32, 64, …','["126", "96", "128", "192"]'::jsonb,2,'Psicotécnicos','Cada término se multiplica por 2: 64 × 2 = 128.',null),
-('aux-age:29-05d0028ce1','aux-age',29,'¿Qué número continúa la serie? 3, 9, 27, 81, 243, …','["726", "608", "729", "972"]'::jsonb,2,'Psicotécnicos','Cada término se multiplica por 3: 243 × 3 = 729.',null),
-('aux-age:29-1290ccc957','aux-age',29,'¿Qué número continúa la serie? 5, 15, 45, 135, 405, …','["1.212", "1.218", "1.215", "1.013"]'::jsonb,2,'Psicotécnicos','Cada término se multiplica por 3: 405 × 3 = 1.215.',null),
-('aux-age:29-f949e584b1','aux-age',29,'¿Qué número continúa la serie? 15, 17, 22, 30, 41, 55, …','["73", "66", "69", "72"]'::jsonb,3,'Psicotécnicos','Las diferencias entre términos aumentan de 3 en 3 (2, 5, 8, 11, 14…); la siguiente diferencia es 17: 55 + 17 = 72.',null),
-('aux-age:29-6ca736df3d','aux-age',29,'¿Qué número continúa la serie? 7, 10, 15, 22, 31, 42, …','["55", "51", "54", "53"]'::jsonb,0,'Psicotécnicos','Las diferencias entre términos aumentan de 2 en 2 (3, 5, 7, 9, 11…); la siguiente diferencia es 13: 42 + 13 = 55.',null),
-('aux-age:29-82e33b10a6','aux-age',29,'¿Qué número continúa la serie? 9, 11, 14, 18, 23, 29, …','["37", "36", "38", "34"]'::jsonb,1,'Psicotécnicos','Las diferencias entre términos aumentan de 1 en 1 (2, 3, 4, 5, 6…); la siguiente diferencia es 7: 29 + 7 = 36.',null),
-('aux-age:29-fb568258e4','aux-age',29,'¿Qué número continúa la serie? 14, 15, 17, 20, 24, 29, …','["37", "36", "35", "34"]'::jsonb,2,'Psicotécnicos','Las diferencias entre términos aumentan de 1 en 1 (1, 2, 3, 4, 5…); la siguiente diferencia es 6: 29 + 6 = 35.',null),
-('aux-age:29-bb8d92cf83','aux-age',29,'¿Qué número continúa la serie? 1, 5, 12, 22, 35, 51, …','["71", "64", "70", "67"]'::jsonb,2,'Psicotécnicos','Las diferencias entre términos aumentan de 3 en 3 (4, 7, 10, 13, 16…); la siguiente diferencia es 19: 51 + 19 = 70.',null),
-('aux-age:29-77b32019d7','aux-age',29,'¿Qué número continúa la serie? 18, 22, 27, 33, 40, 48, …','["59", "55", "58", "57"]'::jsonb,3,'Psicotécnicos','Las diferencias entre términos aumentan de 1 en 1 (4, 5, 6, 7, 8…); la siguiente diferencia es 9: 48 + 9 = 57.',null),
-('aux-age:29-ac4c36a51e','aux-age',29,'¿Qué número continúa la serie? 5, 24, 8, 27, 11, 30, 14, …','["17", "33", "34", "36"]'::jsonb,1,'Psicotécnicos','Son dos series intercaladas: en las posiciones pares el término varía +3 cada vez (24, 27, 30…), así que el siguiente es 33.',null),
-('aux-age:29-139990ac5e','aux-age',29,'¿Qué número continúa la serie? 3, 25, 6, 27, 9, 29, 12, …','["33", "31", "29", "15"]'::jsonb,1,'Psicotécnicos','Son dos series intercaladas: en las posiciones pares el término varía +2 cada vez (25, 27, 29…), así que el siguiente es 31.',null),
-('aux-age:29-f37daf5914','aux-age',29,'¿Qué número continúa la serie? 12, 23, 15, 20, 18, 17, 21, …','["17", "11", "14", "24"]'::jsonb,2,'Psicotécnicos','Son dos series intercaladas: en las posiciones pares el término varía -3 cada vez (23, 20, 17…), así que el siguiente es 14.',null),
 ('aux-age:29-9165cd88b7','aux-age',29,'¿Qué número continúa la serie? 4, 31, 8, 28, 12, 25, 16, …','["20", "21", "22", "25"]'::jsonb,2,'Psicotécnicos','Son dos series intercaladas: en las posiciones pares el término varía -3 cada vez (31, 28, 25…), así que el siguiente es 22.',null),
 ('aux-age:29-e9d2d44ca2','aux-age',29,'¿Qué número continúa la serie? 2, 41, 5, 38, 8, 35, 11, …','["35", "31", "14", "32"]'::jsonb,3,'Psicotécnicos','Son dos series intercaladas: en las posiciones pares el término varía -3 cada vez (41, 38, 35…), así que el siguiente es 32.',null),
 ('aux-age:29-0437aed1a3','aux-age',29,'¿Qué número continúa la serie? 13, 53, 16, 56, 19, 59, 22, …','["61", "62", "59", "65"]'::jsonb,1,'Psicotécnicos','Son dos series intercaladas: en las posiciones pares el término varía +3 cada vez (53, 56, 59…), así que el siguiente es 62.',null),
@@ -191,9 +161,7 @@ Ventanilla 1 | 155 | 194 | 234 | 98
 Ventanilla 2 | 153 | 204 | 141 | 228
 Ventanilla 3 | 117 | 102 | 170 | 192
 Ventanilla 4 | 207 | 134 | 240 | 105
-¿Cuántas personas hubo en total en mayo?','["795", "785", "775", "805"]'::jsonb,1,'Psicotécnicos','234 + 141 + 170 + 240 = 785.',null)
-on conflict (id) do update set oposicion=excluded.oposicion,tema=excluded.tema,pregunta=excluded.pregunta,opciones=excluded.opciones,correcta=excluded.correcta,articulo=excluded.articulo,explicacion=excluded.explicacion,examen=excluded.examen;
-insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,articulo,explicacion,examen) values
+¿Cuántas personas hubo en total en mayo?','["795", "785", "775", "805"]'::jsonb,1,'Psicotécnicos','234 + 141 + 170 + 240 = 785.',null),
 ('aux-age:29-38e80c44ad','aux-age',29,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
 Ventanilla | Marzo | Abril | Mayo | Junio
 Ventanilla 1 | 155 | 194 | 234 | 98
@@ -403,7 +371,9 @@ Ana | 103 | 126 | 71 | 61
 Luis | 87 | 215 | 222 | 108
 Marta | 137 | 91 | 227 | 212
 Jorge | 237 | 139 | 191 | 118
-¿Cuántos documentos digitalizó Marta en total entre marzo y junio?','["687", "667", "676", "530"]'::jsonb,1,'Psicotécnicos','137 + 91 + 227 + 212 = 667.',null),
+¿Cuántos documentos digitalizó Marta en total entre marzo y junio?','["687", "667", "676", "530"]'::jsonb,1,'Psicotécnicos','137 + 91 + 227 + 212 = 667.',null)
+on conflict (id) do update set oposicion=excluded.oposicion,tema=excluded.tema,pregunta=excluded.pregunta,opciones=excluded.opciones,correcta=excluded.correcta,articulo=excluded.articulo,explicacion=excluded.explicacion,examen=excluded.examen;
+insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,articulo,explicacion,examen) values
 ('aux-age:29-c971c03038','aux-age',29,'La tabla recoge los documentos digitalizados por cuatro auxiliares:
 Auxiliar | Marzo | Abril | Mayo | Junio
 Ana | 103 | 126 | 71 | 61
@@ -727,9 +697,7 @@ Con esta clave, ¿qué palabra corresponde al código 0585?','["TASA", "ATSA", "
 ('aux-age:29-db507db18c','aux-age',29,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? D, E, G, J, N, …','["P", "R", "Q", "S"]'::jsonb,1,'Psicotécnicos','Los saltos aumentan de uno en uno (se avanzan 1, 2, 3, 4 letras…); ahora toca avanzar 5: tras la N viene la R.',null),
 ('aux-age:29-ab515b7233','aux-age',29,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? B, C, E, H, L, …','["O", "Q", "Ñ", "P"]'::jsonb,3,'Psicotécnicos','Los saltos aumentan de uno en uno (se avanzan 1, 2, 3, 4 letras…); ahora toca avanzar 5: tras la L viene la P.',null),
 ('aux-age:29-e0a9c074a9','aux-age',29,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? A, B, D, G, K, …','["N", "O", "P", "Ñ"]'::jsonb,1,'Psicotécnicos','Los saltos aumentan de uno en uno (se avanzan 1, 2, 3, 4 letras…); ahora toca avanzar 5: tras la K viene la O.',null),
-('aux-age:29-65c0b65d4d','aux-age',29,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? E, F, H, K, Ñ, …','["Q", "R", "T", "S"]'::jsonb,3,'Psicotécnicos','Los saltos aumentan de uno en uno (se avanzan 1, 2, 3, 4 letras…); ahora toca avanzar 5: tras la Ñ viene la S.',null)
-on conflict (id) do update set oposicion=excluded.oposicion,tema=excluded.tema,pregunta=excluded.pregunta,opciones=excluded.opciones,correcta=excluded.correcta,articulo=excluded.articulo,explicacion=excluded.explicacion,examen=excluded.examen;
-insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,articulo,explicacion,examen) values
+('aux-age:29-65c0b65d4d','aux-age',29,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? E, F, H, K, Ñ, …','["Q", "R", "T", "S"]'::jsonb,3,'Psicotécnicos','Los saltos aumentan de uno en uno (se avanzan 1, 2, 3, 4 letras…); ahora toca avanzar 5: tras la Ñ viene la S.',null),
 ('aux-age:29-043dbbc7ad','aux-age',29,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? X, V, T, R, P, …','["N", "Q", "Ñ", "O"]'::jsonb,2,'Psicotécnicos','Se retroceden 2 letras cada vez: antes de la P, contando hacia atrás 2, está la Ñ. Recuerda la Ñ.',null),
 ('aux-age:29-78213e2fb8','aux-age',29,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? U, S, Q, O, N, …','["L", "K", "M", "Ñ"]'::jsonb,0,'Psicotécnicos','Se retroceden 2 letras cada vez: antes de la N, contando hacia atrás 2, está la L. Recuerda la Ñ.',null),
 ('aux-age:29-fe0168ec05','aux-age',29,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? W, T, Q, Ñ, L, …','["H", "I", "J", "M"]'::jsonb,1,'Psicotécnicos','Se retroceden 3 letras cada vez: antes de la L, contando hacia atrás 3, está la I. Recuerda la Ñ.',null),
@@ -759,7 +727,9 @@ insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,artic
 ('aux-age:29-c39751017b','aux-age',29,'¿Qué número continúa la serie? 17, 19, 23, 31, 47, 79, …','["159", "143", "139", "111"]'::jsonb,1,'Psicotécnicos','Las diferencias se duplican (2, 4, 8, 16, 32…); la siguiente es 64: 79 + 64 = 143.',null),
 ('aux-age:29-3da8f8a23b','aux-age',29,'¿Qué número continúa la serie? 1, 8, 27, 64, 125, …','["215", "222", "216", "180"]'::jsonb,2,'Psicotécnicos','Son los cubos de números consecutivos: 6³ = 216.',null),
 ('aux-age:29-dfeb2b6fc3','aux-age',29,'¿Qué número continúa la serie? 27, 64, 125, 216, 343, …','["448", "128", "512", "520"]'::jsonb,2,'Psicotécnicos','Son los cubos de números consecutivos: 8³ = 512.',null),
-('aux-age:29-1fdf8b38b2','aux-age',29,'Un artículo cuesta 500 €. Primero sube un 40 % y después baja un 25 %. ¿Cuánto cuesta al final?','["505 €", "550 €", "525 €", "575 €"]'::jsonb,2,'Psicotécnicos','500 × 1,4 = 700; × 0,75 = 525 €. Los porcentajes no se suman: cada uno se aplica sobre el precio que ya ha cambiado.',null),
+('aux-age:29-1fdf8b38b2','aux-age',29,'Un artículo cuesta 500 €. Primero sube un 40 % y después baja un 25 %. ¿Cuánto cuesta al final?','["505 €", "550 €", "525 €", "575 €"]'::jsonb,2,'Psicotécnicos','500 × 1,4 = 700; × 0,75 = 525 €. Los porcentajes no se suman: cada uno se aplica sobre el precio que ya ha cambiado.',null)
+on conflict (id) do update set oposicion=excluded.oposicion,tema=excluded.tema,pregunta=excluded.pregunta,opciones=excluded.opciones,correcta=excluded.correcta,articulo=excluded.articulo,explicacion=excluded.explicacion,examen=excluded.examen;
+insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,articulo,explicacion,examen) values
 ('aux-age:29-d876d0002e','aux-age',29,'Un artículo cuesta 200 €. Primero sube un 25 % y después baja un 20 %. ¿Cuánto cuesta al final?','["210 €", "180 €", "192 €", "200 €"]'::jsonb,3,'Psicotécnicos','200 × 1,25 = 250; × 0,8 = 200 €. Los porcentajes no se suman: cada uno se aplica sobre el precio que ya ha cambiado.',null),
 ('aux-age:29-1e336db207','aux-age',29,'Un artículo cuesta 1.000 €. Primero sube un 30 % y después baja un 50 %. ¿Cuánto cuesta al final?','["700 €", "800 €", "650 €", "610 €"]'::jsonb,2,'Psicotécnicos','1.000 × 1,3 = 1.300; × 0,5 = 650 €. Los porcentajes no se suman: cada uno se aplica sobre el precio que ya ha cambiado.',null),
 ('aux-age:29-2b8c076cd7','aux-age',29,'Un artículo cuesta 500 €. Primero sube un 25 % y después baja un 50 %. ¿Cuánto cuesta al final?','["312,5 €", "292,5 €", "337,5 €", "375 €"]'::jsonb,0,'Psicotécnicos','500 × 1,25 = 625; × 0,5 = 312,5 €. Los porcentajes no se suman: cada uno se aplica sobre el precio que ya ha cambiado.',null),
@@ -955,5 +925,310 @@ Licencias | 1 | C | de la 6 a la 17
 Contratos | 2 | B | de la 9 a la 17
 Becas | 3 | B | de la 9 a la 20
 Tributos | 3 | C | de la 6 a la 23
-¿Cuántas estanterías hay en total en la planta 1?','["58", "49", "47", "48"]'::jsonb,3,'Psicotécnicos','Se suman las estanterías de las materias de la planta 1: 21 + 15 + 12 = 48.',null)
+¿Cuántas estanterías hay en total en la planta 1?','["58", "49", "47", "48"]'::jsonb,3,'Psicotécnicos','Se suman las estanterías de las materias de la planta 1: 21 + 15 + 12 = 48.',null),
+('aux-age:29-3a2e9217d3','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Urbanismo | 1 | A | de la 7 a la 27
+Nóminas | 1 | B | de la 2 a la 16
+Licencias | 1 | C | de la 6 a la 17
+Contratos | 2 | B | de la 9 a la 17
+Becas | 3 | B | de la 9 a la 20
+Tributos | 3 | C | de la 6 a la 23
+¿Cuál de estos códigos NO puede existir en el archivo?','["3-C-25", "2-B-16", "3-C-07", "3-B-12"]'::jsonb,0,'Psicotécnicos','En la planta 3, pasillo C (Tributos), las estanterías solo llegan a la 23; los demás códigos están dentro de los tramos de la tabla.',null),
+('aux-age:29-cdbaaec1a4','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Nóminas | 1 | B | de la 3 a la 9
+Subvenciones | 2 | A | de la 9 a la 21
+Patrimonio | 2 | B | de la 8 a la 23
+Becas | 2 | C | de la 5 a la 16
+Urbanismo | 3 | A | de la 6 a la 12
+Tributos | 3 | B | de la 1 a la 10
+¿Qué código corresponde a un expediente de Patrimonio guardado en su estantería n.º 19?','["2-B-19", "B-2-19", "2-C-19", "1-B-19"]'::jsonb,0,'Psicotécnicos','Patrimonio está en la planta 2, pasillo B: 2-B-19.',null),
+('aux-age:29-caf67e7be8','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Nóminas | 1 | B | de la 3 a la 9
+Subvenciones | 2 | A | de la 9 a la 21
+Patrimonio | 2 | B | de la 8 a la 23
+Becas | 2 | C | de la 5 a la 16
+Urbanismo | 3 | A | de la 6 a la 12
+Tributos | 3 | B | de la 1 a la 10
+¿De qué materia es el expediente con código 2-C-10?','["Patrimonio", "Becas", "Nóminas", "Urbanismo"]'::jsonb,1,'Psicotécnicos','La planta 2, pasillo C, corresponde a Becas, que ocupa de la estantería 5 a la 16.',null),
+('aux-age:29-49bc0232d6','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Nóminas | 1 | B | de la 3 a la 9
+Subvenciones | 2 | A | de la 9 a la 21
+Patrimonio | 2 | B | de la 8 a la 23
+Becas | 2 | C | de la 5 a la 16
+Urbanismo | 3 | A | de la 6 a la 12
+Tributos | 3 | B | de la 1 a la 10
+¿Cuántas estanterías ocupa Becas?','["12", "13", "11", "14"]'::jsonb,0,'Psicotécnicos','De la 5 a la 16, ambas incluidas: 16 − 5 + 1 = 12.',null),
+('aux-age:29-a7cf03eac5','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Nóminas | 1 | B | de la 3 a la 9
+Subvenciones | 2 | A | de la 9 a la 21
+Patrimonio | 2 | B | de la 8 a la 23
+Becas | 2 | C | de la 5 a la 16
+Urbanismo | 3 | A | de la 6 a la 12
+Tributos | 3 | B | de la 1 a la 10
+¿Qué materia ocupa más estanterías?','["Subvenciones", "Tributos", "Nóminas", "Patrimonio"]'::jsonb,3,'Psicotécnicos','Estanterías por materia: Nóminas 7, Subvenciones 13, Patrimonio 16, Becas 12, Urbanismo 7, Tributos 10.',null),
+('aux-age:29-678a8018b4','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Nóminas | 1 | B | de la 3 a la 9
+Subvenciones | 2 | A | de la 9 a la 21
+Patrimonio | 2 | B | de la 8 a la 23
+Becas | 2 | C | de la 5 a la 16
+Urbanismo | 3 | A | de la 6 a la 12
+Tributos | 3 | B | de la 1 a la 10
+¿Cuántas estanterías hay en total en la planta 3?','["27", "16", "17", "18"]'::jsonb,2,'Psicotécnicos','Se suman las estanterías de las materias de la planta 3: 7 + 10 = 17.',null),
+('aux-age:29-2df9fd1e3c','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Nóminas | 1 | B | de la 3 a la 9
+Subvenciones | 2 | A | de la 9 a la 21
+Patrimonio | 2 | B | de la 8 a la 23
+Becas | 2 | C | de la 5 a la 16
+Urbanismo | 3 | A | de la 6 a la 12
+Tributos | 3 | B | de la 1 a la 10
+¿Cuál de estos códigos NO puede existir en el archivo?','["2-C-13", "2-B-15", "3-B-09", "3-B-11"]'::jsonb,3,'Psicotécnicos','En la planta 3, pasillo B (Tributos), las estanterías solo llegan a la 10; los demás códigos están dentro de los tramos de la tabla.',null),
+('aux-age:29-8c1deae35d','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Urbanismo | 1 | A | de la 8 a la 21
+Sanciones | 1 | C | de la 3 a la 13
+Licencias | 2 | C | de la 4 a la 9
+Contratos | 3 | A | de la 6 a la 15
+Becas | 3 | B | de la 9 a la 18
+Patrimonio | 3 | C | de la 4 a la 18
+¿Qué código corresponde a un expediente de Patrimonio guardado en su estantería n.º 12?','["1-C-12", "3-A-12", "C-3-12", "3-C-12"]'::jsonb,3,'Psicotécnicos','Patrimonio está en la planta 3, pasillo C: 3-C-12.',null),
+('aux-age:29-0ecba7e6fa','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Urbanismo | 1 | A | de la 8 a la 21
+Sanciones | 1 | C | de la 3 a la 13
+Licencias | 2 | C | de la 4 a la 9
+Contratos | 3 | A | de la 6 a la 15
+Becas | 3 | B | de la 9 a la 18
+Patrimonio | 3 | C | de la 4 a la 18
+¿De qué materia es el expediente con código 1-C-06?','["Urbanismo", "Licencias", "Sanciones", "Contratos"]'::jsonb,2,'Psicotécnicos','La planta 1, pasillo C, corresponde a Sanciones, que ocupa de la estantería 3 a la 13.',null),
+('aux-age:29-2d819ff439','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Urbanismo | 1 | A | de la 8 a la 21
+Sanciones | 1 | C | de la 3 a la 13
+Licencias | 2 | C | de la 4 a la 9
+Contratos | 3 | A | de la 6 a la 15
+Becas | 3 | B | de la 9 a la 18
+Patrimonio | 3 | C | de la 4 a la 18
+¿Cuántas estanterías ocupa Patrimonio?','["17", "14", "15", "16"]'::jsonb,2,'Psicotécnicos','De la 4 a la 18, ambas incluidas: 18 − 4 + 1 = 15.',null),
+('aux-age:29-c0a8319ffc','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Urbanismo | 1 | A | de la 8 a la 21
+Sanciones | 1 | C | de la 3 a la 13
+Licencias | 2 | C | de la 4 a la 9
+Contratos | 3 | A | de la 6 a la 15
+Becas | 3 | B | de la 9 a la 18
+Patrimonio | 3 | C | de la 4 a la 18
+¿Qué materia ocupa más estanterías?','["Becas", "Patrimonio", "Licencias", "Contratos"]'::jsonb,1,'Psicotécnicos','Estanterías por materia: Urbanismo 14, Sanciones 11, Licencias 6, Contratos 10, Becas 10, Patrimonio 15.',null),
+('aux-age:29-3d367bf69b','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Urbanismo | 1 | A | de la 8 a la 21
+Sanciones | 1 | C | de la 3 a la 13
+Licencias | 2 | C | de la 4 a la 9
+Contratos | 3 | A | de la 6 a la 15
+Becas | 3 | B | de la 9 a la 18
+Patrimonio | 3 | C | de la 4 a la 18
+¿Cuántas estanterías hay en total en la planta 1?','["25", "35", "26", "24"]'::jsonb,0,'Psicotécnicos','Se suman las estanterías de las materias de la planta 1: 14 + 11 = 25.',null),
+('aux-age:29-36a88352b3','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Urbanismo | 1 | A | de la 8 a la 21
+Sanciones | 1 | C | de la 3 a la 13
+Licencias | 2 | C | de la 4 a la 9
+Contratos | 3 | A | de la 6 a la 15
+Becas | 3 | B | de la 9 a la 18
+Patrimonio | 3 | C | de la 4 a la 18
+¿Cuál de estos códigos NO puede existir en el archivo?','["3-A-11", "2-C-04", "3-B-21", "1-A-16"]'::jsonb,2,'Psicotécnicos','En la planta 3, pasillo B (Becas), las estanterías solo llegan a la 18; los demás códigos están dentro de los tramos de la tabla.',null),
+('aux-age:29-4ceefcb285','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Subvenciones | 1 | A | de la 5 a la 11
+Sanciones | 1 | B | de la 8 a la 20
+Nóminas | 1 | C | de la 7 a la 12
+Tributos | 2 | A | de la 4 a la 18
+Becas | 3 | A | de la 2 a la 7
+Personal | 3 | C | de la 4 a la 20
+¿Qué código corresponde a un expediente de Subvenciones guardado en su estantería n.º 10?','["1-B-10", "A-1-10", "1-A-10", "3-C-10"]'::jsonb,2,'Psicotécnicos','Subvenciones está en la planta 1, pasillo A: 1-A-10.',null),
+('aux-age:29-87eded9549','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Subvenciones | 1 | A | de la 5 a la 11
+Sanciones | 1 | B | de la 8 a la 20
+Nóminas | 1 | C | de la 7 a la 12
+Tributos | 2 | A | de la 4 a la 18
+Becas | 3 | A | de la 2 a la 7
+Personal | 3 | C | de la 4 a la 20
+¿De qué materia es el expediente con código 1-C-07?','["Subvenciones", "Nóminas", "Sanciones", "Tributos"]'::jsonb,1,'Psicotécnicos','La planta 1, pasillo C, corresponde a Nóminas, que ocupa de la estantería 7 a la 12.',null),
+('aux-age:29-71df3b3195','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Subvenciones | 1 | A | de la 5 a la 11
+Sanciones | 1 | B | de la 8 a la 20
+Nóminas | 1 | C | de la 7 a la 12
+Tributos | 2 | A | de la 4 a la 18
+Becas | 3 | A | de la 2 a la 7
+Personal | 3 | C | de la 4 a la 20
+¿Cuántas estanterías ocupa Sanciones?','["14", "13", "15", "12"]'::jsonb,1,'Psicotécnicos','De la 8 a la 20, ambas incluidas: 20 − 8 + 1 = 13.',null),
+('aux-age:29-541328d3d9','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Subvenciones | 1 | A | de la 5 a la 11
+Sanciones | 1 | B | de la 8 a la 20
+Nóminas | 1 | C | de la 7 a la 12
+Tributos | 2 | A | de la 4 a la 18
+Becas | 3 | A | de la 2 a la 7
+Personal | 3 | C | de la 4 a la 20
+¿Qué materia ocupa más estanterías?','["Sanciones", "Personal", "Tributos", "Nóminas"]'::jsonb,1,'Psicotécnicos','Estanterías por materia: Subvenciones 7, Sanciones 13, Nóminas 6, Tributos 15, Becas 6, Personal 17.',null),
+('aux-age:29-636e47fd3d','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Subvenciones | 1 | A | de la 5 a la 11
+Sanciones | 1 | B | de la 8 a la 20
+Nóminas | 1 | C | de la 7 a la 12
+Tributos | 2 | A | de la 4 a la 18
+Becas | 3 | A | de la 2 a la 7
+Personal | 3 | C | de la 4 a la 20
+¿Cuántas estanterías hay en total en la planta 1?','["26", "36", "25", "27"]'::jsonb,0,'Psicotécnicos','Se suman las estanterías de las materias de la planta 1: 7 + 13 + 6 = 26.',null),
+('aux-age:29-6d818fc67d','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Subvenciones | 1 | A | de la 5 a la 11
+Sanciones | 1 | B | de la 8 a la 20
+Nóminas | 1 | C | de la 7 a la 12
+Tributos | 2 | A | de la 4 a la 18
+Becas | 3 | A | de la 2 a la 7
+Personal | 3 | C | de la 4 a la 20
+¿Cuál de estos códigos NO puede existir en el archivo?','["2-A-06", "1-B-21", "3-A-04", "1-A-09"]'::jsonb,1,'Psicotécnicos','En la planta 1, pasillo B (Sanciones), las estanterías solo llegan a la 20; los demás códigos están dentro de los tramos de la tabla.',null),
+('aux-age:29-8853caf71f','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Subvenciones | 1 | A | de la 5 a la 14
+Personal | 1 | B | de la 1 a la 9
+Becas | 1 | C | de la 4 a la 12
+Nóminas | 2 | B | de la 8 a la 17
+Tributos | 2 | C | de la 5 a la 15
+Urbanismo | 3 | B | de la 5 a la 14
+¿Qué código corresponde a un expediente de Personal guardado en su estantería n.º 8?','["B-1-08", "1-A-08", "1-B-08", "1-C-08"]'::jsonb,2,'Psicotécnicos','Personal está en la planta 1, pasillo B: 1-B-08.',null),
+('aux-age:29-6a61db02af','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Subvenciones | 1 | A | de la 5 a la 14
+Personal | 1 | B | de la 1 a la 9
+Becas | 1 | C | de la 4 a la 12
+Nóminas | 2 | B | de la 8 a la 17
+Tributos | 2 | C | de la 5 a la 15
+Urbanismo | 3 | B | de la 5 a la 14
+¿De qué materia es el expediente con código 2-B-13?','["Subvenciones", "Becas", "Nóminas", "Personal"]'::jsonb,2,'Psicotécnicos','La planta 2, pasillo B, corresponde a Nóminas, que ocupa de la estantería 8 a la 17.',null),
+('aux-age:29-0fb3996f36','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Subvenciones | 1 | A | de la 5 a la 14
+Personal | 1 | B | de la 1 a la 9
+Becas | 1 | C | de la 4 a la 12
+Nóminas | 2 | B | de la 8 a la 17
+Tributos | 2 | C | de la 5 a la 15
+Urbanismo | 3 | B | de la 5 a la 14
+¿Cuántas estanterías ocupa Tributos?','["13", "10", "12", "11"]'::jsonb,3,'Psicotécnicos','De la 5 a la 15, ambas incluidas: 15 − 5 + 1 = 11.',null),
+('aux-age:29-6bf52c2bea','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Subvenciones | 1 | A | de la 5 a la 14
+Personal | 1 | B | de la 1 a la 9
+Becas | 1 | C | de la 4 a la 12
+Nóminas | 2 | B | de la 8 a la 17
+Tributos | 2 | C | de la 5 a la 15
+Urbanismo | 3 | B | de la 5 a la 14
+¿Qué materia ocupa más estanterías?','["Tributos", "Becas", "Urbanismo", "Nóminas"]'::jsonb,0,'Psicotécnicos','Estanterías por materia: Subvenciones 10, Personal 9, Becas 9, Nóminas 10, Tributos 11, Urbanismo 10.',null),
+('aux-age:29-64ad0a2311','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Subvenciones | 1 | A | de la 5 a la 14
+Personal | 1 | B | de la 1 a la 9
+Becas | 1 | C | de la 4 a la 12
+Nóminas | 2 | B | de la 8 a la 17
+Tributos | 2 | C | de la 5 a la 15
+Urbanismo | 3 | B | de la 5 a la 14
+¿Cuántas estanterías hay en total en la planta 3?','["20", "10", "9", "11"]'::jsonb,1,'Psicotécnicos','En la planta 3 solo hay una materia, con 10 estanterías.',null),
+('aux-age:29-6f3f373594','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Subvenciones | 1 | A | de la 5 a la 14
+Personal | 1 | B | de la 1 a la 9
+Becas | 1 | C | de la 4 a la 12
+Nóminas | 2 | B | de la 8 a la 17
+Tributos | 2 | C | de la 5 a la 15
+Urbanismo | 3 | B | de la 5 a la 14
+¿Cuál de estos códigos NO puede existir en el archivo?','["3-B-17", "3-B-11", "2-B-17", "1-B-01"]'::jsonb,0,'Psicotécnicos','En la planta 3, pasillo B (Urbanismo), las estanterías solo llegan a la 14; los demás códigos están dentro de los tramos de la tabla.',null),
+('aux-age:29-2c4e0f58a3','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Excel avanzado | 48 | 32 | 8 | 10
+Igualdad | 40 | 32 | 24 | 40
+Inglés | 20 | 12 | 6 | 15
+Atención al público | 28 | 24 | 18 | 30
+Administración electrónica | 20 | 20 | 5 | 10
+¿Qué porcentaje de los inscritos aprobó Igualdad?','["75 %", "50 %", "60 %", "100 %"]'::jsonb,0,'Psicotécnicos','24 / 32 × 100 = 75 %.',null),
+('aux-age:29-e37b6a9331','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Excel avanzado | 48 | 32 | 8 | 10
+Igualdad | 40 | 32 | 24 | 40
+Inglés | 20 | 12 | 6 | 15
+Atención al público | 28 | 24 | 18 | 30
+Administración electrónica | 20 | 20 | 5 | 10
+¿Cuál es la media de inscritos por curso?','["22", "26", "24", "29"]'::jsonb,2,'Psicotécnicos','(32 + 32 + 12 + 24 + 20) / 5 = 120 / 5 = 24.',null),
+('aux-age:29-a957f59c27','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Excel avanzado | 48 | 32 | 8 | 10
+Igualdad | 40 | 32 | 24 | 40
+Inglés | 20 | 12 | 6 | 15
+Atención al público | 28 | 24 | 18 | 30
+Administración electrónica | 20 | 20 | 5 | 10
+¿Cuántas plazas quedaron libres en total?','["36", "46", "31", "41"]'::jsonb,0,'Psicotécnicos','Plazas menos inscritos en cada curso: 16 + 8 + 8 + 4 + 0 = 36.',null),
+('aux-age:29-5c6cd8a9c2','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Excel avanzado | 48 | 32 | 8 | 10
+Igualdad | 40 | 32 | 24 | 40
+Inglés | 20 | 12 | 6 | 15
+Atención al público | 28 | 24 | 18 | 30
+Administración electrónica | 20 | 20 | 5 | 10
+¿Qué curso tiene el mayor porcentaje de plazas ocupadas?','["Atención al público", "Inglés", "Administración electrónica", "Igualdad"]'::jsonb,2,'Psicotécnicos','Inscritos / plazas: Excel avanzado, 67 %; Igualdad, 80 %; Inglés, 60 %; Atención al público, 86 %; Administración electrónica, 100 %.',null),
+('aux-age:29-7b0738d733','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Excel avanzado | 48 | 32 | 8 | 10
+Igualdad | 40 | 32 | 24 | 40
+Inglés | 20 | 12 | 6 | 15
+Atención al público | 28 | 24 | 18 | 30
+Administración electrónica | 20 | 20 | 5 | 10
+Si cada aprobado de Inglés recibe un certificado con las horas del curso, ¿cuántas horas de formación certifica ese curso en total?','["90", "105", "180", "75"]'::jsonb,0,'Psicotécnicos','6 aprobados × 15 horas = 90 horas.',null),
+('aux-age:29-2a6a35a2d2','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Excel avanzado | 48 | 32 | 8 | 10
+Igualdad | 40 | 32 | 24 | 40
+Inglés | 20 | 12 | 6 | 15
+Atención al público | 28 | 24 | 18 | 30
+Administración electrónica | 20 | 20 | 5 | 10
+¿En qué curso hubo más inscritos sin aprobar?','["Inglés", "Igualdad", "Excel avanzado", "Administración electrónica"]'::jsonb,2,'Psicotécnicos','Inscritos menos aprobados: Excel avanzado, 24; Igualdad, 8; Inglés, 6; Atención al público, 6; Administración electrónica, 15.',null),
+('aux-age:29-9a33fd72c0','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Excel avanzado | 24 | 16 | 4 | 20
+Contratación pública | 48 | 44 | 11 | 30
+Atención al público | 36 | 36 | 9 | 40
+Protección de datos | 20 | 12 | 6 | 25
+Inglés | 24 | 12 | 3 | 15
+¿Qué porcentaje de los inscritos aprobó Protección de datos?','["50 %", "75 %", "30 %", "25 %"]'::jsonb,0,'Psicotécnicos','6 / 12 × 100 = 50 %.',null),
+('aux-age:29-88db15ec89','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Excel avanzado | 24 | 16 | 4 | 20
+Contratación pública | 48 | 44 | 11 | 30
+Atención al público | 36 | 36 | 9 | 40
+Protección de datos | 20 | 12 | 6 | 25
+Inglés | 24 | 12 | 3 | 15
+¿Cuál es la media de inscritos por curso?','["26", "22", "24", "29"]'::jsonb,2,'Psicotécnicos','(16 + 44 + 36 + 12 + 12) / 5 = 120 / 5 = 24.',null),
+('aux-age:29-487b8930e2','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Excel avanzado | 24 | 16 | 4 | 20
+Contratación pública | 48 | 44 | 11 | 30
+Atención al público | 36 | 36 | 9 | 40
+Protección de datos | 20 | 12 | 6 | 25
+Inglés | 24 | 12 | 3 | 15
+¿Cuántas plazas quedaron libres en total?','["27", "42", "32", "37"]'::jsonb,2,'Psicotécnicos','Plazas menos inscritos en cada curso: 8 + 4 + 0 + 8 + 12 = 32.',null),
+('aux-age:29-6c2bfa9055','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Excel avanzado | 24 | 16 | 4 | 20
+Contratación pública | 48 | 44 | 11 | 30
+Atención al público | 36 | 36 | 9 | 40
+Protección de datos | 20 | 12 | 6 | 25
+Inglés | 24 | 12 | 3 | 15
+¿Qué curso tiene el mayor porcentaje de plazas ocupadas?','["Atención al público", "Protección de datos", "Excel avanzado", "Contratación pública"]'::jsonb,0,'Psicotécnicos','Inscritos / plazas: Excel avanzado, 67 %; Contratación pública, 92 %; Atención al público, 100 %; Protección de datos, 60 %; Inglés, 50 %.',null)
 on conflict (id) do update set oposicion=excluded.oposicion,tema=excluded.tema,pregunta=excluded.pregunta,opciones=excluded.opciones,correcta=excluded.correcta,articulo=excluded.articulo,explicacion=excluded.explicacion,examen=excluded.examen;
