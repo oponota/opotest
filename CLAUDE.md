@@ -160,7 +160,7 @@ Quién está trabajando ahora en qué. Apúntate antes de empezar algo grande (s
 Una línea por cambio importante, la más reciente arriba: fecha · quién · qué.
 
 - 30/11/2026 · Edu · Redes: 21 vídeos nuevos de «Pregunta del día» (pd-11 a pd-31) de las 6 oposiciones; Instagram pasa a 3 reels al día (13:43, 19:13 y 21:37) del 1 al 7/12. TikTok en pausa hasta ver por qué no da visualizaciones.
-- 30/11/2026 · Edu · Límite de 3 dispositivos por cuenta (diálogo al entrar desde un 4.º y «Mis dispositivos» en el perfil). SQL en `supabase/17-dispositivos.sql` (**pendiente de aplicar en Supabase**: hasta entonces la web deja entrar sin límite). Pruebas nuevas en `probar_web.py`.
+- 30/11/2026 · Edu · Límite de 3 dispositivos por cuenta (diálogo al entrar desde un 4.º y «Mis dispositivos» en el perfil). SQL en `supabase/17-dispositivos.sql` (aplicado en Supabase el 30/11/2026). Pruebas nuevas en `probar_web.py`.
 - 30/11/2026 · Edu · Entrar con Google activado: proyecto OPONOTA en Google Cloud (Google Auth Platform y cliente OAuth web) y proveedor Google en Supabase.
 - 30/11/2026 · Edu · Etiqueta de verificación de Google Search Console en el `<head>` (propiedad `https://oponota.pages.dev/`); después, enviar `sitemap.xml` en Search Console.
 - 25/11/2026 · Alex · Navarra: +10 preguntas del Defensor del Pueblo de Navarra (LF 4/2000, comprobadas en el BOE) en el tema 9. Total 1.885.
