@@ -70,6 +70,8 @@ def tema_navarra(origen, t, ref):
         return None
     if re.search(r'LO 3/2018|RGPD|Reglamento \(UE\) 2016/679', ref):
         return 2
+    if re.search(r'RD 208/1996', ref) and a in (1, 2, 3):
+        return 1  # tipos de información (tema 1)
     if re.search(r'RD 208/1996|Comunicación', ref):
         return 2
     if re.search(r'LO 3/2007', ref):

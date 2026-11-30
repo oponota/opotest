@@ -1,0 +1,182 @@
+[
+[
+24,
+"En Windows 10, ¿qué combinación de teclas abre directamente el Administrador de tareas?",
+"Ctrl + Mayús + Esc",
+[
+"Ctrl + Alt + Tab",
+"Tecla Windows + T",
+"Alt + F4"
+],
+"Windows 10 · Atajos de teclado",
+"Ctrl + Mayús + Esc abre el Administrador de tareas; Ctrl + Alt + Tab cambia entre aplicaciones con las flechas."
+],
+[
+24,
+"En Windows 10, ¿qué hace la combinación tecla Windows + R?",
+"Abre el cuadro de diálogo Ejecutar",
+[
+"Abre la Vista de tareas",
+"Abre el menú de reinicio y apagado del equipo",
+"Abre el Explorador de archivos"
+],
+"Windows 10 · Atajos de teclado",
+"La tecla Windows + R abre el cuadro de diálogo Ejecutar."
+],
+[
+24,
+"En Windows 10, ¿qué combinación abre el Explorador de archivos?",
+"Tecla Windows + E",
+[
+"Tecla Windows + F",
+"Tecla Windows + X",
+"Ctrl + E"
+],
+"Windows 10 · Atajos de teclado",
+"La tecla Windows + E abre el Explorador de archivos; Windows + F abre el Centro de opiniones."
+],
+[
+24,
+"En Windows 10, ¿qué abre la combinación tecla Windows + A?",
+"El Centro de actividades",
+[
+"El Administrador de tareas",
+"La configuración de cuentas",
+"El Panel de control"
+],
+"Windows 10 · Atajos de teclado",
+"En Windows 10, la tecla Windows + A abre el Centro de actividades."
+],
+[
+24,
+"En Windows 10, ¿qué muestra la combinación tecla Windows + Pausa?",
+"El cuadro de diálogo Propiedades del sistema",
+[
+"El Administrador de tareas",
+"El historial del Portapapeles con los elementos copiados recientemente",
+"El historial del Portapapeles"
+],
+"Windows 10 · Atajos de teclado",
+"En Windows 10, la tecla Windows + Pausa muestra el cuadro de diálogo Propiedades del sistema."
+],
+[
+24,
+"En Windows 10, ¿qué abre la combinación tecla Windows + X?",
+"El menú Vínculo rápido",
+[
+"El Centro de actividades",
+"La Vista de tareas",
+"El cuadro Ejecutar"
+],
+"Windows 10 · Atajos de teclado",
+"La tecla Windows + X abre el menú Vínculo rápido."
+],
+[
+24,
+"En Windows 10, ¿qué hace la combinación tecla Windows + Tab?",
+"Abre la Vista de tareas",
+[
+"Cambia entre aplicaciones abiertas en orden de apertura",
+"Abre el menú Inicio",
+"Se desplaza por las aplicaciones de la barra de tareas"
+],
+"Windows 10 · Atajos de teclado",
+"La tecla Windows + Tab abre la Vista de tareas; Windows + T recorre las aplicaciones de la barra de tareas."
+],
+[
+24,
+"En Windows 10, ¿qué combinación bloquea el equipo o permite cambiar de cuenta?",
+"Tecla Windows + L",
+[
+"Tecla Windows + K",
+"Ctrl + Alt + L",
+"Tecla Windows + B"
+],
+"Windows 10 · Atajos de teclado",
+"La tecla Windows + L bloquea el equipo o permite cambiar de cuenta."
+],
+[
+24,
+"En Windows 10, ¿qué hace la combinación tecla Windows + Inicio?",
+"Minimiza todo excepto la ventana del escritorio activa",
+[
+"Muestra y oculta el escritorio, minimizando todas las ventanas abiertas a la vez",
+"Maximiza la ventana activa",
+"Muestra y oculta el escritorio"
+],
+"Windows 10 · Atajos de teclado",
+"La tecla Windows + Inicio minimiza todo salvo la ventana activa; repetirla restaura las ventanas."
+],
+[
+24,
+"En Windows 10, ¿qué combinación busca equipos en una red?",
+"Tecla Windows + Ctrl + F",
+[
+"Tecla Windows + F",
+"Ctrl + F",
+"Tecla Windows + Ctrl + R"
+],
+"Windows 10 · Atajos de teclado",
+"La tecla Windows + Ctrl + F busca equipos en una red."
+],
+[
+24,
+"En Windows 10, ¿qué hace Mayús + Supr sobre un elemento seleccionado?",
+"Lo elimina sin moverlo a la Papelera de reciclaje",
+[
+"Lo mueve a la Papelera de reciclaje",
+"Lo copia en el Portapapeles",
+"Lo mueve a la Papelera de reciclaje y pide confirmación antes de hacerlo"
+],
+"Windows 10 · Atajos de teclado",
+"Mayús + Supr elimina el elemento sin pasar por la Papelera; Supr lo mueve a la Papelera."
+],
+[
+24,
+"En el Explorador de archivos de Windows 10, ¿qué combinación crea una carpeta nueva?",
+"Ctrl + Mayús + N",
+[
+"Ctrl + N",
+"Ctrl + Mayús + E",
+"Alt + N"
+],
+"Windows 10 · Explorador de archivos",
+"Ctrl + Mayús + N crea una carpeta nueva; Ctrl + Mayús + E muestra las carpetas superiores a la seleccionada."
+],
+[
+24,
+"En el Explorador de archivos de Windows 10, ¿qué hace Alt + P?",
+"Muestra el panel de vista previa",
+[
+"Abre las propiedades del elemento",
+"Imprime el archivo seleccionado",
+"Pega el elemento copiado"
+],
+"Windows 10 · Explorador de archivos",
+"Alt + P muestra el panel de vista previa; Alt + Entrar abre las propiedades del elemento."
+],
+[
+24,
+"En Windows 10, ¿por qué ruta de Configuración se agregan impresoras y escáneres?",
+"Inicio > Configuración > Dispositivos > Impresoras y escáneres",
+[
+"Inicio > Configuración > Sistema > Pantalla",
+"Inicio > Configuración > Red e Internet > Impresoras",
+"Inicio > Configuración > Aplicaciones > Impresoras y escáneres"
+],
+"Windows 10 · Impresoras y escáneres",
+"En Windows 10 las impresoras se agregan en Inicio > Configuración > Dispositivos > Impresoras y escáneres."
+],
+[
+24,
+"Según Microsoft, ¿qué tipo de cuenta conviene usar en Windows para las tareas cotidianas?",
+"Una cuenta estándar, limitando el número de administradores",
+[
+"Siempre una cuenta de administrador",
+"Una cuenta de administrador para todas las tareas, para no tener que cambiar de usuario",
+"Una cuenta de administrador sin contraseña"
+],
+"Windows 10 · Cuentas de usuario",
+"Microsoft recomienda limitar los administradores, que tienen control total del sistema, y usar cuentas estándar para el día a día."
+]
+]
