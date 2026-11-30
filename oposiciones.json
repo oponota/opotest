@@ -1637,5 +1637,212 @@
       }
     ],
     "enlacesTxt": "Programa vigente y bases de la última convocatoria (95 plazas, examen del 16 de marzo de 2025). La siguiente aún no se ha publicado."
+  },
+  "aux-gva": {
+    "nombre": "Auxiliar Administrativo de la Generalitat Valenciana",
+    "corto": "Auxiliar · Generalitat Valenciana",
+    "grupo": "C2",
+    "ambito": "Comunitat Valenciana",
+    "eyebrow": "Cuerpo Auxiliar C2-01 · Generalitat Valenciana",
+    "titulo": "Test de los 24 temas para la próxima convocatoria",
+    "sub": "Preguntas tipo examen de la parte general y de la parte especial, con cuatro opciones y cada una con su explicación y el artículo exacto, comprobada con los textos consolidados del BOE y el DOGV.",
+    "plazas": 245,
+    "plazasNota": "convocatoria 70/26, turno libre",
+    "examen": "",
+    "examenOficial": false,
+    "examenTxt": "Por convocar (OEP 2027)",
+    "examenLbl": "Examen",
+    "programa": "Orden 9/2026 (convocatoria 70/26, DOGV de 27/03/2026), anexo",
+    "temario": [
+      [
+        1,
+        "La Constitución: Título Preliminar, derechos y deberes fundamentales y organización territorial"
+      ],
+      [
+        2,
+        "La Corona y las Cortes Generales: composición y elaboración de las leyes"
+      ],
+      [
+        3,
+        "El Gobierno y la Administración, relaciones con las Cortes y el Poder Judicial"
+      ],
+      [
+        4,
+        "El Estatut d'Autonomia de la Comunitat Valenciana"
+      ],
+      [
+        5,
+        "Ley 5/1983, del Consell: el President y el Consell"
+      ],
+      [
+        6,
+        "Ley 5/1983, del Consell: responsabilidad, relaciones con Les Corts y potestad normativa"
+      ],
+      [
+        7,
+        "La Unión Europea: tratados e instituciones"
+      ],
+      [
+        8,
+        "Igualdad de mujeres y hombres, personas trans y LGTBI y violencia de género"
+      ],
+      [
+        9,
+        "Acceso a la información pública y protección de datos personales"
+      ],
+      [
+        10,
+        "Prevención de riesgos laborales: objeto, ámbito, derechos y obligaciones"
+      ],
+      [
+        11,
+        "Procedimiento administrativo común (I): interesados, actividad de las administraciones y actos"
+      ],
+      [
+        12,
+        "Procedimiento administrativo común (II): el procedimiento y los recursos"
+      ],
+      [
+        13,
+        "Régimen jurídico del sector público: órganos y relaciones interadministrativas"
+      ],
+      [
+        14,
+        "Contratos del sector público: ámbito, tipos y expediente de contratación"
+      ],
+      [
+        15,
+        "Ley 4/2021 de la Función Pública Valenciana"
+      ],
+      [
+        16,
+        "Condiciones de trabajo del personal de la Generalitat (Decreto 42/2019)"
+      ],
+      [
+        17,
+        "Hacienda Pública de la Generalitat (Ley 1/2015): el presupuesto"
+      ],
+      [
+        18,
+        "Hacienda Pública de la Generalitat (Ley 1/2015): gestión presupuestaria"
+      ],
+      [
+        19,
+        "Administración electrónica de la Generalitat (Decreto 54/2025)"
+      ],
+      [
+        20,
+        "Atención a la ciudadanía en la Generalitat (Decreto 30/2025)"
+      ],
+      [
+        21,
+        "Windows 11 y OneDrive"
+      ],
+      [
+        22,
+        "Outlook y Teams"
+      ],
+      [
+        23,
+        "Word y Excel"
+      ],
+      [
+        24,
+        "Seguridad de la información e inteligencia artificial"
+      ]
+    ],
+    "bloques": [
+      {
+        "nombre": "Parte general",
+        "desde": 1,
+        "hasta": 10
+      },
+      {
+        "nombre": "Parte especial",
+        "desde": 11,
+        "hasta": 20
+      },
+      {
+        "nombre": "Informática",
+        "desde": 21,
+        "hasta": 24
+      }
+    ],
+    "sims": [
+      {
+        "id": "gva-ej",
+        "nombre": "Ejercicio único",
+        "desc": "95 preguntas en 95 minutos: 30 de la parte general (temas 1 a 10) y 65 de la parte especial (temas 11 a 24); un error resta un tercio de acierto. En el examen se puntúa de 0 a 60 y hay que sacar al menos 30.",
+        "n": 95,
+        "min": 95,
+        "ex": 1,
+        "desde": 1,
+        "hasta": 24,
+        "elegirTemas": false,
+        "equilibrar": true,
+        "pen": 3,
+        "escala": 60,
+        "cupos": [
+          {
+            "desde": 1,
+            "hasta": 10,
+            "n": 30
+          },
+          {
+            "desde": 11,
+            "hasta": 24,
+            "n": 65
+          }
+        ]
+      },
+      {
+        "id": "gva-gen",
+        "nombre": "Parte general",
+        "desc": "30 preguntas de la parte general (temas 1 a 10) en 30 minutos; un error resta un tercio de acierto.",
+        "n": 30,
+        "min": 30,
+        "ex": 2,
+        "desde": 1,
+        "hasta": 10,
+        "elegirTemas": true,
+        "equilibrar": true,
+        "pen": 3
+      }
+    ],
+    "faqExamen": "Ejercicio único tipo test de 95 preguntas con cuatro opciones: 30 de la parte general y 65 de la parte especial. Cada error resta un tercio de acierto. Se puntúa de 0 a 60 y hay que sacar al menos 30. En la web la nota sale sobre 50 y también en la escala oficial.",
+    "planes": [
+      {
+        "id": "legislacion",
+        "nombre": "Legislación",
+        "temas": 20,
+        "desc": [
+          "Temas 1 a 20 (parte general y parte especial sin informática)",
+          "Simulacro de la parte general, con penalización",
+          "Modo práctica, repaso de fallos y gráfica de notas",
+          "Progreso guardado en tu cuenta"
+        ],
+        "precio": "11,99"
+      },
+      {
+        "id": "completo",
+        "nombre": "Completo",
+        "temas": 24,
+        "dest": true,
+        "desc": [
+          "Todo lo de Legislación",
+          "Informática: Windows 11, OneDrive, Outlook, Teams, Word, Excel y seguridad (temas 21 a 24)",
+          "Simulacro del ejercicio único completo",
+          "Progreso guardado en tu cuenta"
+        ],
+        "precio": "14,99"
+      }
+    ],
+    "enlaces": [
+      {
+        "t": "Convocatoria 70/26 y programa (Orden 9/2026, DOGV de 27/03/2026)",
+        "u": "https://dogv.gva.es/datos/2026/03/27/pdf/2026_8071_va.pdf"
+      }
+    ],
+    "enlacesTxt": "Bases y programa de la última convocatoria (245 plazas de turno libre, examen del 28 de noviembre de 2026). La siguiente aún no se ha publicado."
   }
 }

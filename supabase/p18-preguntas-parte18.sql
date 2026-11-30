@@ -1,5 +1,177 @@
--- Banco de preguntas, parte 18 de 24. Ejecútalo en Supabase → SQL Editor DESPUÉS de 1-configuracion.sql y 8-oposiciones.sql.
+-- Banco de preguntas, parte 18 de 27. Ejecútalo en Supabase → SQL Editor DESPUÉS de 1-configuracion.sql y 8-oposiciones.sql.
 insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,articulo,explicacion,examen) values
+('admin-navarra:18-bddfc4f405','admin-navarra',18,'¿Quién elabora el Plan Estratégico para la Igualdad de Navarra?','["El Instituto Navarro para la Igualdad", "La Comisión Interdepartamental para la Igualdad", "El Parlamento de Navarra", "El Consejo Navarro de Igualdad"]'::jsonb,0,'Art. 8 LF 17/2019 Navarra','Le corresponde al Instituto Navarro para la Igualdad elaborar el Plan Estratégico, que informa el Consejo y aprueba el Gobierno.',null),
+('admin-navarra:18-fd78f30e38','admin-navarra',18,'¿Qué debe existir, al menos, en cada Departamento de la Administración foral y sus organismos autónomos según la Ley Foral 17/2019?','["Un plan de igualdad propio aprobado por ley", "Una Unidad de Igualdad", "Una comisión paritaria de igualdad", "Una persona delegada del Consejo Navarro de Igualdad"]'::jsonb,1,'Art. 9 LF 17/2019 Navarra','En cada Departamento y organismo autónomo ejercerá su función, al menos, una Unidad de Igualdad.',null),
+('admin-navarra:18-bf5384c411','admin-navarra',18,'¿A qué organismo figura adscrito el personal técnico de las Unidades de Igualdad?','["A la Dirección General de Función Pública", "Al Consejo Navarro de Igualdad", "Al Instituto Navarro para la Igualdad", "Al Departamento en el que trabaja"]'::jsonb,2,'Art. 9 LF 17/2019 Navarra','Ese personal técnico, a tiempo completo, figura adscrito al Instituto Navarro para la Igualdad.',null),
+('admin-navarra:18-3c3058bfce','admin-navarra',18,'¿Qué es el Consejo Navarro de Igualdad según la Ley Foral 17/2019?','["El órgano de coordinación entre Departamentos", "El órgano consultivo y de participación superior en materia de igualdad", "El órgano sancionador en materia de igualdad", "El organismo autónomo que gestiona las políticas de igualdad"]'::jsonb,1,'Art. 10 LF 17/2019 Navarra','Es el órgano consultivo y de participación superior en la Comunidad Foral en materia de igualdad entre mujeres y hombres.',null),
+('admin-navarra:18-7ce5657896','admin-navarra',18,'¿Quién preside la Comisión Interdepartamental para la Igualdad de Navarra?','["El Consejero de Derechos Sociales", "La Directora Gerente del Instituto Navarro para la Igualdad", "La persona que ostente la Presidencia del Gobierno de Navarra", "La persona titular del Departamento de Presidencia"]'::jsonb,2,'Art. 11 LF 17/2019 Navarra','Está presidida por quien ostente la Presidencia del Gobierno de Navarra y la integran directores generales de los Departamentos.',null),
+('admin-navarra:18-97e2f59928','admin-navarra',18,'¿Con qué frecuencia mínima debe convocarse la Comisión Interdepartamental para la Igualdad, además de para conocer el Plan Estratégico?','["Una vez al trimestre", "Una vez cada dos años", "Dos veces al año", "Una vez al año"]'::jsonb,3,'Art. 11 LF 17/2019 Navarra','La presidencia la convocará, al menos, una vez al año.',null),
+('admin-navarra:18-c8eabd8e45','admin-navarra',18,'¿Quién ejerce la potestad sancionadora prevista en la Ley Foral 17/2019?','["La persona titular del Departamento de Presidencia", "El Consejo Navarro de Igualdad", "El Gobierno de Navarra en pleno", "El Instituto Navarro para la Igualdad"]'::jsonb,0,'Art. 7 LF 17/2019 Navarra','Entre las funciones del titular del Departamento de Presidencia está ejercer la potestad sancionadora que le atribuye la ley foral.',null),
+('admin-navarra:19-a8021c997c','admin-navarra',19,'Según la Ley Foral 5/2018, ¿qué debe acreditar quien solicita información pública?','["Un interés legítimo y directo en la información, o la condición de interesado en el procedimiento", "Nada: no es necesario motivar la solicitud ni acreditar interés alguno", "La finalidad para la que va a usar la información", "Su condición de vecino de Navarra"]'::jsonb,1,'Art. 30 LF 5/2018 Navarra','No es necesario motivar la solicitud ni invocar la ley foral, ni acreditar interés alguno.',null),
+('admin-navarra:19-ff73e5ea12','admin-navarra',19,'¿Cómo deben interpretarse las limitaciones al derecho de acceso a la información pública en la Ley Foral 5/2018?','["De manera amplia, en favor de la reserva", "Según el criterio discrecional del órgano", "De manera restrictiva y justificada, atendiendo al caso concreto", "Siempre a favor del tercero afectado"]'::jsonb,2,'Art. 31 LF 5/2018 Navarra','Deben interpretarse de manera restrictiva y justificada, atendiendo a la concurrencia de un interés público superior.',null),
+('admin-navarra:19-71f2d620bd','admin-navarra',19,'¿Qué se exige para dar acceso a información con categorías especiales de datos personales según la Ley Foral 5/2018?','["Una ponderación razonada del interés público frente al derecho a la protección de datos", "Que la información tenga más de cinco años", "Informe favorable del Consejo de Transparencia", "Consentimiento expreso y por escrito del afectado, o una norma con rango de ley"]'::jsonb,3,'Art. 32 LF 5/2018 Navarra','Solo se autoriza con consentimiento expreso y por escrito del afectado o si lo ampara una norma con rango de ley.',null),
+('admin-navarra:19-e7618b6f51','admin-navarra',19,'Si la información está afectada solo en parte por un límite, ¿qué prevé la Ley Foral 5/2018?','["Conceder el acceso parcial a la información no afectada", "Denegar la totalidad de la solicitud", "Suspender el procedimiento hasta que cese el límite que afecta a parte de la información", "Remitir la solicitud al Consejo de Transparencia"]'::jsonb,0,'Art. 33 LF 5/2018 Navarra','Se concede el acceso parcial a la información no afectada, con advertencia de la reserva.',null),
+('admin-navarra:19-a93e408b86','admin-navarra',19,'¿Es necesario acreditar la identidad del solicitante de información pública en Navarra?','["Sí, mediante firma electrónica cualificada o, en papel, con copia del documento de identidad", "No, basta con que conste la identidad sin necesidad de acreditarla", "Sí, con DNI o certificado electrónico", "Solo si la solicitud se presenta presencialmente"]'::jsonb,1,'Art. 34 LF 5/2018 Navarra','La solicitud debe permitir la constancia de la identidad del solicitante sin que resulte necesaria su acreditación.',null),
+('admin-navarra:19-6d04c42ee3','admin-navarra',19,'¿Qué plazo se da al solicitante para concretar una solicitud de información imprecisa según la Ley Foral 5/2018?','["Un mes", "Quince días naturales", "Diez días hábiles", "Cinco días hábiles"]'::jsonb,2,'Art. 35 LF 5/2018 Navarra','Se le pide que la concrete en diez días hábiles, con suspensión del plazo para resolver, pudiendo tenerlo por desistido.',null),
+('admin-navarra:19-389b80be1a','admin-navarra',19,'¿Cuál de estas es causa de inadmisión de una solicitud de información en la Ley Foral 5/2018?','["Pedir la elaboración de un informe o dictamen", "Presentar la solicitud en vascuence", "No motivar la solicitud", "Solicitar información sobre contratos públicos"]'::jsonb,0,'Art. 37 LF 5/2018 Navarra','Se inadmiten las peticiones de respuesta a consultas jurídicas o de elaboración de informes o dictámenes.',null),
+('admin-navarra:19-91edeb473c','admin-navarra',19,'¿Puede inadmitirse por reelaboración la información obtenible mediante un tratamiento informatizado de uso corriente?','["Sí, si requiere más de un día de trabajo", "Sí, si la información está en varios documentos", "Sí, siempre", "No"]'::jsonb,3,'Art. 37 LF 5/2018 Navarra','No se considera reelaboración la que pueda obtenerse con tratamiento informatizado corriente ni la de aglutinar información dispersa.',null),
+('admin-navarra:19-6c27430a0b','admin-navarra',19,'¿En qué plazo debe derivarse una solicitud dirigida a un órgano que no dispone de la información?','["Diez días naturales", "Un mes", "Quince días hábiles", "Cinco días hábiles"]'::jsonb,0,'Art. 38 LF 5/2018 Navarra','Debe derivarla al órgano que disponga de ella en un plazo de diez días naturales, comunicándolo al solicitante.',null),
+('admin-navarra:19-6d6cecdf8a','admin-navarra',19,'¿Qué plazo de audiencia se da a los terceros afectados por una solicitud de acceso según la Ley Foral 5/2018?','["Cinco días", "Diez días", "Un mes", "Quince días"]'::jsonb,3,'Art. 39 LF 5/2018 Navarra','En los supuestos de terceros afectados y del art. 32, la audiencia se otorga por un plazo de 15 días.',null),
+('admin-navarra:19-df8b763a18','admin-navarra',19,'¿Cuál es el plazo general para resolver una solicitud de acceso a la información pública en Navarra?','["Tres meses", "Quince días hábiles, ampliables por un mes", "Un mes, ampliable por otro mes", "Veinte días hábiles, ampliables por otros veinte"]'::jsonb,2,'Art. 41 LF 5/2018 Navarra','Un mes desde la entrada en el registro, ampliable por otro mes si el volumen y la complejidad lo exigen.',null),
+('admin-navarra:19-04ed9f0c28','admin-navarra',19,'¿Qué efecto tiene el silencio en las solicitudes de acceso a la información pública según la Ley Foral 5/2018?','["Desestimatorio en todo caso", "Estimatorio, salvo denegación impuesta por norma con rango de ley", "Estimatorio solo para personas físicas", "Desestimatorio si hay terceros afectados"]'::jsonb,1,'Art. 41 LF 5/2018 Navarra','Si no hay resolución expresa en plazo, se entiende estimada la solicitud, salvo denegación impuesta por norma con rango de ley.',null),
+('admin-navarra:19-b7366bbeba','admin-navarra',19,'¿Agotan la vía administrativa las resoluciones en materia de acceso a la información pública en Navarra?','["Solo las del Gobierno de Navarra", "No, cabe recurso obligatorio ante el Consejo de Transparencia de Navarra", "Sí, y son recurribles ante la jurisdicción contencioso-administrativa", "No, cabe recurso de alzada"]'::jsonb,2,'Art. 42 LF 5/2018 Navarra','Ponen fin a la vía administrativa, sin perjuicio de la reclamación potestativa del art. 45.',null),
+('admin-navarra:19-c8296ab1b1','admin-navarra',19,'¿Cuál de estos accesos a la información pública es gratuito según la Ley Foral 5/2018?','["La copia certificada de documentos", "La entrega de información por correo electrónico", "La expedición de copias en papel", "La transposición a otros formatos"]'::jsonb,1,'Art. 44 LF 5/2018 Navarra','Son gratuitos, entre otros, el examen in situ y la entrega por correo electrónico; las copias pueden costar hasta su coste.',null),
+('admin-navarra:19-3c5d351763','admin-navarra',19,'¿Qué carácter tiene la reclamación ante el Consejo de Transparencia de Navarra?','["Potestativo, posterior a la sentencia", "Obligatorio antes de acudir a los tribunales", "Obligatorio solo frente al silencio", "Potestativo, previo a la vía contencioso-administrativa"]'::jsonb,3,'Art. 45 LF 5/2018 Navarra','Las resoluciones en materia de acceso pueden ser objeto de reclamación potestativa ante el Consejo de Transparencia.',null),
+('admin-navarra:19-908f14e53a','admin-navarra',19,'¿En qué plazo se interpone la reclamación ante el Consejo de Transparencia de Navarra frente a una resolución expresa?','["Un mes desde el día siguiente a la notificación", "Quince días hábiles desde la notificación", "Tres meses desde la notificación", "Dos meses desde la notificación"]'::jsonb,0,'Art. 45 LF 5/2018 Navarra','Se interpone en el plazo de un mes desde la notificación, o en cualquier momento frente al silencio.',null),
+('admin-navarra:19-4cb6ca5c30','admin-navarra',19,'¿Qué plazo tiene el Consejo de Transparencia de Navarra para resolver una reclamación y qué efecto tiene el silencio?','["Tres meses; se entiende estimada", "Un mes; se entiende estimada", "Dos meses; se entiende desestimada", "Tres meses; se entiende desestimada"]'::jsonb,3,'Art. 45 LF 5/2018 Navarra','El plazo máximo es de tres meses, transcurrido el cual la reclamación se entiende desestimada.',null),
+('admin-navarra:19-3a3d3c4e10','admin-navarra',19,'¿En qué entidades locales navarras se creará un registro público de grupos de interés?','["En todas las entidades locales", "Solo en Pamplona", "En las de población superior a 5.000 habitantes", "En las de población superior a 20.000 habitantes"]'::jsonb,2,'Art. 47 LF 5/2018 Navarra','Se crea en la Comunidad Foral y en las entidades locales con población superior a 5.000 habitantes.',null),
+('admin-navarra:20-532f74a74e','admin-navarra',20,'¿A través de qué órgano ejerce el Departamento de Economía y Hacienda el control interno en la Administración de la Comunidad Foral?','["La Intervención General", "La Cámara de Comptos", "La Dirección General del Presupuesto", "El Tribunal de Cuentas"]'::jsonb,0,'Art. 94 LF 13/2007 Navarra','El control interno corre a cargo del Departamento de Economía y Hacienda, a través de la Intervención General.',null),
+('admin-navarra:20-4e777b99d2','admin-navarra',20,'¿Mediante qué modalidades se realiza el control interno según la Ley Foral 13/2007?','["Control de legalidad, control de oportunidad y control contable", "Función interventora, control financiero permanente y auditoría pública", "Intervención formal, intervención material y control de eficacia", "Fiscalización previa, control parlamentario y auditoría externa"]'::jsonb,1,'Art. 93 LF 13/2007 Navarra','El control se realiza mediante la función interventora, el control financiero permanente y la auditoría pública.',null),
+('admin-navarra:20-b5c8a738d0','admin-navarra',20,'¿Con qué principios se ejercen las funciones de control interno en la Hacienda Pública de Navarra?','["Dependencia del órgano controlado y oportunidad", "Unidad de caja, especialidad y anualidad", "Autonomía, ejercicio desconcentrado y jerarquía interna", "Publicidad, concurrencia y discrecionalidad"]'::jsonb,2,'Art. 95 LF 13/2007 Navarra','Se ejercen conforme a los principios de autonomía, ejercicio desconcentrado y jerarquía interna.',null),
+('admin-navarra:20-e37ce31e9f','admin-navarra',20,'¿Qué tiene por objeto la función interventora según la Ley Foral 13/2007?','["Controlar los actos que reconocen derechos o realizan gastos antes de que se aprueben", "Auditar las cuentas una vez cerrado el ejercicio", "Enjuiciar la responsabilidad contable de los gestores", "Elaborar el anteproyecto de presupuestos"]'::jsonb,0,'Art. 97 LF 13/2007 Navarra','Tiene por objeto controlar, antes de su aprobación, los actos que den lugar al reconocimiento de derechos o a la realización de gastos.',null),
+('admin-navarra:20-b5a08de546','admin-navarra',20,'¿En qué consiste la intervención material en la Hacienda Pública de Navarra?','["En examinar los documentos que deben constar en el expediente", "En verificar la contabilización de las operaciones", "En informar el anteproyecto de presupuestos", "En comprobar la real y efectiva aplicación de los fondos públicos"]'::jsonb,3,'Art. 100 LF 13/2007 Navarra','En la intervención material se comprueba la real y efectiva aplicación de los fondos públicos; la formal verifica los requisitos documentales.',null),
+('admin-navarra:20-e245190a85','admin-navarra',20,'¿A qué control quedan sometidos los actos excluidos de intervención previa en Navarra?','["A ningún control posterior", "Al control financiero permanente", "Al control parlamentario directo", "A la auditoría de la Cámara de Comptos exclusivamente"]'::jsonb,1,'Art. 98 LF 13/2007 Navarra','Los actos sometidos a intervención limitada o excluidos de intervención previa quedan sometidos a control financiero permanente.',null),
+('admin-navarra:20-ce0ac995de','admin-navarra',20,'¿Qué grado de culpa exige la responsabilidad de autoridades y funcionarios frente a la Hacienda Pública de Navarra?','["Solo dolo", "Dolo o culpa grave", "Cualquier grado de culpa", "Responsabilidad objetiva, sin culpa"]'::jsonb,1,'Art. 131 LF 13/2007 Navarra','Quienes por dolo o culpa grave realicen las acciones u omisiones previstas deben indemnizar a la Hacienda Pública de Navarra.',null),
+('admin-navarra:20-45c9c7e7c0','admin-navarra',20,'Cuando concurren varios responsables sin dolo ante la Hacienda Pública de Navarra, ¿cómo responden?','["Mancomunadamente, por iguales partes", "Solidariamente en todo caso", "Solo responde el de mayor rango", "Proporcionalmente a sus retribuciones"]'::jsonb,0,'Art. 133 LF 13/2007 Navarra','La responsabilidad es mancomunada por iguales partes, salvo dolo, en que es solidaria.',null),
+('admin-navarra:20-0c318ca645','admin-navarra',20,'¿Quién incoa y resuelve, como regla general, el expediente de responsabilidad frente a la Hacienda Pública de Navarra?','["La Cámara de Comptos", "El Parlamento de Navarra", "El Gobierno de Navarra en todo caso", "El Consejero de Economía y Hacienda"]'::jsonb,3,'Art. 134 LF 13/2007 Navarra','Salvo los supuestos atribuidos al Consejero Secretario, al Presidente o al Gobierno, corresponde al Consejero de Economía y Hacienda.',null),
+('admin-navarra:20-89443d2ca3','admin-navarra',20,'¿Quién incoa el expediente de responsabilidad cuando se exige al Presidente del Gobierno de Navarra?','["El Presidente del Parlamento de Navarra", "El Gobierno de Navarra", "El Consejero Secretario del Gobierno de Navarra", "El Consejero de Economía y Hacienda"]'::jsonb,2,'Art. 134 LF 13/2007 Navarra','Cuando se trata de exigir responsabilidad al Presidente, la competencia corresponde al Consejero Secretario del Gobierno.',null),
+('admin-navarra:20-981ac20723','admin-navarra',20,'¿Cuál de estos forma parte del sector público foral según la Ley Foral 13/2007 de la Hacienda Pública de Navarra?','["El Consejo de Navarra", "La Delegación del Gobierno en Navarra", "Los colegios profesionales de Navarra", "Las entidades locales de Navarra"]'::jsonb,0,'Art. 2 LF 13/2007 Navarra','Forman parte, entre otros, la Administración foral y sus organismos autónomos, el Parlamento, el Consejo de Navarra y las empresas, sociedades y fundaciones públicas.',null),
+('admin-navarra:20-7b22b5087e','admin-navarra',20,'¿Qué Derecho tiene preferencia como supletorio en el régimen económico-financiero foral, en defecto del administrativo?','["El Código Civil estatal", "La legislación tributaria estatal", "El Derecho mercantil", "El Derecho civil foral navarro"]'::jsonb,3,'Art. 3 LF 13/2007 Navarra','Son supletorias las normas de Derecho Administrativo y, en su defecto, las de Derecho Común, con preferencia del Derecho civil foral navarro.',null),
+('admin-navarra:20-ff132245bf','admin-navarra',20,'¿Cuál de estas materias debe regularse por ley foral según la Ley Foral 13/2007?','["La estructura de los Departamentos", "El calendario de pagos de la Tesorería", "Los límites de las operaciones de endeudamiento y de constitución de avales", "Las instrucciones de cierre del ejercicio"]'::jsonb,2,'Art. 4 LF 13/2007 Navarra','Se regulan por ley foral, entre otras, los presupuestos, los tributos y los límites de endeudamiento y avales.',null),
+('admin-navarra:20-c5f7bd024e','admin-navarra',20,'¿Qué comprende la Hacienda Pública de Navarra según la Ley Foral 13/2007?','["Solo los tributos propios de la Comunidad Foral y los procedentes del Convenio Económico", "Los derechos y obligaciones económicos de la Administración foral y sus organismos públicos", "Los ingresos procedentes del Convenio Económico", "Los bienes de dominio público de Navarra"]'::jsonb,1,'Art. 7 LF 13/2007 Navarra','Comprende el conjunto de derechos y obligaciones de contenido económico de la Administración foral o de sus organismos públicos.',null),
+('admin-navarra:20-43ad9f06c9','admin-navarra',20,'¿Quién autoriza transigir judicialmente sobre derechos económicos de la Hacienda Pública de Navarra?','["El Consejero de Economía y Hacienda por sí solo", "El Director General del Presupuesto", "El Parlamento de Navarra, mediante ley foral aprobada a propuesta del Gobierno", "El Gobierno de Navarra, a propuesta del Consejero de Economía y Hacienda"]'::jsonb,3,'Art. 9 LF 13/2007 Navarra','Solo cabe transigir o someter a arbitraje mediante Acuerdo del Gobierno, a propuesta del Consejero de Economía y Hacienda.',null),
+('admin-navarra:20-7184a53c23','admin-navarra',20,'Si un deudor paga sin indicar a qué deuda imputa el pago, ¿a qué deuda se aplica según la Ley Foral 13/2007?','["A la más onerosa y, en su defecto, a la más antigua", "A la de menor importe", "A la más antigua y, en su defecto, a la de mayor importe", "A la que elija la Administración libremente"]'::jsonb,0,'Art. 10 LF 13/2007 Navarra','Se aplica a la deuda más onerosa para el deudor y, en su defecto, a la más antigua.',null),
+('admin-navarra:20-e753c5b81e','admin-navarra',20,'¿Qué fuerza tiene la providencia de apremio en la Hacienda Pública de Navarra?','["La de un acto de trámite no recurrible", "La misma fuerza ejecutiva que la sentencia judicial", "La de un simple requerimiento de pago", "Fuerza ejecutiva solo tras su confirmación judicial"]'::jsonb,1,'Art. 13 LF 13/2007 Navarra','La providencia de apremio es título suficiente para el apremio y tiene la misma fuerza ejecutiva que la sentencia judicial.',null),
+('admin-navarra:20-6c59685f8d','admin-navarra',20,'¿Pueden aplazarse las sanciones de tráfico y seguridad vial según la Ley Foral 13/2007?','["Sí, con garantía", "Sí, hasta un máximo de seis meses", "No, las solicitudes se archivan sin más trámite", "Sí, sin garantía si son de baja cuantía"]'::jsonb,2,'Art. 14 LF 13/2007 Navarra','Las sanciones en materia de transportes, tráfico y seguridad vial no son aplazables.',null),
+('admin-navarra:20-17668f21f0','admin-navarra',20,'¿En qué plazo prescribe el derecho de la Hacienda Pública de Navarra a liquidar créditos a su favor?','["Cuatro años", "Tres años", "Diez años", "Cinco años"]'::jsonb,0,'Art. 16 LF 13/2007 Navarra','Salvo ley especial, prescribe a los cuatro años desde que el derecho pudo ejercitarse.',null),
+('admin-navarra:20-9829763b4d','admin-navarra',20,'¿Cómo se aplica la prescripción de los derechos de la Hacienda Pública de Navarra?','["Solo por resolución judicial", "Solo si la alega el interesado en recurso", "Solo a instancia del deudor", "De oficio"]'::jsonb,3,'Art. 16 LF 13/2007 Navarra','La prescripción se interrumpe según la normativa tributaria foral y se aplica de oficio.',null),
+('admin-navarra:20-c754755dd3','admin-navarra',20,'¿Qué tipo de interés de demora se aplica, salvo ley especial, a las cantidades adeudadas a la Hacienda Pública de Navarra?','["Un tipo fijo del 5 %", "El interés legal incrementado en un 25 %", "El interés legal del dinero", "El tipo de referencia del Banco Central Europeo"]'::jsonb,2,'Art. 18 LF 13/2007 Navarra','Salvo ley especial, el interés de demora es el interés legal del dinero de cada año.',null),
+('admin-navarra:20-5e0695898d','admin-navarra',20,'¿Cuándo son exigibles las obligaciones de la Hacienda Pública de Navarra?','["Desde que el acreedor presenta la factura en el registro, aunque no exista crédito presupuestario", "Cuando resultan de la ejecución presupuestaria, de sentencia firme o de operaciones financieras autorizadas", "Cuando lo autoriza el Parlamento de Navarra", "Desde que se firma el contrato en todo caso"]'::jsonb,1,'Art. 21 LF 13/2007 Navarra','Solo son exigibles cuando resultan de la ejecución de los presupuestos, de sentencia judicial firme o de operaciones financieras legalmente autorizadas.',null),
+('admin-navarra:20-18aafaed57','admin-navarra',20,'¿En qué plazo debe materializarse el pago derivado de una resolución judicial que condena a la Hacienda Pública de Navarra?','["Tres meses desde la notificación", "Seis meses desde la notificación", "Un mes desde la notificación", "Dos meses desde la firmeza"]'::jsonb,0,'Art. 23 LF 13/2007 Navarra','La materialización del pago debe realizarse dentro de los tres meses siguientes a la notificación de la resolución.',null),
+('admin-navarra:20-2fd8d657bf','admin-navarra',20,'¿Desde cuándo debe la Administración navarra intereses de demora a su acreedor por falta de pago?','["Solo desde la reclamación judicial", "Si no paga en los seis meses siguientes", "Desde el día siguiente al vencimiento de la factura", "Si no paga en los dos meses siguientes a la notificación o reconocimiento"]'::jsonb,3,'Art. 24 LF 13/2007 Navarra','Si no paga dentro de los dos meses siguientes a la notificación o al reconocimiento de la obligación, debe intereses de demora.',null),
+('admin-navarra:21-10d04f8c0b','admin-navarra',21,'¿Quién autoriza las generaciones de crédito en los Presupuestos de Navarra?','["El titular de cada Departamento", "El Consejero de Economía y Hacienda", "El Gobierno de Navarra", "El Parlamento de Navarra"]'::jsonb,1,'Art. 46 LF 13/2007 Navarra','Las generaciones de crédito deben ser autorizadas por el Consejero de Economía y Hacienda.',null),
+('admin-navarra:21-527a8eb972','admin-navarra',21,'¿En qué créditos pueden generar crédito los ingresos por reembolso de préstamos según la Ley Foral 13/2007?','["En los créditos de gastos de personal", "En cualquier crédito del mismo Departamento", "Solo en los destinados a conceder nuevos préstamos", "En el Fondo de Contingencia"]'::jsonb,2,'Art. 46 LF 13/2007 Navarra','Los ingresos por reembolso de préstamos solo pueden generar crédito en los destinados a la concesión de nuevos préstamos.',null),
+('admin-navarra:21-d9f06e1b49','admin-navarra',21,'¿Cuál de estos créditos es ampliable según la Ley Foral 13/2007?','["Los destinados a cubrir las prestaciones de las clases pasivas", "Los de gastos corrientes en bienes y servicios", "Los de inversiones reales nuevas", "Los de subvenciones de concurrencia competitiva"]'::jsonb,0,'Art. 47 LF 13/2007 Navarra','Son ampliables, entre otros, los de retribuciones por convenios, clases pasivas, endeudamiento y ejecución de sentencias.',null),
+('admin-navarra:21-7fc208ffdf','admin-navarra',21,'Si hay que realizar un gasto inaplazable sin crédito en el presupuesto de Navarra, ¿qué se tramita?','["Un decreto foral de ampliación de crédito", "Una orden foral de generación de crédito", "Un proyecto de Ley Foral de crédito extraordinario", "Un acuerdo del Gobierno de transferencia de crédito"]'::jsonb,2,'Art. 48 LF 13/2007 Navarra','Si no existe crédito, se remite al Parlamento un proyecto de Ley Foral de crédito extraordinario; si es insuficiente, de suplemento de crédito.',null),
+('admin-navarra:21-5188740ab1','admin-navarra',21,'¿Qué créditos del ejercicio anterior pueden incorporarse según la Ley Foral 13/2007?','["Solo los de gastos de personal", "Los de compromisos de gasto adquiridos antes del último mes del ejercicio", "Todos los créditos no gastados del ejercicio anterior", "Los de compromisos adquiridos en diciembre"]'::jsonb,1,'Art. 49 LF 13/2007 Navarra','Pueden incorporarse, entre otros, los que amparen compromisos de gasto adquiridos antes del último mes del ejercicio.',null),
+('admin-navarra:21-afa995c492','admin-navarra',21,'¿Cuál es la primera fase de ejecución del presupuesto de gastos en Navarra?','["La propuesta de pago", "El reconocimiento de la obligación", "La disposición del gasto", "La autorización del gasto"]'::jsonb,3,'Art. 52 LF 13/2007 Navarra','Las fases son autorización, disposición, reconocimiento de la obligación, propuesta de pago y materialización del pago.',null),
+('admin-navarra:21-ecd1fa3750','admin-navarra',21,'¿Qué fase de ejecución del gasto supone adquirir un compromiso económico con un tercero determinado?','["El reconocimiento de la obligación", "La disposición del gasto", "La materialización del pago", "La autorización del gasto"]'::jsonb,1,'Art. 52 LF 13/2007 Navarra','La disposición es el acto por el que se adquiere un compromiso económico con un tercero determinado, reservando el crédito por cuantía cierta.',null),
+('admin-navarra:21-67dadd1ba8','admin-navarra',21,'¿A quién corresponden la propuesta y la materialización de los pagos en la Administración foral?','["Al Gobierno de Navarra", "Al Departamento gestor del gasto", "A la Intervención Delegada de cada Departamento", "Al Departamento de Economía y Hacienda"]'::jsonb,3,'Art. 53 LF 13/2007 Navarra','La propuesta y materialización de los pagos corresponde al Departamento de Economía y Hacienda.',null),
+('admin-navarra:21-ced238b988','admin-navarra',21,'¿En qué plazo deben rendirse, como regla, las cuentas de las órdenes de pago a justificar en Navarra?','["Dos meses", "Un mes", "Tres meses", "Seis meses"]'::jsonb,0,'Art. 56 LF 13/2007 Navarra','El plazo de rendición es de dos meses, salvo los pagos de expropiaciones, que pueden rendirse en seis meses.',null),
+('admin-navarra:21-0eb3df35b3','admin-navarra',21,'¿En qué fecha se liquidan los Presupuestos de Navarra en cuanto al reconocimiento de derechos y obligaciones?','["El 31 de enero del año siguiente", "El 31 de marzo del año siguiente", "El 31 de diciembre del año natural correspondiente", "El 30 de junio del año siguiente"]'::jsonb,2,'Art. 58 LF 13/2007 Navarra','Los Presupuestos se liquidan, en cuanto al reconocimiento de derechos y obligaciones, el 31 de diciembre.',null),
+('admin-navarra:21-5013020188','admin-navarra',21,'¿Con qué periodicidad remite el Departamento de Economía y Hacienda al Parlamento el estado de ejecución de los Presupuestos?','["Trimestral", "Semestral", "Mensual", "Anual, con la Cuenta General"]'::jsonb,0,'Art. 59 LF 13/2007 Navarra','Se remite en el primer mes de cada trimestre el estado de ejecución del trimestre anterior.',null),
+('admin-navarra:21-eeddf8f521','admin-navarra',21,'Según la Ley Foral 13/2007, ¿con qué periodo coincide el ejercicio presupuestario de Navarra?','["Con el periodo de sesiones del Parlamento", "Del 1 de julio al 30 de junio", "Con la legislatura", "Con el año natural"]'::jsonb,3,'Art. 28 LF 13/2007 Navarra','El ejercicio presupuestario coincide con el año natural.',null),
+('admin-navarra:21-ea937b7612','admin-navarra',21,'¿Qué incluye el Estado de Gastos de los presupuestos de la Administración foral, separadamente?','["Las previsiones de ingresos tributarios", "La cuenta consolidada del sector público", "Los Beneficios Fiscales y los Compromisos de Gasto de Carácter Plurianual", "Los estados financieros de previsión de las sociedades públicas de la Comunidad Foral"]'::jsonb,2,'Art. 29 LF 13/2007 Navarra','Del Estado de Gastos forman parte, separadamente, los Beneficios Fiscales y los Compromisos de Gasto de Carácter Plurianual.',null),
+('admin-navarra:21-fa53c19c44','admin-navarra',21,'Según la Ley Foral 13/2007, ¿cómo se elaboran los Presupuestos Generales de Navarra?','["Por Departamentos sin clasificación funcional", "Por programas", "Por objetivos de déficit exclusivamente", "Por capítulos de ingresos"]'::jsonb,1,'Art. 31 LF 13/2007 Navarra','Se elaboran por programas, constituidos por partidas de gasto y de ingreso, que pueden desagregarse en proyectos.',null),
+('admin-navarra:21-a892aff0e1','admin-navarra',21,'¿Qué principio prohíbe atender obligaciones minorando los derechos a liquidar, salvo autorización por ley foral?','["El de temporalidad", "El de integridad", "El de especialidad cualitativa", "El de unidad de caja"]'::jsonb,1,'Art. 32 LF 13/2007 Navarra','El régimen de derechos y obligaciones se ajusta al principio de integridad: se aplican por su importe íntegro.',null),
+('admin-navarra:21-380d8a9a15','admin-navarra',21,'¿Antes de qué fecha debe remitir el Gobierno de Navarra al Parlamento el proyecto de Ley Foral de Presupuestos?','["Antes del 15 de octubre", "Antes del 1 de octubre", "Antes del 30 de noviembre", "Antes del 1 de noviembre"]'::jsonb,3,'Art. 36 LF 13/2007 Navarra','Antes del primero de noviembre de cada año, el Gobierno remite al Parlamento el proyecto de Ley Foral de Presupuestos.',null),
+('admin-navarra:21-19bd73f9b9','admin-navarra',21,'¿Qué ocurre si la Ley Foral de Presupuestos de Navarra no se aprueba antes del primer día del ejercicio?','["Se paralizan todos los gastos no obligatorios", "Se aplica una doceava parte de los créditos cada mes", "Se prorroga automáticamente la del ejercicio anterior", "El Gobierno aprueba un decreto de presupuestos provisional"]'::jsonb,2,'Art. 37 LF 13/2007 Navarra','Se considera automáticamente prorrogada la Ley Foral del ejercicio anterior hasta la entrada en vigor de la nueva.',null),
+('admin-navarra:21-5384e89cf9','admin-navarra',21,'En la prórroga presupuestaria navarra, ¿qué se constituye con los créditos de programas que concluyeron el ejercicio anterior?','["El Fondo de Prórroga", "Un remanente de tesorería afectado", "El Fondo de Contingencia", "Una reserva para incorporaciones"]'::jsonb,0,'Art. 37 LF 13/2007 Navarra','Con su importe se constituye el Fondo de Prórroga, para obligaciones contractuales y retribuciones.',null),
+('admin-navarra:21-0e51deaa8a','admin-navarra',21,'¿A qué nivel tienen, como regla, carácter vinculante los créditos de gastos corrientes en bienes y servicios en Navarra?','["A nivel de capítulo", "A nivel de artículo", "A nivel de programa", "A nivel de concepto"]'::jsonb,0,'Art. 38 LF 13/2007 Navarra','Con carácter general vinculan a nivel de concepto; personal, a nivel de artículo; y bienes corrientes y servicios, a nivel de capítulo.',null),
+('admin-navarra:21-a3a9390f59','admin-navarra',21,'¿Qué consecuencia tienen los actos que comprometen gastos por encima de los créditos del Estado de gastos?','["Son anulables", "Son nulos de pleno derecho", "Son válidos pero generan responsabilidad", "Son ineficaces hasta que se habilite crédito"]'::jsonb,1,'Art. 39 LF 13/2007 Navarra','Son nulos de pleno derecho los actos y disposiciones que adquieran compromisos por encima del crédito.',null),
+('admin-navarra:21-8a91908520','admin-navarra',21,'¿A cuántos ejercicios pueden imputarse, como regla, los gastos plurianuales en Navarra?','["No más de cuatro", "No más de tres", "No más de cinco", "No más de diez"]'::jsonb,2,'Art. 40 LF 13/2007 Navarra','El número de ejercicios no será superior a cinco, salvo los casos autorizados por norma con rango de ley.',null),
+('admin-navarra:21-73d4ba20a2','admin-navarra',21,'¿Qué porcentaje de los créditos iniciales puede comprometerse en el ejercicio inmediato siguiente en un gasto plurianual navarro?','["El 50 %", "El 60 %", "El 80 %", "El 70 %"]'::jsonb,3,'Art. 40 LF 13/2007 Navarra','Los límites son el 70 % en el ejercicio siguiente, el 60 % en el segundo y el 50 % en los siguientes.',null),
+('admin-navarra:21-ea65537e52','admin-navarra',21,'¿Qué importe de gasto plurianual imputable a ejercicios futuros exige autorización previa del Gobierno de Navarra?','["Superior a 300.000 euros", "Superior a 600.000 euros", "Superior a 100.000 euros", "Superior a 1.000.000 de euros"]'::jsonb,1,'Art. 40 LF 13/2007 Navarra','Los compromisos plurianuales con gasto futuro superior a 600.000 euros requieren autorización previa del Gobierno.',null),
+('admin-navarra:21-c716421527','admin-navarra',21,'¿Qué ocurre con los créditos no afectados a obligaciones reconocidas el último día del ejercicio en Navarra?','["Se incorporan automáticamente al ejercicio siguiente", "Pasan al Fondo de Contingencia", "Se transfieren al Departamento de Hacienda", "Quedan anulados"]'::jsonb,3,'Art. 41 LF 13/2007 Navarra','Los créditos no afectados al cumplimiento de obligaciones ya reconocidas quedan anulados al final del ejercicio.',null),
+('admin-navarra:21-88c44d70ee','admin-navarra',21,'¿Quién autoriza la utilización del Fondo de Contingencia en Navarra?','["El Gobierno de Navarra", "El Parlamento de Navarra", "El Consejero de Hacienda por sí solo", "La Cámara de Comptos"]'::jsonb,0,'Art. 42 LF 13/2007 Navarra','Su utilización debe autorizarla el Gobierno, que informa trimestralmente al Parlamento.',null),
+('admin-navarra:21-f4afc37051','admin-navarra',21,'¿Con qué periodicidad informa el Gobierno al Parlamento de Navarra sobre la utilización del Fondo de Contingencia?','["Anual", "Semestral", "Trimestral", "Mensual"]'::jsonb,2,'Art. 42 LF 13/2007 Navarra','El Gobierno remite con periodicidad trimestral al Parlamento un informe sobre su utilización.',null),
+('admin-navarra:21-b8a332fbc1','admin-navarra',21,'¿Cuál de estas NO es una modificación presupuestaria según la Ley Foral 13/2007?','["Los movimientos de fondos previstos en la ley de presupuestos", "Los suplementos de crédito", "Las incorporaciones de crédito", "Las generaciones de crédito"]'::jsonb,0,'Art. 43 LF 13/2007 Navarra','Las modificaciones son transferencias, generaciones, ampliaciones, incorporaciones, créditos extraordinarios y suplementos; los movimientos de fondos no lo son.',null),
+('admin-navarra:21-fea79c1122','admin-navarra',21,'¿Qué son las transferencias de crédito según la Ley Foral 13/2007?','["Créditos para gastos sin dotación en el presupuesto", "Traspasos de dotaciones entre créditos de distinto nivel de vinculación", "Incrementos de crédito financiados con nuevos ingresos", "Traspasos dentro del mismo nivel de vinculación"]'::jsonb,1,'Art. 44 LF 13/2007 Navarra','Las transferencias son traspasos de dotaciones entre créditos de distinto nivel de vinculación.',null),
+('admin-navarra:21-6ee043b9a9','admin-navarra',21,'¿Puede una transferencia de crédito minorar un crédito extraordinario concedido durante el ejercicio en Navarra?','["Sí, si no altera los objetivos del programa", "Sí, al final del ejercicio", "Sí, con autorización del Gobierno", "No"]'::jsonb,3,'Art. 44 LF 13/2007 Navarra','Las transferencias no pueden minorar los créditos extraordinarios concedidos durante el ejercicio.',null),
+('admin-navarra:22-ce834d1302','admin-navarra',22,'¿Cuál de estos es un principio de la contratación pública enumerado en la Ley Foral 2/2018?','["Preferencia de empresas navarras", "Confidencialidad absoluta de las ofertas", "Reconocimiento mutuo", "Discrecionalidad técnica"]'::jsonb,2,'Art. 2 LF 2/2018 Navarra','Se aplican los principios de igualdad de trato, no discriminación, reconocimiento mutuo, proporcionalidad, transparencia e integridad, además de eficacia y eficiencia.',null),
+('admin-navarra:22-b9147ff4f1','admin-navarra',22,'Según la Ley Foral 2/2018, ¿qué deben incluir de manera preceptiva los contratos públicos?','["La exigencia de clasificación empresarial", "Una cláusula de revisión de precios", "Una garantía provisional del 2 % y una cláusula de revisión de precios en todo caso", "Criterios de adjudicación y requerimientos de ejecución de carácter social o medioambiental"]'::jsonb,3,'Art. 2 LF 2/2018 Navarra','Para materializar el principio, los contratos deben incluir preceptivamente criterios de adjudicación y requerimientos de ejecución sociales o medioambientales.',null),
+('admin-navarra:22-ddbaf469e8','admin-navarra',22,'¿Qué carácter tienen los contratos públicos según el art. 3 de la Ley Foral 2/2018?','["Onerosos y celebrados por escrito", "Onerosos, pudiendo celebrarse verbalmente", "Gratuitos u onerosos, verbales o escritos", "Gratuitos y celebrados por escrito"]'::jsonb,0,'Art. 3 LF 2/2018 Navarra','Son contratos públicos los contratos onerosos celebrados por escrito con entidades sometidas a la ley foral.',null),
+('admin-navarra:22-7a2e5fcf5e','admin-navarra',22,'¿Cuál es la duración máxima de una prohibición de contratar declarada conforme a la Ley Foral 2/2018?','["Ocho años", "Tres años", "Cinco años", "Dos años"]'::jsonb,2,'Art. 24 LF 2/2018 Navarra','El alcance y duración se fijan según el dolo y el daño, sin que la duración pueda exceder de cinco años.',null),
+('admin-navarra:22-ca2e3c76aa','admin-navarra',22,'¿Qué contrato se considera de servicios, y no de suministro, en la Ley Foral 2/2018?','["La cesión del derecho de uso de programas estándar ya existentes en el mercado", "La adquisición de programas de ordenador desarrollados a medida", "El arrendamiento de sistemas de telecomunicaciones", "La adquisición de equipos informáticos"]'::jsonb,1,'Art. 29 LF 2/2018 Navarra','Los programas de ordenador desarrollados a medida se consideran contratos de servicios.',null),
+('admin-navarra:22-964ef2c1b4','admin-navarra',22,'¿Qué servicios NO pueden ser objeto de un contrato de servicios según la Ley Foral 2/2018?','["Los que impliquen ejercicio de la autoridad inherente a los poderes públicos", "Los prestados al público en general", "Los de asesoramiento jurídico", "Los de limpieza y mantenimiento"]'::jsonb,0,'Art. 30 LF 2/2018 Navarra','No pueden ser objeto de contrato de servicios los que impliquen ejercicio de la autoridad inherente a los poderes públicos.',null),
+('admin-navarra:22-010cfa41d4','admin-navarra',22,'Con pluralidad de criterios de adjudicación, ¿qué parte de la puntuación debe calcularse, como mínimo, con fórmulas objetivas?','["El 40 %", "El 50 %", "El 60 %", "El 75 %"]'::jsonb,1,'Art. 64 LF 2/2018 Navarra','Al menos el 50 % de la puntuación se calcula con fórmulas objetivas; en prestaciones artísticas o intelectuales, al menos el 20 %.',null),
+('admin-navarra:22-2a35122ab5','admin-navarra',22,'¿Qué ponderación máxima pueden tener las mejoras como criterio de adjudicación en la Ley Foral 2/2018?','["El 15 % del total de puntos", "El 20 % del total de puntos", "El 10 % del total de puntos", "El 5 % del total de puntos"]'::jsonb,2,'Art. 64 LF 2/2018 Navarra','Las mejoras se usan con carácter excepcional y no pueden superar el 10 % del total de puntos.',null),
+('admin-navarra:22-b6e51e2fb7','admin-navarra',22,'¿Qué ponderación mínima deben tener los criterios de adjudicación de carácter social en la Ley Foral 2/2018?','["El 5 % del total de puntos", "El 20 % del total de puntos", "El 25 % del total de puntos", "El 10 % del total de puntos"]'::jsonb,3,'Art. 64 LF 2/2018 Navarra','Los criterios sociales deben tener una ponderación de al menos el 10 % del total de puntos.',null),
+('admin-navarra:22-c2e28ce2b6','admin-navarra',22,'¿Qué importe máximo puede tener la garantía provisional en la Ley Foral 2/2018?','["El 4 % del presupuesto de licitación", "El 3 % del presupuesto de licitación", "El 5 % del importe de adjudicación", "El 2 % del presupuesto de licitación"]'::jsonb,3,'Art. 70 LF 2/2018 Navarra','Excepcionalmente y de forma motivada puede exigirse garantía provisional de hasta el 2 % del presupuesto de licitación.',null),
+('admin-navarra:22-c9f174367f','admin-navarra',22,'¿Qué importe máximo puede tener la garantía definitiva en la Ley Foral 2/2018?','["El 2 % del presupuesto de licitación", "El 5 % del importe de adjudicación", "El 4 % del importe de adjudicación", "El 10 % del importe de adjudicación"]'::jsonb,2,'Art. 70 LF 2/2018 Navarra','La garantía definitiva no puede exceder del 4 % del importe de adjudicación.',null),
+('admin-navarra:22-7e88f32ee4','admin-navarra',22,'¿En qué procedimiento de la Ley Foral 2/2018 cualquier empresa o profesional interesado puede presentar oferta?','["Simplificado", "Abierto", "Negociado", "Restringido"]'::jsonb,1,'Art. 72 LF 2/2018 Navarra','El procedimiento abierto es aquel en el que cualquier empresa o profesional interesado puede presentar sus ofertas.',null),
+('admin-navarra:22-68c75dceb6','admin-navarra',22,'En el procedimiento restringido de la Ley Foral 2/2018, ¿cuál es el número mínimo de empresas a invitar?','["Cinco", "Seis", "Tres", "Diez"]'::jsonb,0,'Art. 73 LF 2/2018 Navarra','El órgano de contratación señala el número mínimo de empresarios a invitar, que no puede ser inferior a cinco.',null),
+('admin-navarra:22-cf89749f08','admin-navarra',22,'En el procedimiento negociado de la Ley Foral 2/2018, ¿cuál es el número mínimo de candidatos si se limita?','["Cuatro", "Cinco", "Dos", "Tres"]'::jsonb,3,'Art. 74 LF 2/2018 Navarra','Se puede limitar el número de candidatos admitidos a la negociación, que nunca será inferior a 3.',null),
+('admin-navarra:22-4a7e3479ac','admin-navarra',22,'¿Hasta qué valor estimado puede usarse el procedimiento simplificado en contratos de obras según la Ley Foral 2/2018?','["Inferior a 500.000 euros", "Inferior a 200.000 euros", "Inferior a 100.000 euros", "Inferior a 60.000 euros"]'::jsonb,1,'Art. 80 LF 2/2018 Navarra','Solo en servicios y suministros de valor estimado inferior a 60.000 € y en obras inferiores a 200.000 €.',null),
+('admin-navarra:22-1db051b174','admin-navarra',22,'¿A cuántas empresas debe solicitarse oferta, siempre que sea posible, en el procedimiento simplificado navarro?','["Al menos a seis", "Al menos a tres", "Al menos a cinco", "Al menos a dos"]'::jsonb,2,'Art. 80 LF 2/2018 Navarra','Se solicitarán, siempre que sea posible, ofertas al menos a 5 empresas o profesionales.',null),
+('admin-navarra:22-c3c0e5df59','admin-navarra',22,'¿Qué valor estimado máximo tiene un contrato de suministros de menor cuantía en la Ley Foral 2/2018?','["15.000 euros", "18.000 euros", "40.000 euros", "6.000 euros"]'::jsonb,0,'Art. 81 LF 2/2018 Navarra','Son de menor cuantía los de valor estimado no superior a 15.000 € en suministros o servicios y 40.000 € en obras.',null),
+('admin-navarra:22-01351416a1','admin-navarra',22,'¿Qué trámites exige un contrato de menor cuantía en la Ley Foral 2/2018?','["Solicitud de tres ofertas y reserva de crédito", "Publicación en el Portal de Contratación y factura", "La reserva de crédito, si procede, y la presentación de la factura", "Pliego de cláusulas administrativas particulares y resolución de adjudicación motivada"]'::jsonb,2,'Art. 81 LF 2/2018 Navarra','Solo exige la previa reserva de crédito, si fuese necesaria, y la presentación de la factura.',null),
+('admin-navarra:22-ce9aa9b2cd','admin-navarra',22,'¿Cuántos miembros componen el Tribunal Administrativo de Contratos Públicos de Navarra?','["Un Presidente y cuatro vocales", "Tres vocales sin Presidente", "Un Presidente, un vocal y un secretario con voto", "Un Presidente y dos vocales"]'::jsonb,3,'Art. 121 LF 2/2018 Navarra','Está compuesto por un Presidente y dos vocales, designados por el Gobierno por seis años, sin reelección.',null),
+('admin-navarra:22-708423c899','admin-navarra',22,'¿Por cuánto tiempo se designa a los miembros del Tribunal Administrativo de Contratos Públicos de Navarra?','["Seis años, renovables una vez", "Seis años, sin posible reelección", "Cinco años, sin posible reelección", "Cuatro años, renovables una vez"]'::jsonb,1,'Art. 121 LF 2/2018 Navarra','Son designados por un periodo de seis años, sin poder ser reelegidos.',null),
+('admin-navarra:22-6488412861','admin-navarra',22,'¿Cómo se presenta la reclamación especial en materia de contratación pública en Navarra?','["Exclusivamente de forma telemática a través del Portal de Contratación, y es gratuita", "En cualquier registro, previo pago de una tasa", "Telemáticamente o en cualquier registro, con una tasa proporcional al valor estimado del contrato", "Por escrito ante el órgano de contratación"]'::jsonb,0,'Art. 122 LF 2/2018 Navarra','Se presenta exclusivamente por vía telemática en el Portal de Contratación de Navarra y es gratuita en todo caso.',null),
+('admin-navarra:22-1f91798f0f','admin-navarra',22,'¿Qué carácter tiene la reclamación especial en materia de contratación pública en Navarra?','["Obligatorio y previo al contencioso", "Obligatorio solo para contratos armonizados", "Potestativo y sustitutivo", "Potestativo y acumulable al recurso de alzada"]'::jsonb,2,'Art. 124 LF 2/2018 Navarra','Tiene carácter potestativo y sustitutivo, impidiendo otro recurso administrativo simultáneo por el mismo motivo.',null),
+('admin-navarra:22-e5c8996c66','admin-navarra',22,'¿Cuál es el plazo para interponer la reclamación especial en materia de contratación pública en Navarra?','["Diez días", "Un mes", "Quince días hábiles", "Veinte días naturales"]'::jsonb,0,'Art. 124 LF 2/2018 Navarra','El plazo de interposición es de diez días desde la publicación o notificación del acto, según el caso.',null),
+('admin-navarra:22-6c4a722788','admin-navarra',22,'¿Qué efecto tiene la impugnación de la adjudicación ante el Tribunal Administrativo de Contratos Públicos de Navarra?','["La anulación provisional de la adjudicación", "La suspensión automática del acto hasta que el Tribunal resuelva", "La suspensión del acto solo si el reclamante presta garantía suficiente ante el Tribunal", "Ningún efecto suspensivo salvo petición expresa"]'::jsonb,1,'Art. 124 LF 2/2018 Navarra','La impugnación de actos de trámite o de la adjudicación conlleva la suspensión automática hasta el Acuerdo del Tribunal.',null),
+('admin-navarra:22-eca5ff1d65','admin-navarra',22,'¿En qué plazo debe resolver el Tribunal Administrativo de Contratos Públicos de Navarra la reclamación especial?','["Tres meses desde su interposición", "Diez días hábiles desde su interposición", "Un mes desde su interposición", "Veinte días hábiles desde su interposición"]'::jsonb,3,'Art. 127 LF 2/2018 Navarra','Se resuelve en veinte días hábiles; si no, el interesado puede considerarla desestimada.',null),
+('admin-navarra:22-4f517fd7ea','admin-navarra',22,'¿Qué importe puede tener la multa por temeridad o mala fe en una reclamación especial en Navarra?','["Entre 1.000 y 50.000 euros", "Entre 3.000 y 30.000 euros", "Entre 500 y 15.000 euros", "Entre 1.000 y 30.000 euros"]'::jsonb,3,'Art. 127 LF 2/2018 Navarra','La multa será de entre 1.000 y 30.000 euros, y solo si se desestiman totalmente las pretensiones.',null),
+('admin-navarra:23-3b9b88ea2c','admin-navarra',23,'A falta de previsión en las bases, ¿en qué plazo máximo debe presentarse la cuenta justificativa de una subvención en Navarra?','["Tres meses desde que finaliza el plazo para realizar la actividad", "Un mes desde que finaliza la actividad", "Dos meses desde el pago", "Seis meses desde la concesión"]'::jsonb,0,'Art. 27 LF 11/2005 Navarra','A falta de previsión, la cuenta se presenta como máximo en tres meses desde la finalización del plazo de realización de la actividad.',null),
+('admin-navarra:23-26e4901736','admin-navarra',23,'¿Qué subvenciones de capital exigen comprobación material de la inversión antes del pago en Navarra?','["Todas, cualquiera que sea su importe", "Las superiores a 60.000 euros", "Las superiores a 30.000 euros", "Las superiores a 150.000 euros"]'::jsonb,1,'Art. 29 LF 11/2005 Navarra','Las subvenciones de capital superiores a 60.000 euros exigen la comprobación material de la inversión, con acta o informe.',null),
+('admin-navarra:23-22a4951a9e','admin-navarra',23,'¿Cuándo se abonan, con carácter general, las subvenciones según la Ley Foral 11/2005?','["En el momento de la concesión", "Al inicio de la actividad", "Una vez acreditada la realización de la actividad", "Por mitades, al conceder y al justificar"]'::jsonb,2,'Art. 32 LF 11/2005 Navarra','Con carácter general se abonan una vez acreditada la realización de la actividad o la adopción del comportamiento.',null),
+('admin-navarra:23-7225250fbf','admin-navarra',23,'¿A partir de qué importe de anticipo deben exigirse garantías, como regla, a los beneficiarios distintos de las entidades sociales?','["Anticipos superiores a 60.000 euros", "Cualquier anticipo", "Anticipos superiores a 100.000 euros", "Anticipos superiores a 15.000 euros"]'::jsonb,0,'Art. 33 LF 11/2005 Navarra','Se establecen garantías en los anticipos superiores a 60.000 euros, salvo las excepciones previstas.',null),
+('admin-navarra:23-749a6f5ec3','admin-navarra',23,'¿Cuál es una causa de nulidad de la resolución de concesión de una subvención en la Ley Foral 11/2005?','["La subcontratación no autorizada", "La falta de publicidad de la subvención concedida", "El retraso en el pago", "La carencia o insuficiencia de crédito"]'::jsonb,3,'Art. 34 LF 11/2005 Navarra','Son causas de nulidad las generales de la legislación de procedimiento y la carencia o insuficiencia de crédito.',null),
+('admin-navarra:23-17d442c93e','admin-navarra',23,'¿Qué conlleva, además del reintegro, la obtención de una subvención falseando las condiciones?','["La pérdida automática de la condición de funcionario", "Solo la devolución del principal", "El interés de demora desde el pago hasta que se acuerda el reintegro", "Un recargo fijo del 20 %"]'::jsonb,2,'Art. 35 LF 11/2005 Navarra','Procede el reintegro y el interés de demora desde el pago hasta la fecha en que se acuerde la procedencia del reintegro.',null),
+('admin-navarra:23-5f31be2efb','admin-navarra',23,'¿En qué plazo debe resolverse el expediente de reintegro de una subvención en Navarra?','["Tres meses", "Doce meses", "Seis meses", "Dieciocho meses"]'::jsonb,1,'Art. 35 LF 11/2005 Navarra','El expediente de reintegro debe resolverse en el plazo de doce meses.',null),
+('admin-navarra:23-370f8fb767','admin-navarra',23,'¿Quién adopta la resolución de reintegro de una subvención en Navarra?','["El órgano concedente", "El Departamento de Economía y Hacienda", "La Cámara de Comptos", "La Intervención General"]'::jsonb,0,'Art. 35 LF 11/2005 Navarra','La resolución del reintegro la adopta el órgano concedente, previa instrucción de expediente.',null),
+('admin-navarra:23-fc24e09c84','admin-navarra',23,'¿Cómo responden los administradores de sociedades mercantiles de la obligación de reintegro que se les imputa?','["No responden", "Mancomunadamente", "Subsidiariamente", "Solidariamente"]'::jsonb,2,'Art. 37 LF 11/2005 Navarra','Los administradores que no actuaron para cumplir las obligaciones responden subsidiariamente del reintegro.',null),
+('admin-navarra:23-7902911735','admin-navarra',23,'¿Quién ejerce el control financiero de las subvenciones concedidas por la Administración foral?','["La Cámara de Comptos, en exclusiva", "El órgano gestor de cada subvención", "El Parlamento de Navarra", "El Departamento de Economía y Hacienda, a través de la Intervención General"]'::jsonb,3,'Art. 40 LF 11/2005 Navarra','El control financiero lo ejerce el Departamento de Economía y Hacienda a través de la Intervención General.',null),
+('admin-navarra:23-7adb2a0f70','admin-navarra',23,'¿Cuál de estos supuestos NO tiene carácter de subvención según la Ley Foral 11/2005?','["Las ayudas a empresas para inversión", "Los beneficios fiscales", "Las ayudas para proyectos de cooperación al desarrollo", "Las ayudas a asociaciones culturales por convocatoria"]'::jsonb,1,'Art. 2 LF 11/2005 Navarra','No son subvenciones, entre otros, los beneficios fiscales, las indemnizaciones por responsabilidad patrimonial y los conciertos educativos.',null),
+('admin-navarra:23-9f60da631e','admin-navarra',23,'¿Qué requisito NO es propio de una subvención según la Ley Foral 11/2005?','["Que sea una disposición dineraria", "Que esté sujeta al cumplimiento de un objetivo o actividad", "Que fomente una actividad de utilidad pública o interés social", "Que exista una contraprestación directa del beneficiario"]'::jsonb,3,'Art. 2 LF 11/2005 Navarra','La subvención se entrega sin contraprestación directa de los beneficiarios ni de terceros.',null),
+('admin-navarra:23-70d1642add','admin-navarra',23,'¿Qué importe de subvención exige autorización previa del Gobierno de Navarra según la Ley Foral 11/2005?','["Superior a un millón de euros", "Superior a dos millones de euros", "Superior a 300.000 euros", "Superior a 600.000 euros"]'::jsonb,0,'Art. 7 LF 11/2005 Navarra','Es necesario acuerdo del Gobierno para autorizar subvenciones de importe superior a un millón de euros.',null),
+('admin-navarra:23-e7e4bfe8cf','admin-navarra',23,'¿Cuál es el plazo máximo de vigencia del convenio con una entidad colaboradora según la Ley Foral 11/2005?','["Dos años", "Cinco años", "Cuatro años", "Seis años"]'::jsonb,2,'Art. 11 LF 11/2005 Navarra','El convenio no puede superar cuatro años, salvo en la subsidiación de intereses de préstamos.',null),
+('admin-navarra:23-645e60a0b2','admin-navarra',23,'¿Cuándo debe estar el beneficiario al corriente de sus obligaciones tributarias y con la Seguridad Social?','["En el momento de presentar la solicitud", "En el momento en que se dicta la propuesta de resolución de concesión", "En el momento del último pago", "En el momento de la justificación final de la subvención y del último pago"]'::jsonb,1,'Art. 9 LF 11/2005 Navarra','Debe estar al corriente en el momento en que se dicte la propuesta de resolución de concesión.',null),
+('admin-navarra:23-da0119c48f','admin-navarra',23,'¿Qué duración máxima tiene la prohibición de obtener subvenciones no derivada de sentencia firme en la Ley Foral 11/2005?','["Dos años", "Tres años", "Diez años", "Cinco años"]'::jsonb,3,'Art. 13 LF 11/2005 Navarra','Si no deriva de sentencia firme, su alcance no puede exceder de cinco años.',null),
+('admin-navarra:23-ebbb518cf1','admin-navarra',23,'¿Cómo puede acreditarse no estar incurso en las prohibiciones para ser beneficiario en Navarra?','["Mediante declaración responsable del solicitante", "Mediante informe de la entidad colaboradora", "Mediante acta notarial", "Solo mediante certificados oficiales"]'::jsonb,0,'Art. 13 LF 11/2005 Navarra','Puede realizarse mediante declaración responsable, sin perjuicio de que las bases fijen medios específicos.',null),
+('admin-navarra:23-9afb624689','admin-navarra',23,'¿Qué límite tienen las subvenciones compatibles para una misma actividad según la Ley Foral 11/2005?','["No pueden superar el 80 % del coste", "No tienen límite si proceden de distintas Administraciones Públicas o entidades", "Junto con otros ingresos no pueden superar el coste de la actividad", "No pueden superar el 50 % del coste"]'::jsonb,2,'Art. 16 LF 11/2005 Navarra','El importe, aislado o junto con otras ayudas o recursos, no puede superar el coste de la actividad.',null),
+('admin-navarra:23-fa45bf5e3c','admin-navarra',23,'¿Cuál es el procedimiento ordinario de concesión de subvenciones según la Ley Foral 11/2005?','["La concesión directa", "La concurrencia competitiva", "La evaluación individualizada", "El sorteo entre solicitantes"]'::jsonb,1,'Art. 17 LF 11/2005 Navarra','El procedimiento ordinario es la concurrencia competitiva, salvo que el Gobierno autorice la evaluación individualizada.',null),
+('admin-navarra:23-1f79069495','admin-navarra',23,'¿Qué subvenciones pueden concederse de forma directa según la Ley Foral 11/2005?','["Las solicitadas por entidades locales", "Las de importe inferior a 3.000 euros, sin necesidad de bases reguladoras", "Las previstas nominativamente en la Ley Foral de Presupuestos", "Las de carácter plurianual"]'::jsonb,2,'Art. 17 LF 11/2005 Navarra','Pueden concederse de forma directa las nominativas, las impuestas por norma legal y, excepcionalmente, las de destinatario único.',null),
+('admin-navarra:23-0881eee55d','admin-navarra',23,'¿Antes de qué fecha debe resolverse la concesión de subvenciones a entidades de acción social en Navarra?','["Antes del 30 de junio de cada año", "Antes del 31 de marzo de cada año", "Antes del 28 de febrero de cada año", "Antes del 30 de abril de cada año"]'::jsonb,1,'Art. 17 LF 11/2005 Navarra','Se inicia en enero y la resolución de concesión debe dictarse antes del 31 de marzo de cada año.',null),
+('admin-navarra:23-57738b4c9e','admin-navarra',23,'Si la convocatoria no fija plazo para resolver, ¿cuándo se entiende desestimada una solicitud de subvención en Navarra?','["A los tres meses desde el fin del plazo de solicitudes", "A los seis meses desde la presentación de la solicitud en el registro", "Al mes desde la presentación", "Nunca, rige el silencio positivo"]'::jsonb,0,'Art. 23 LF 11/2005 Navarra','En ausencia de plazo, se entiende desestimada pasados tres meses desde la fecha final del plazo de presentación.',null),
+('admin-navarra:23-c63721b5c9','admin-navarra',23,'Si las bases no fijan porcentaje, ¿qué parte de la actividad subvencionada puede subcontratar el beneficiario en Navarra?','["Hasta el 100 %", "Hasta el 30 %", "Hasta el 20 %", "Hasta el 50 %"]'::jsonb,3,'Art. 26 LF 11/2005 Navarra','Si las bases no lo fijan, puede subcontratar hasta un 50 % del importe de la actividad subvencionada.',null),
+('admin-navarra:23-1672f01e5c','admin-navarra',23,'¿Cuándo debe formalizarse por escrito la subcontratación de una actividad subvencionada en Navarra?','["Si excede del 10 % de la subvención", "Si excede del 20 % de la subvención y supera 60.000 euros", "Si supera 15.000 euros en todo caso", "Siempre que exista subcontratación"]'::jsonb,1,'Art. 26 LF 11/2005 Navarra','Cuando lo concertado exceda del 20 % de la subvención y sea superior a 60.000 euros, se exige contrato escrito.',null),
+('admin-navarra:24-05e5bb2996','admin-navarra',24,'La combinación Tecla Windows + V en Windows 11 abre:','["El historial del portapapeles", "La configuración de vídeo y pantalla", "El panel de widgets con noticias y tiempo", "El Explorador de archivos"]'::jsonb,0,'Windows 11 · Portapapeles','Permite pegar elementos copiados anteriormente, si el historial está activado.',null),
+('admin-navarra:24-3621c9872a','admin-navarra',24,'En Windows 11, ¿cómo se crea un archivo comprimido ZIP desde el Explorador?','["Arrastrándolos a la Papelera", "Clic derecho sobre los elementos > Comprimir en > Archivo ZIP", "Desde el Administrador de tareas > Archivo > Nueva tarea", "Con la tecla F12"]'::jsonb,1,'Explorador · Comprimir','Windows incluye la compresión ZIP sin programas adicionales.',null),
+('admin-navarra:24-7ac67fed23','admin-navarra',24,'En Windows 11, ¿qué combinación de teclas abre el Explorador de archivos?','["Tecla Windows + E", "Tecla Windows + I", "Tecla Windows + L", "Tecla Windows + D"]'::jsonb,0,'Windows 11 · Atajos','Win+D muestra el escritorio, Win+L bloquea el equipo y Win+I abre Configuración.',null),
+('admin-navarra:24-02912e13f0','admin-navarra',24,'¿Qué vista del Explorador muestra en columnas el nombre, la fecha de modificación, el tipo y el tamaño de los archivos?','["Contenido", "Iconos grandes", "Detalles", "Mosaicos"]'::jsonb,2,'Explorador · Vistas','La vista Detalles permite además ordenar haciendo clic en el encabezado de cada columna.',null),
+('admin-navarra:24-b23b8e5904','admin-navarra',24,'La combinación Tecla Windows + I abre:','["El Explorador de archivos", "La aplicación Configuración", "La búsqueda", "El Centro de notificaciones"]'::jsonb,1,'Windows 11 · Atajos','Configuración sustituye a gran parte del antiguo Panel de control.',null),
+('admin-navarra:24-97ca51b1f3','admin-navarra',24,'¿Qué combinación abre la herramienta Recortes para capturar una parte de la pantalla?','["Ctrl + Mayús + C", "Tecla Windows + S", "Tecla Windows + Mayús + S", "Tecla Windows + Impr Pant"]'::jsonb,2,'Windows 11 · Capturas','Win+S abre la búsqueda.',null),
+('admin-navarra:24-6ba25c225d','admin-navarra',24,'Si arrastras un archivo a una carpeta situada en otra unidad, por defecto el archivo:','["Se convierte en acceso directo", "Se mueve", "Se copia", "Se elimina del origen sin copiarse"]'::jsonb,2,'Explorador · Arrastrar y soltar','Para moverlo entre unidades se puede mantener pulsada la tecla Mayús al arrastrar.',null),
+('admin-navarra:24-ac7099a632','admin-navarra',24,'La función de ajuste de ventanas de Windows 11 que permite elegir una distribución de pantalla al pasar el ratón por el botón Maximizar se llama:','["Diseños de acoplamiento (Snap layouts)", "Escritorio remoto (Remote Desktop)", "Vista de tareas (Task view)", "Modo de concentración (Focus)"]'::jsonb,0,'Windows 11 · Ventanas','También se abre con Tecla Windows + Z.',null),
+('admin-navarra:24-1989861265','admin-navarra',24,'¿Qué combinación muestra u oculta el panel de vista previa en el Explorador de archivos?','["Alt + P", "F11", "Ctrl + P", "Alt + D"]'::jsonb,0,'Explorador · Paneles','Alt+Mayús+P muestra u oculta el panel de detalles.',null),
+('admin-navarra:24-c3819f8ebf','admin-navarra',24,'En el Explorador de archivos, la tecla F2 sirve para:','["Abrir el cuadro de propiedades del elemento seleccionado", "Eliminar el archivo", "Actualizar la ventana", "Cambiar el nombre del elemento seleccionado"]'::jsonb,3,'Explorador · Atajos','F5 actualiza la ventana; Alt+Entrar abre las propiedades.',null),
+('admin-navarra:24-314f7ed1ee','admin-navarra',24,'En el Explorador de archivos, ¿qué combinación crea una carpeta nueva en la ubicación actual?','["Ctrl + N", "Ctrl + Mayús + N", "Alt + N", "Ctrl + Alt + N"]'::jsonb,1,'Explorador · Atajos','Ctrl+N abre una nueva ventana del Explorador.',null),
+('admin-navarra:24-1a298926d5','admin-navarra',24,'En el Explorador de archivos, Alt + Entrar sobre un elemento seleccionado:','["Lo renombra", "Abre sus propiedades", "Lo abre en una ventana nueva", "Lo envía a la Papelera"]'::jsonb,1,'Explorador · Atajos','Muestra el cuadro de diálogo Propiedades.',null),
+('admin-navarra:24-f8b3d0cd88','admin-navarra',24,'Si arrastras con el ratón un archivo a otra carpeta de la misma unidad, por defecto el archivo:','["Se mueve", "Se comprime", "Se copia", "Se elimina"]'::jsonb,0,'Explorador · Arrastrar y soltar','Si la carpeta de destino está en otra unidad, por defecto se copia.',null),
+('admin-navarra:24-a3d4ee12de','admin-navarra',24,'¿Qué combinación de teclas bloquea el equipo en Windows 11?','["Alt + F4", "Tecla Windows + L", "Tecla Windows + B", "Ctrl + L"]'::jsonb,1,'Windows 11 · Atajos','Bloquea la sesión sin cerrar las aplicaciones abiertas.',null),
+('admin-navarra:24-29306291d5','admin-navarra',24,'Desde la versión 22H2, el Explorador de archivos de Windows 11 permite abrir varias carpetas en la misma ventana mediante:','["Escritorios virtuales", "Accesos directos", "Bibliotecas", "Pestañas"]'::jsonb,3,'Explorador · Pestañas','Se puede abrir una pestaña nueva con Ctrl+T.',null),
+('admin-navarra:24-f79720863d','admin-navarra',24,'¿Qué ocurre al pulsar Mayús + Supr sobre un archivo de una unidad local?','["Se copia al portapapeles", "Se crea un acceso directo", "Se elimina definitivamente sin pasar por la Papelera de reciclaje", "Se envía a la Papelera de reciclaje y se vacía la Papelera al cerrar la sesión"]'::jsonb,2,'Explorador · Eliminar','Con Supr solo, el archivo va a la Papelera y puede restaurarse.',null),
+('admin-navarra:24-17f2908af3','admin-navarra',24,'La combinación Tecla Windows + D:','["Abre el Explorador de archivos en la carpeta Escritorio del usuario", "Muestra el escritorio, y al pulsarla de nuevo restaura las ventanas", "Duplica la pantalla en un segundo monitor conectado", "Abre el dictado por voz en el campo de texto activo, si hay micrófono"]'::jsonb,1,'Windows 11 · Atajos','Minimiza todas las ventanas para ver el escritorio.',null),
+('admin-navarra:24-dba2a4bf6d','admin-navarra',24,'¿Qué es OneDrive dentro del Explorador de archivos de Windows 11?','["Una unidad física interna", "Una ubicación que sincroniza archivos con el almacenamiento en la nube de Microsoft", "Un antivirus en la nube que analiza los archivos antes de abrirlos y los pone en cuarentena", "Una carpeta temporal que se borra al apagar el equipo y que no se sincroniza con ningún servicio en la nube"]'::jsonb,1,'Explorador · OneDrive','Con Archivos a petición, los archivos pueden estar solo en la nube hasta que se abren.',null),
+('admin-navarra:24-35db63d3da','admin-navarra',24,'Por defecto, en Windows 11 el Explorador de archivos muestra las extensiones de los tipos de archivo conocidos:','["Sí, siempre y no se pueden ocultar", "Solo las de los archivos de Office, mientras que las del resto de tipos de archivo están ocultas y no pueden mostrarse", "Solo en la vista Detalles", "No, están ocultas, pero puede activarse su visualización desde el menú Ver > Mostrar"]'::jsonb,3,'Explorador · Opciones','Se activan con Ver > Mostrar > Extensiones de nombre de archivo.',null),
+('admin-navarra:24-46f9f0b7e3','admin-navarra',24,'¿Qué combinación crea un nuevo escritorio virtual en Windows 11?','["Tecla Windows + Tab + N", "Tecla Windows + D", "Tecla Windows + Ctrl + D", "Ctrl + Alt + D"]'::jsonb,2,'Windows 11 · Escritorios virtuales','Win+Tab abre la Vista de tareas con los escritorios.',null),
+('admin-navarra:24-36c60e5e5a','admin-navarra',24,'En OneDrive, un archivo marcado como «Mantener siempre en este dispositivo»:','["Se elimina del ordenador y solo se conserva en la nube", "Se comparte públicamente", "Solo existe en la nube y se descarga cuando se abre", "Se descarga y queda disponible sin conexión"]'::jsonb,3,'Explorador · OneDrive','«Liberar espacio» deja el archivo solo en la nube.',null),
+('admin-navarra:24-9d5a24e718','admin-navarra',24,'Un acceso directo en Windows es:','["Una copia completa del archivo original, que se actualiza al modificarlo", "Un archivo comprimido", "Un archivo que apunta a otro elemento; si se borra el acceso directo, el original se conserva", "Un archivo que apunta a otro elemento; si se elimina el acceso directo, también se borra el archivo original al que apunta"]'::jsonb,2,'Explorador · Accesos directos','Se crea, por ejemplo, arrastrando con Alt pulsada.',null)
+on conflict (id) do update set oposicion=excluded.oposicion,tema=excluded.tema,pregunta=excluded.pregunta,opciones=excluded.opciones,correcta=excluded.correcta,articulo=excluded.articulo,explicacion=excluded.explicacion,examen=excluded.examen;
+insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,articulo,explicacion,examen) values
+('admin-navarra:24-aec4c29911','admin-navarra',24,'En el Explorador de archivos, Alt + flecha arriba:','["Sube a la carpeta que contiene la carpeta actual", "Abre el menú Inicio con la lista de carpetas ancladas", "Vuelve a la última carpeta visitada en el historial de navegación", "Maximiza la ventana"]'::jsonb,0,'Explorador · Navegación','Alt+flecha izquierda vuelve a la ubicación anterior.',null),
+('admin-navarra:24-cf093abf05','admin-navarra',24,'En Windows 11, Alt + Tab sirve para:','["Crear un escritorio virtual", "Cerrar la ventana activa sin guardar", "Abrir el menú Inicio con las aplicaciones ancladas", "Cambiar entre las ventanas abiertas"]'::jsonb,3,'Windows 11 · Ventanas','Alt+F4 cierra la ventana activa.',null),
+('admin-navarra:24-6c668facf9','admin-navarra',24,'Para seleccionar varios archivos no contiguos en el Explorador, se hace clic en cada uno manteniendo pulsada la tecla:','["Ctrl", "Alt", "Mayús", "Tab"]'::jsonb,0,'Explorador · Selección','Con Mayús se selecciona un rango continuo entre dos archivos.',null),
+('admin-navarra:24-0f307db025','admin-navarra',24,'¿Qué tecla se mantiene pulsada al arrastrar un archivo para copiarlo, aunque el destino esté en la misma unidad?','["Tecla Windows", "Alt", "Mayús", "Ctrl"]'::jsonb,3,'Explorador · Arrastrar y soltar','Ctrl fuerza la copia; Mayús fuerza el movimiento; Alt crea un acceso directo.',null),
+('admin-navarra:24-90662a97bf','admin-navarra',24,'¿Qué hace la combinación Ctrl + Mayús + Esc en Windows 11?','["Abre el Explorador de archivos", "Bloquea el equipo", "Cierra la sesión", "Abre el Administrador de tareas"]'::jsonb,3,'Windows 11 · Atajos','Permite ver y finalizar procesos y aplicaciones.',null),
+('admin-navarra:24-56b6e8866a','admin-navarra',24,'¿Qué diferencia hay entre el Liberador de espacio en disco y la herramienta de desfragmentar y optimizar unidades?','["El Liberador reorganiza los datos del disco y el desfragmentador elimina archivos temporales y vacía la papelera", "Hacen exactamente lo mismo", "El Liberador crea puntos de restauración", "El Liberador elimina archivos innecesarios y el desfragmentador reorganiza los datos del disco"]'::jsonb,3,'Windows · Herramientas del sistema','Liberar espacio no reorganiza; desfragmentar no borra archivos.',null),
+('admin-navarra:24-69b0ee583e','admin-navarra',24,'Marcar un archivo con el atributo «Solo lectura» en sus propiedades:','["Impide modificarlo, sobrescribirlo y eliminarlo, incluso para el administrador", "Lo oculta en el Explorador de archivos y en los resultados de búsqueda", "Evita que se modifique por accidente, pero no impide eliminarlo", "Impide compartirlo en red"]'::jsonb,2,'Explorador · Propiedades','Para impedir el borrado hacen falta permisos.',null),
+('admin-navarra:24-d6a70fbbad','admin-navarra',24,'El panel de vista previa del Explorador permite:','["Ver solo imágenes JPG y PNG", "Ver las propiedades de seguridad", "Editar los archivos directamente en el panel sin abrir la aplicación asociada", "Ver el contenido de muchos tipos de archivo sin abrirlos"]'::jsonb,3,'Explorador · Paneles','Funciona con documentos, imágenes, PDF y otros tipos compatibles.',null),
+('admin-navarra:24-bd7a68d489','admin-navarra',24,'¿Qué comando abre directamente la Administración de discos de Windows?','["diskmgmt.msc", "taskschd.msc", "services.msc", "devmgmt.msc"]'::jsonb,0,'Windows · Herramientas del sistema','taskschd.msc abre el Programador de tareas, services.msc los Servicios y devmgmt.msc el Administrador de dispositivos.',null),
+('admin-navarra:24-c43cca5503','admin-navarra',24,'¿Desde dónde se pueden ver los procesos que se están ejecutando en tiempo real en Windows?','["No es posible", "Desde el Administrador de tareas", "Desde el Panel de vista previa", "Solo desde informes al apagar el equipo"]'::jsonb,1,'Windows · Administrador de tareas','Se abre con Ctrl+Mayús+Esc.',null),
+('admin-navarra:24-2a20913f6f','admin-navarra',24,'En el Explorador, una carpeta anclada en el acceso rápido se diferencia de una carpeta frecuente en que:','["La frecuente solo la ve el administrador", "No se pueden anclar carpetas en el acceso rápido, solo archivos, mientras que las frecuentes aparecen según el uso", "La anclada se sincroniza siempre con OneDrive y está disponible sin conexión, mientras que la frecuente solo existe en el equipo local", "La anclada permanece hasta que la desancles, mientras que las frecuentes cambian según el uso reciente"]'::jsonb,3,'Explorador · Acceso rápido','En Windows 11 el acceso rápido aparece en la sección Inicio del Explorador.',null),
+('admin-navarra:24-39c3f98b8f','admin-navarra',24,'Si intentas abrir un archivo cuya extensión no tiene ninguna aplicación asociada, Windows:','["Lo abre siempre con el Bloc de notas como texto plano", "Lo elimina", "Pregunta con qué aplicación quieres abrirlo", "No hace nada"]'::jsonb,2,'Windows · Aplicaciones predeterminadas','Se puede elegir la aplicación y marcarla como predeterminada.',null),
+('admin-navarra:24-788f8031ef','admin-navarra',24,'Si en el cuadro de búsqueda del Explorador escribes un texto entre comillas, por ejemplo "informe anual", Windows busca:','["Esa frase exacta, con las palabras en ese orden", "Cualquiera de las dos palabras", "Solo archivos cuyo nombre empiece por la primera palabra", "Las dos palabras en cualquier orden"]'::jsonb,0,'Explorador · Búsqueda','Las comillas indican frase exacta.',null),
+('admin-navarra:24-fbb268f587','admin-navarra',24,'Windows crea para cada cuenta de usuario:','["Una única carpeta compartida por todos los usuarios del equipo, sin subcarpetas propias", "Una carpeta personal con subcarpetas como Documentos, Descargas o Imágenes", "Una unidad de disco nueva", "Un archivo comprimido"]'::jsonb,1,'Windows · Cuentas','Está dentro de C:\Usuarios.',null),
+('admin-navarra:24-d895713417','admin-navarra',24,'Para ver el espacio libre de una unidad de disco, lo más directo es:','["Abrir las propiedades de la unidad desde «Este equipo»", "No es posible ver el espacio por unidad", "Abrir las propiedades de un archivo de la unidad", "Mirar el panel de vista previa"]'::jsonb,0,'Explorador · Unidades','También se ve con la barra de capacidad en «Este equipo».',null),
+('admin-navarra:24-d5a4f74292','admin-navarra',24,'Se recomienda usar «Expulsar» antes de retirar una memoria USB para:','["Liberar memoria RAM", "Evitar que se sobrecaliente o que se dañe físicamente el conector", "Evitar la pérdida o corrupción de datos que aún se estén escribiendo", "No olvidarla conectada"]'::jsonb,2,'Windows · Dispositivos','Windows termina las escrituras pendientes antes de avisar de que es seguro quitarla.',null),
+('admin-navarra:24-d7a34a1a9c','admin-navarra',24,'Compartir una carpeta en red significa:','["Reducir su tamaño", "Convertirla en solo lectura para todos los usuarios del equipo, sin acceso desde la red", "Ocultarla", "Hacer que su contenido sea accesible para otros usuarios de la red, con los permisos que se indiquen"]'::jsonb,3,'Windows · Red','Se configura en las propiedades de la carpeta.',null),
+('admin-navarra:24-def32825e6','admin-navarra',24,'La herramienta Mapa de caracteres de Windows sirve para:','["Ver la distribución del teclado en pantalla", "Buscar e insertar símbolos y caracteres especiales", "Localizar equipos en la red", "Asignar accesos directos"]'::jsonb,1,'Windows · Accesorios','Permite copiar el carácter para pegarlo en cualquier aplicación.',null),
+('admin-navarra:24-633894c7c8','admin-navarra',24,'Al agrupar archivos por tipo en el Explorador, el número que aparece entre paréntesis junto a cada grupo indica:','["Cuántos archivos hay en ese grupo", "Cuántas aplicaciones pueden abrirlos", "El orden del grupo", "Cuántos archivos están duplicados"]'::jsonb,0,'Explorador · Vistas','Por ejemplo, «Documento de Microsoft Word (12)».',null),
+('admin-navarra:24-4daf60ebb2','admin-navarra',24,'En el Explorador de archivos, la ruta completa de la carpeta en la que estás se ve en:','["El panel de vista previa", "La barra de estado", "La barra de direcciones", "La cinta de opciones"]'::jsonb,2,'Explorador · Navegación','Al hacer clic en ella se muestra la ruta como texto.',null),
 ('admin-navarra:24-f0e4f52a4a','admin-navarra',24,'La extensión de un archivo es:','["El nombre del usuario que lo creó", "El grupo de caracteres tras el último punto del nombre que indica su tipo y la aplicación asociada", "El grupo de caracteres tras el primer punto del nombre, que indica la carpeta en la que se guardó el archivo y su propietario", "El tamaño del archivo"]'::jsonb,1,'Windows · Archivos','Por ejemplo .docx, .xlsx o .pdf.',null),
 ('admin-navarra:24-4da66b223e','admin-navarra',24,'En Windows 11, ¿qué combinación de teclas muestra u oculta el escritorio?','["Windows + L", "Windows + D", "Windows + M + Mayús", "Windows + E"]'::jsonb,1,'Atajos de Windows','Windows + E abre el Explorador de archivos y Windows + L bloquea el equipo.',null),
 ('admin-navarra:24-3d45019598','admin-navarra',24,'En Windows 11, la combinación Windows + L sirve para:','["Abrir el Explorador de archivos", "Cerrar la sesión y apagar el equipo", "Bloquear el equipo", "Abrir la configuración de idioma"]'::jsonb,2,'Atajos de Windows','Para volver a entrar hay que identificarse (contraseña, PIN o Windows Hello).',null),
@@ -129,7 +301,9 @@ insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,artic
 ('admin-navarra:27-bcd02186d2','admin-navarra',27,'En Access, Formato, Título, Máscara de entrada y Valor predeterminado son:','["Objetos de la base de datos", "Vistas de un formulario", "Tipos de consulta", "Propiedades de un campo"]'::jsonb,3,'Access · Tablas','Se configuran en la Vista Diseño de la tabla.',null),
 ('admin-navarra:27-03aab0e979','admin-navarra',27,'«Importar datos» en Access significa:','["Vincular una tabla externa sin copiar sus datos en la base de datos, de modo que siga en Excel o en el archivo de texto", "Traer a la base de datos datos procedentes de un origen externo, como Excel o un archivo de texto", "Proteger los datos contra escritura", "Exportar los datos de la base de datos a un archivo externo, como Excel o un archivo de texto, para enviarlos"]'::jsonb,1,'Access · Datos externos','También se pueden vincular datos sin copiarlos.',null),
 ('admin-navarra:27-b942cb3f63','admin-navarra',27,'En Access, un campo es:','["Una información concreta de cada registro, como el nombre o el correo", "Una fila completa de la tabla con todos los datos de un mismo elemento", "Una consulta guardada", "Un formulario con los datos de un registro concreto de la tabla abierta"]'::jsonb,0,'Access · Tablas','Cada columna de la tabla es un campo.',null),
-('admin-navarra:28-51fbe29cd5','admin-navarra',28,'¿Qué número continúa la serie? 8, 20, 32, 44, 56, …','["80", "70", "66", "68"]'::jsonb,3,'Psicotécnicos','Cada término suma 12 al anterior: 56 + 12 = 68.',null),
+('admin-navarra:28-51fbe29cd5','admin-navarra',28,'¿Qué número continúa la serie? 8, 20, 32, 44, 56, …','["80", "70", "66", "68"]'::jsonb,3,'Psicotécnicos','Cada término suma 12 al anterior: 56 + 12 = 68.',null)
+on conflict (id) do update set oposicion=excluded.oposicion,tema=excluded.tema,pregunta=excluded.pregunta,opciones=excluded.opciones,correcta=excluded.correcta,articulo=excluded.articulo,explicacion=excluded.explicacion,examen=excluded.examen;
+insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,articulo,explicacion,examen) values
 ('admin-navarra:28-5fe23f8b3d','admin-navarra',28,'¿Qué número continúa la serie? 27, 33, 39, 45, 51, …','["57", "51", "55", "58"]'::jsonb,0,'Psicotécnicos','Cada término suma 6 al anterior: 51 + 6 = 57.',null),
 ('admin-navarra:28-431ea630b0','admin-navarra',28,'¿Qué número continúa la serie? 23, 31, 39, 47, 55, …','["71", "72", "63", "65"]'::jsonb,2,'Psicotécnicos','Cada término suma 8 al anterior: 55 + 8 = 63.',null),
 ('admin-navarra:28-0f30278324','admin-navarra',28,'¿Qué número continúa la serie? 12, 21, 30, 39, 48, …','["59", "48", "55", "57"]'::jsonb,3,'Psicotécnicos','Cada término suma 9 al anterior: 48 + 9 = 57.',null),
@@ -149,9 +323,7 @@ insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,artic
 ('admin-navarra:28-7c214611ff','admin-navarra',28,'¿Qué número continúa la serie? 15, 17, 22, 30, 41, 55, …','["73", "66", "69", "72"]'::jsonb,3,'Psicotécnicos','Las diferencias entre términos aumentan de 3 en 3 (2, 5, 8, 11, 14…); la siguiente diferencia es 17: 55 + 17 = 72.',null),
 ('admin-navarra:28-3d7fa122a6','admin-navarra',28,'¿Qué número continúa la serie? 7, 10, 15, 22, 31, 42, …','["55", "51", "54", "53"]'::jsonb,0,'Psicotécnicos','Las diferencias entre términos aumentan de 2 en 2 (3, 5, 7, 9, 11…); la siguiente diferencia es 13: 42 + 13 = 55.',null),
 ('admin-navarra:28-7e76fa1c9e','admin-navarra',28,'¿Qué número continúa la serie? 9, 11, 14, 18, 23, 29, …','["37", "36", "38", "34"]'::jsonb,1,'Psicotécnicos','Las diferencias entre términos aumentan de 1 en 1 (2, 3, 4, 5, 6…); la siguiente diferencia es 7: 29 + 7 = 36.',null),
-('admin-navarra:28-d30b1e3e2c','admin-navarra',28,'¿Qué número continúa la serie? 14, 15, 17, 20, 24, 29, …','["37", "36", "35", "34"]'::jsonb,2,'Psicotécnicos','Las diferencias entre términos aumentan de 1 en 1 (1, 2, 3, 4, 5…); la siguiente diferencia es 6: 29 + 6 = 35.',null)
-on conflict (id) do update set oposicion=excluded.oposicion,tema=excluded.tema,pregunta=excluded.pregunta,opciones=excluded.opciones,correcta=excluded.correcta,articulo=excluded.articulo,explicacion=excluded.explicacion,examen=excluded.examen;
-insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,articulo,explicacion,examen) values
+('admin-navarra:28-d30b1e3e2c','admin-navarra',28,'¿Qué número continúa la serie? 14, 15, 17, 20, 24, 29, …','["37", "36", "35", "34"]'::jsonb,2,'Psicotécnicos','Las diferencias entre términos aumentan de 1 en 1 (1, 2, 3, 4, 5…); la siguiente diferencia es 6: 29 + 6 = 35.',null),
 ('admin-navarra:28-12c4a7c06c','admin-navarra',28,'¿Qué número continúa la serie? 1, 5, 12, 22, 35, 51, …','["71", "64", "70", "67"]'::jsonb,2,'Psicotécnicos','Las diferencias entre términos aumentan de 3 en 3 (4, 7, 10, 13, 16…); la siguiente diferencia es 19: 51 + 19 = 70.',null),
 ('admin-navarra:28-ae1b8f1fee','admin-navarra',28,'¿Qué número continúa la serie? 18, 22, 27, 33, 40, 48, …','["59", "55", "58", "57"]'::jsonb,3,'Psicotécnicos','Las diferencias entre términos aumentan de 1 en 1 (4, 5, 6, 7, 8…); la siguiente diferencia es 9: 48 + 9 = 57.',null),
 ('admin-navarra:28-d33fa72d25','admin-navarra',28,'¿Qué número continúa la serie? 5, 24, 8, 27, 11, 30, 14, …','["17", "33", "34", "36"]'::jsonb,1,'Psicotécnicos','Son dos series intercaladas: en las posiciones pares el término varía +3 cada vez (24, 27, 30…), así que el siguiente es 33.',null),
@@ -266,613 +438,5 @@ insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,artic
 ('admin-navarra:28-db56e590b9','admin-navarra',28,'¿Cuál de estas palabras está bien escrita?','["Exhaustivo", "Eshaustivo", "Exhaustibo", "Exaustivo"]'::jsonb,0,'Psicotécnicos','Exhaustivo se escribe con h intercalada y con v.',null),
 ('admin-navarra:28-9f53e5feda','admin-navarra',28,'Indica la palabra correctamente escrita:','["Adecuádo", "Hadecuado", "Adequado", "Adecuado"]'::jsonb,3,'Psicotécnicos','Adecuado se escribe con c y sin tilde (palabra llana terminada en vocal).',null),
 ('admin-navarra:28-b22845ad9c','admin-navarra',28,'¿Cuál de las siguientes palabras está escrita sin faltas?','["Desahucio", "Desaucio", "Deshaucio", "Desahúcio"]'::jsonb,0,'Psicotécnicos','Desahucio lleva h intercalada entre la a y la u, y no lleva tilde.',null),
-('admin-navarra:28-cc82f5c3f2','admin-navarra',28,'¿Qué palabra NO pertenece al grupo? Martillo, destornillador, alicates, pincel, llave inglesa','["Alicates", "Destornillador", "Martillo", "Pincel"]'::jsonb,3,'Psicotécnicos','Todas son herramientas de bricolaje o mecánica salvo el pincel, que es un útil de pintura.',null),
-('admin-navarra:28-256f425878','admin-navarra',28,'¿Qué palabra NO pertenece al grupo? Ley, reglamento, orden ministerial, sentencia, real decreto','["Real decreto", "Reglamento", "Sentencia", "Orden ministerial"]'::jsonb,2,'Psicotécnicos','Todas son normas jurídicas salvo la sentencia, que es una resolución judicial.',null),
-('admin-navarra:28-10d72cf2d6','admin-navarra',28,'Libro es a biblioteca como cuadro es a:','["Pintor", "Museo", "Marco", "Pincel"]'::jsonb,1,'Psicotécnicos','Los libros se guardan y exponen en bibliotecas; los cuadros, en museos.',null),
-('admin-navarra:28-bcd0bd6c81','admin-navarra',28,'Juez es a sentencia como legislador es a:','["Tribunal", "Ley", "Parlamento", "Juicio"]'::jsonb,1,'Psicotécnicos','El juez dicta sentencias; el legislador aprueba leyes.',null),
-('admin-navarra:28-f5c2cbff66','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
-Unidad | Marzo | Abril | Mayo | Junio
-Registro | 196 | 117 | 125 | 226
-Personal | 67 | 191 | 85 | 187
-Contratación | 107 | 109 | 68 | 206
-Información | 121 | 65 | 207 | 86
-¿Cuántos expedientes más tramitó Registro en marzo que en abril?','["99", "79", "84", "78"]'::jsonb,1,'Psicotécnicos','196 − 117 = 79.',null),
-('admin-navarra:28-1ca5dae077','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
-Unidad | Marzo | Abril | Mayo | Junio
-Registro | 196 | 117 | 125 | 226
-Personal | 67 | 191 | 85 | 187
-Contratación | 107 | 109 | 68 | 206
-Información | 121 | 65 | 207 | 86
-¿Cuántos expedientes tramitó Información en total entre marzo y junio?','["479", "499", "488", "468"]'::jsonb,0,'Psicotécnicos','121 + 65 + 207 + 86 = 479.',null),
-('admin-navarra:28-bc37acdc72','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
-Unidad | Marzo | Abril | Mayo | Junio
-Registro | 196 | 117 | 125 | 226
-Personal | 67 | 191 | 85 | 187
-Contratación | 107 | 109 | 68 | 206
-Información | 121 | 65 | 207 | 86
-¿En qué mes hubo más expedientes sumando las cuatro filas?','["Marzo", "Abril", "Junio", "Mayo"]'::jsonb,2,'Psicotécnicos','Totales por mes: marzo, 491; abril, 482; mayo, 485; junio, 705.',null),
-('admin-navarra:28-4411978b94','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
-Sede | Febrero | Marzo | Abril | Mayo
-Sede A | 115 | 99 | 144 | 108
-Sede B | 137 | 158 | 133 | 183
-Sede C | 107 | 85 | 219 | 84
-Sede D | 121 | 223 | 192 | 212
-¿Cuántas solicitudes registró Sede D en total entre febrero y mayo?','["748", "738", "757", "627"]'::jsonb,0,'Psicotécnicos','121 + 223 + 192 + 212 = 748.',null),
-('admin-navarra:28-8a6c2000d9','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
-Sede | Febrero | Marzo | Abril | Mayo
-Sede A | 115 | 99 | 144 | 108
-Sede B | 137 | 158 | 133 | 183
-Sede C | 107 | 85 | 219 | 84
-Sede D | 121 | 223 | 192 | 212
-¿Cuántas solicitudes más registró Sede C en febrero que en marzo?','["21", "32", "22", "17"]'::jsonb,2,'Psicotécnicos','107 − 85 = 22.',null),
-('admin-navarra:28-db30ed5d2b','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
-Sede | Febrero | Marzo | Abril | Mayo
-Sede A | 115 | 99 | 144 | 108
-Sede B | 137 | 158 | 133 | 183
-Sede C | 107 | 85 | 219 | 84
-Sede D | 121 | 223 | 192 | 212
-¿Cuántas solicitudes hubo en total en mayo?','["578", "587", "596", "607"]'::jsonb,1,'Psicotécnicos','108 + 183 + 84 + 212 = 587.',null),
-('admin-navarra:28-3b7a9edf38','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
-Ventanilla | Marzo | Abril | Mayo | Junio
-Ventanilla 1 | 155 | 194 | 234 | 98
-Ventanilla 2 | 153 | 204 | 141 | 228
-Ventanilla 3 | 117 | 102 | 170 | 192
-Ventanilla 4 | 207 | 134 | 240 | 105
-¿Cuántas personas hubo en total en mayo?','["795", "785", "775", "805"]'::jsonb,1,'Psicotécnicos','234 + 141 + 170 + 240 = 785.',null),
-('admin-navarra:28-662d729be4','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
-Ventanilla | Marzo | Abril | Mayo | Junio
-Ventanilla 1 | 155 | 194 | 234 | 98
-Ventanilla 2 | 153 | 204 | 141 | 228
-Ventanilla 3 | 117 | 102 | 170 | 192
-Ventanilla 4 | 207 | 134 | 240 | 105
-¿Qué porcentaje del total de personas de junio corresponde a Ventanilla 1, redondeado a la unidad?','["21 %", "16 %", "22 %", "13 %"]'::jsonb,1,'Psicotécnicos','98 / 623 × 100 = 15,7 %, que redondeado es 16 %.',null),
-('admin-navarra:28-8f8212c08c','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
-Ventanilla | Marzo | Abril | Mayo | Junio
-Ventanilla 1 | 155 | 194 | 234 | 98
-Ventanilla 2 | 153 | 204 | 141 | 228
-Ventanilla 3 | 117 | 102 | 170 | 192
-Ventanilla 4 | 207 | 134 | 240 | 105
-¿Cuántas personas atendió Ventanilla 3 en total entre marzo y junio?','["571", "601", "581", "464"]'::jsonb,2,'Psicotécnicos','117 + 102 + 170 + 192 = 581.',null),
-('admin-navarra:28-c84b9525ad','admin-navarra',28,'La tabla recoge los documentos digitalizados por cuatro auxiliares:
-Auxiliar | Marzo | Abril | Mayo | Junio
-Ana | 224 | 61 | 213 | 83
-Luis | 235 | 86 | 189 | 202
-Marta | 62 | 220 | 205 | 120
-Jorge | 163 | 150 | 157 | 199
-Sumando los cuatro meses, ¿qué auxiliar digitalizó más documentos?','["Luis", "Ana", "Jorge", "Marta"]'::jsonb,0,'Psicotécnicos','Totales: Ana, 581; Luis, 712; Marta, 607; Jorge, 669.',null),
-('admin-navarra:28-dc883c25fd','admin-navarra',28,'La tabla recoge los documentos digitalizados por cuatro auxiliares:
-Auxiliar | Marzo | Abril | Mayo | Junio
-Ana | 224 | 61 | 213 | 83
-Luis | 235 | 86 | 189 | 202
-Marta | 62 | 220 | 205 | 120
-Jorge | 163 | 150 | 157 | 199
-¿Cuántos documentos más digitalizó Jorge en marzo que en abril?','["3", "13", "18", "23"]'::jsonb,1,'Psicotécnicos','163 − 150 = 13.',null),
-('admin-navarra:28-7c7163bc9e','admin-navarra',28,'La tabla recoge los documentos digitalizados por cuatro auxiliares:
-Auxiliar | Marzo | Abril | Mayo | Junio
-Ana | 224 | 61 | 213 | 83
-Luis | 235 | 86 | 189 | 202
-Marta | 62 | 220 | 205 | 120
-Jorge | 163 | 150 | 157 | 199
-¿Cuántos documentos hubo en total en junio?','["595", "624", "604", "613"]'::jsonb,2,'Psicotécnicos','83 + 202 + 120 + 199 = 604.',null),
-('admin-navarra:28-e32decceae','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
-Unidad | Febrero | Marzo | Abril | Mayo
-Registro | 176 | 162 | 109 | 214
-Personal | 148 | 97 | 143 | 198
-Contratación | 126 | 189 | 100 | 93
-Información | 205 | 112 | 203 | 200
-¿Cuántos expedientes más tramitó Registro en mayo que en febrero?','["58", "38", "39", "37"]'::jsonb,1,'Psicotécnicos','214 − 176 = 38.',null),
-('admin-navarra:28-bada7f57e0','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
-Unidad | Febrero | Marzo | Abril | Mayo
-Registro | 176 | 162 | 109 | 214
-Personal | 148 | 97 | 143 | 198
-Contratación | 126 | 189 | 100 | 93
-Información | 205 | 112 | 203 | 200
-¿Cuántos expedientes hubo en total en mayo?','["705", "715", "685", "696"]'::jsonb,0,'Psicotécnicos','214 + 198 + 93 + 200 = 705.',null),
-('admin-navarra:28-819b3c9547','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
-Unidad | Febrero | Marzo | Abril | Mayo
-Registro | 176 | 162 | 109 | 214
-Personal | 148 | 97 | 143 | 198
-Contratación | 126 | 189 | 100 | 93
-Información | 205 | 112 | 203 | 200
-¿Cuántos expedientes tramitó Personal en total entre febrero y mayo?','["595", "586", "438", "575"]'::jsonb,1,'Psicotécnicos','148 + 97 + 143 + 198 = 586.',null),
-('admin-navarra:28-08ec8246e0','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
-Sede | Enero | Febrero | Marzo | Abril
-Sede A | 137 | 62 | 101 | 84
-Sede B | 136 | 236 | 109 | 77
-Sede C | 62 | 170 | 107 | 115
-Sede D | 125 | 135 | 174 | 129
-¿Cuántas solicitudes registró Sede D en total entre enero y abril?','["543", "438", "583", "563"]'::jsonb,3,'Psicotécnicos','125 + 135 + 174 + 129 = 563.',null),
-('admin-navarra:28-be1d8ca1b8','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
-Sede | Enero | Febrero | Marzo | Abril
-Sede A | 137 | 62 | 101 | 84
-Sede B | 136 | 236 | 109 | 77
-Sede C | 62 | 170 | 107 | 115
-Sede D | 125 | 135 | 174 | 129
-¿En qué mes hubo más solicitudes sumando las cuatro filas?','["Enero", "Marzo", "Abril", "Febrero"]'::jsonb,3,'Psicotécnicos','Totales por mes: enero, 460; febrero, 603; marzo, 491; abril, 405.',null),
-('admin-navarra:28-a0b799f879','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
-Sede | Enero | Febrero | Marzo | Abril
-Sede A | 137 | 62 | 101 | 84
-Sede B | 136 | 236 | 109 | 77
-Sede C | 62 | 170 | 107 | 115
-Sede D | 125 | 135 | 174 | 129
-Sumando los cuatro meses, ¿qué sede registró menos solicitudes?','["Sede A", "Sede B", "Sede D", "Sede C"]'::jsonb,0,'Psicotécnicos','Totales: Sede A, 384; Sede B, 558; Sede C, 454; Sede D, 563.',null),
-('admin-navarra:28-3b91af77ae','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
-Ventanilla | Marzo | Abril | Mayo | Junio
-Ventanilla 1 | 163 | 162 | 71 | 208
-Ventanilla 2 | 194 | 128 | 153 | 100
-Ventanilla 3 | 133 | 70 | 157 | 96
-Ventanilla 4 | 186 | 73 | 123 | 210
-¿Qué porcentaje del total de personas de abril corresponde a Ventanilla 3, redondeado a la unidad?','["19 %", "11 %", "10 %", "16 %"]'::jsonb,3,'Psicotécnicos','70 / 433 × 100 = 16,2 %, que redondeado es 16 %.',null),
-('admin-navarra:28-ffc8c3a7fa','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
-Ventanilla | Marzo | Abril | Mayo | Junio
-Ventanilla 1 | 163 | 162 | 71 | 208
-Ventanilla 2 | 194 | 128 | 153 | 100
-Ventanilla 3 | 133 | 70 | 157 | 96
-Ventanilla 4 | 186 | 73 | 123 | 210
-Sumando los cuatro meses, ¿qué ventanilla atendió más personas?','["Ventanilla 3", "Ventanilla 4", "Ventanilla 2", "Ventanilla 1"]'::jsonb,3,'Psicotécnicos','Totales: Ventanilla 1, 604; Ventanilla 2, 575; Ventanilla 3, 456; Ventanilla 4, 592.',null),
-('admin-navarra:28-bf8e84dbe0','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
-Ventanilla | Marzo | Abril | Mayo | Junio
-Ventanilla 1 | 163 | 162 | 71 | 208
-Ventanilla 2 | 194 | 128 | 153 | 100
-Ventanilla 3 | 133 | 70 | 157 | 96
-Ventanilla 4 | 186 | 73 | 123 | 210
-¿Cuántas personas atendió Ventanilla 4 en total entre marzo y junio?','["602", "592", "581", "406"]'::jsonb,1,'Psicotécnicos','186 + 73 + 123 + 210 = 592.',null),
-('admin-navarra:28-b24b514544','admin-navarra',28,'La tabla recoge los documentos digitalizados por cuatro auxiliares:
-Auxiliar | Marzo | Abril | Mayo | Junio
-Ana | 193 | 68 | 66 | 215
-Luis | 128 | 89 | 109 | 112
-Marta | 239 | 87 | 179 | 151
-Jorge | 151 | 187 | 139 | 119
-¿En qué mes hubo más documentos sumando las cuatro filas?','["Mayo", "Marzo", "Abril", "Junio"]'::jsonb,1,'Psicotécnicos','Totales por mes: marzo, 711; abril, 431; mayo, 493; junio, 597.',null),
-('admin-navarra:28-996053545b','admin-navarra',28,'La tabla recoge los documentos digitalizados por cuatro auxiliares:
-Auxiliar | Marzo | Abril | Mayo | Junio
-Ana | 193 | 68 | 66 | 215
-Luis | 128 | 89 | 109 | 112
-Marta | 239 | 87 | 179 | 151
-Jorge | 151 | 187 | 139 | 119
-¿Cuántos documentos digitalizó Jorge en total entre marzo y junio?','["616", "606", "445", "596"]'::jsonb,3,'Psicotécnicos','151 + 187 + 139 + 119 = 596.',null),
-('admin-navarra:28-4f4e58eaf8','admin-navarra',28,'La tabla recoge los documentos digitalizados por cuatro auxiliares:
-Auxiliar | Marzo | Abril | Mayo | Junio
-Ana | 193 | 68 | 66 | 215
-Luis | 128 | 89 | 109 | 112
-Marta | 239 | 87 | 179 | 151
-Jorge | 151 | 187 | 139 | 119
-¿Cuántos documentos más digitalizó Jorge en abril que en mayo?','["53", "43", "48", "58"]'::jsonb,2,'Psicotécnicos','187 − 139 = 48.',null),
-('admin-navarra:28-d1cfcc644c','admin-navarra',28,'La tabla recoge los documentos digitalizados por cuatro auxiliares:
-Auxiliar | Marzo | Abril | Mayo | Junio
-Ana | 193 | 68 | 66 | 215
-Luis | 128 | 89 | 109 | 112
-Marta | 239 | 87 | 179 | 151
-Jorge | 151 | 187 | 139 | 119
-¿Qué porcentaje del total de documentos de abril corresponde a Marta, redondeado a la unidad?','["17 %", "15 %", "26 %", "20 %"]'::jsonb,3,'Psicotécnicos','87 / 431 × 100 = 20,2 %, que redondeado es 20 %.',null),
-('admin-navarra:28-b51daede4b','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
-Unidad | Febrero | Marzo | Abril | Mayo
-Registro | 198 | 154 | 73 | 196
-Personal | 103 | 140 | 100 | 128
-Contratación | 104 | 184 | 235 | 60
-Información | 192 | 171 | 74 | 82
-¿En qué mes hubo más expedientes sumando las cuatro filas?','["Abril", "Mayo", "Febrero", "Marzo"]'::jsonb,3,'Psicotécnicos','Totales por mes: febrero, 597; marzo, 649; abril, 482; mayo, 466.',null),
-('admin-navarra:28-02a3ef22a9','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
-Unidad | Febrero | Marzo | Abril | Mayo
-Registro | 198 | 154 | 73 | 196
-Personal | 103 | 140 | 100 | 128
-Contratación | 104 | 184 | 235 | 60
-Información | 192 | 171 | 74 | 82
-¿Qué porcentaje del total de expedientes de febrero corresponde a Personal, redondeado a la unidad?','["14 %", "23 %", "17 %", "20 %"]'::jsonb,2,'Psicotécnicos','103 / 597 × 100 = 17,3 %, que redondeado es 17 %.',null),
-('admin-navarra:28-6a591aba48','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
-Unidad | Febrero | Marzo | Abril | Mayo
-Registro | 198 | 154 | 73 | 196
-Personal | 103 | 140 | 100 | 128
-Contratación | 104 | 184 | 235 | 60
-Información | 192 | 171 | 74 | 82
-¿Cuántos expedientes tramitó Registro en total entre febrero y mayo?','["621", "423", "601", "630"]'::jsonb,0,'Psicotécnicos','198 + 154 + 73 + 196 = 621.',null),
-('admin-navarra:28-6294a933f9','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
-Unidad | Febrero | Marzo | Abril | Mayo
-Registro | 198 | 154 | 73 | 196
-Personal | 103 | 140 | 100 | 128
-Contratación | 104 | 184 | 235 | 60
-Información | 192 | 171 | 74 | 82
-Sumando los cuatro meses, ¿qué unidad tramitó menos expedientes?','["Personal", "Información", "Registro", "Contratación"]'::jsonb,0,'Psicotécnicos','Totales: Registro, 621; Personal, 471; Contratación, 583; Información, 519.',null),
-('admin-navarra:28-ed5961649b','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
-Sede | Febrero | Marzo | Abril | Mayo
-Sede A | 150 | 174 | 220 | 231
-Sede B | 228 | 170 | 214 | 150
-Sede C | 112 | 149 | 104 | 64
-Sede D | 235 | 71 | 120 | 161
-¿Cuántas solicitudes hubo en total en marzo?','["564", "584", "573", "555"]'::jsonb,0,'Psicotécnicos','174 + 170 + 149 + 71 = 564.',null),
-('admin-navarra:28-2350a07ff1','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
-Sede | Febrero | Marzo | Abril | Mayo
-Sede A | 150 | 174 | 220 | 231
-Sede B | 228 | 170 | 214 | 150
-Sede C | 112 | 149 | 104 | 64
-Sede D | 235 | 71 | 120 | 161
-Sumando los cuatro meses, ¿qué sede registró menos solicitudes?','["Sede D", "Sede A", "Sede B", "Sede C"]'::jsonb,3,'Psicotécnicos','Totales: Sede A, 775; Sede B, 762; Sede C, 429; Sede D, 587.',null),
-('admin-navarra:28-e81be73b69','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
-Sede | Febrero | Marzo | Abril | Mayo
-Sede A | 150 | 174 | 220 | 231
-Sede B | 228 | 170 | 214 | 150
-Sede C | 112 | 149 | 104 | 64
-Sede D | 235 | 71 | 120 | 161
-¿En qué mes hubo más solicitudes sumando las cuatro filas?','["Mayo", "Marzo", "Abril", "Febrero"]'::jsonb,3,'Psicotécnicos','Totales por mes: febrero, 725; marzo, 564; abril, 658; mayo, 606.',null)
-on conflict (id) do update set oposicion=excluded.oposicion,tema=excluded.tema,pregunta=excluded.pregunta,opciones=excluded.opciones,correcta=excluded.correcta,articulo=excluded.articulo,explicacion=excluded.explicacion,examen=excluded.examen;
-insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,articulo,explicacion,examen) values
-('admin-navarra:28-310ffcb56a','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
-Ventanilla | Febrero | Marzo | Abril | Mayo
-Ventanilla 1 | 154 | 88 | 218 | 215
-Ventanilla 2 | 220 | 94 | 182 | 65
-Ventanilla 3 | 142 | 141 | 64 | 82
-Ventanilla 4 | 198 | 85 | 163 | 130
-¿Cuántas personas más atendió Ventanilla 2 en abril que en marzo?','["88", "108", "87", "98"]'::jsonb,0,'Psicotécnicos','182 − 94 = 88.',null),
-('admin-navarra:28-a92bbcef95','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
-Ventanilla | Febrero | Marzo | Abril | Mayo
-Ventanilla 1 | 154 | 88 | 218 | 215
-Ventanilla 2 | 220 | 94 | 182 | 65
-Ventanilla 3 | 142 | 141 | 64 | 82
-Ventanilla 4 | 198 | 85 | 163 | 130
-Sumando los cuatro meses, ¿qué ventanilla atendió menos personas?','["Ventanilla 4", "Ventanilla 2", "Ventanilla 3", "Ventanilla 1"]'::jsonb,2,'Psicotécnicos','Totales: Ventanilla 1, 675; Ventanilla 2, 561; Ventanilla 3, 429; Ventanilla 4, 576.',null),
-('admin-navarra:28-b8cae3f6ac','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
-Ventanilla | Febrero | Marzo | Abril | Mayo
-Ventanilla 1 | 154 | 88 | 218 | 215
-Ventanilla 2 | 220 | 94 | 182 | 65
-Ventanilla 3 | 142 | 141 | 64 | 82
-Ventanilla 4 | 198 | 85 | 163 | 130
-¿Cuántas personas hubo en total en mayo?','["492", "502", "483", "501"]'::jsonb,0,'Psicotécnicos','215 + 65 + 82 + 130 = 492.',null),
-('admin-navarra:28-1a03f51338','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
-Ventanilla | Febrero | Marzo | Abril | Mayo
-Ventanilla 1 | 154 | 88 | 218 | 215
-Ventanilla 2 | 220 | 94 | 182 | 65
-Ventanilla 3 | 142 | 141 | 64 | 82
-Ventanilla 4 | 198 | 85 | 163 | 130
-¿Cuántas personas atendió Ventanilla 1 en total entre febrero y mayo?','["675", "521", "685", "664"]'::jsonb,0,'Psicotécnicos','154 + 88 + 218 + 215 = 675.',null),
-('admin-navarra:28-eec4d91d8b','admin-navarra',28,'La tabla recoge los documentos digitalizados por cuatro auxiliares:
-Auxiliar | Marzo | Abril | Mayo | Junio
-Ana | 103 | 126 | 71 | 61
-Luis | 87 | 215 | 222 | 108
-Marta | 137 | 91 | 227 | 212
-Jorge | 237 | 139 | 191 | 118
-¿Cuántos documentos digitalizó Marta en total entre marzo y junio?','["687", "667", "676", "530"]'::jsonb,1,'Psicotécnicos','137 + 91 + 227 + 212 = 667.',null),
-('admin-navarra:28-c9bb986b93','admin-navarra',28,'La tabla recoge los documentos digitalizados por cuatro auxiliares:
-Auxiliar | Marzo | Abril | Mayo | Junio
-Ana | 103 | 126 | 71 | 61
-Luis | 87 | 215 | 222 | 108
-Marta | 137 | 91 | 227 | 212
-Jorge | 237 | 139 | 191 | 118
-¿Cuántos documentos más digitalizó Luis en mayo que en marzo?','["135", "125", "136", "134"]'::jsonb,0,'Psicotécnicos','222 − 87 = 135.',null),
-('admin-navarra:28-57edc96197','admin-navarra',28,'La tabla recoge los documentos digitalizados por cuatro auxiliares:
-Auxiliar | Marzo | Abril | Mayo | Junio
-Ana | 103 | 126 | 71 | 61
-Luis | 87 | 215 | 222 | 108
-Marta | 137 | 91 | 227 | 212
-Jorge | 237 | 139 | 191 | 118
-¿En qué mes hubo más documentos sumando las cuatro filas?','["Mayo", "Marzo", "Abril", "Junio"]'::jsonb,0,'Psicotécnicos','Totales por mes: marzo, 564; abril, 571; mayo, 711; junio, 499.',null),
-('admin-navarra:28-0caf60a709','admin-navarra',28,'La tabla recoge los documentos digitalizados por cuatro auxiliares:
-Auxiliar | Marzo | Abril | Mayo | Junio
-Ana | 103 | 126 | 71 | 61
-Luis | 87 | 215 | 222 | 108
-Marta | 137 | 91 | 227 | 212
-Jorge | 237 | 139 | 191 | 118
-Sumando los cuatro meses, ¿qué auxiliar digitalizó menos documentos?','["Marta", "Luis", "Jorge", "Ana"]'::jsonb,3,'Psicotécnicos','Totales: Ana, 361; Luis, 632; Marta, 667; Jorge, 685.',null),
-('admin-navarra:28-4ef2b64f3f','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
-Unidad | Marzo | Abril | Mayo | Junio
-Registro | 198 | 204 | 116 | 220
-Personal | 126 | 218 | 217 | 170
-Contratación | 136 | 150 | 122 | 162
-Información | 154 | 153 | 88 | 61
-¿Cuántos expedientes hubo en total en mayo?','["543", "533", "523", "553"]'::jsonb,0,'Psicotécnicos','116 + 217 + 122 + 88 = 543.',null),
-('admin-navarra:28-883272714e','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
-Unidad | Marzo | Abril | Mayo | Junio
-Registro | 198 | 204 | 116 | 220
-Personal | 126 | 218 | 217 | 170
-Contratación | 136 | 150 | 122 | 162
-Información | 154 | 153 | 88 | 61
-¿En qué mes hubo más expedientes sumando las cuatro filas?','["Marzo", "Mayo", "Abril", "Junio"]'::jsonb,2,'Psicotécnicos','Totales por mes: marzo, 614; abril, 725; mayo, 543; junio, 613.',null),
-('admin-navarra:28-26fdfa0b1d','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
-Unidad | Marzo | Abril | Mayo | Junio
-Registro | 198 | 204 | 116 | 220
-Personal | 126 | 218 | 217 | 170
-Contratación | 136 | 150 | 122 | 162
-Información | 154 | 153 | 88 | 61
-¿Cuántos expedientes más tramitó Registro en abril que en mayo?','["87", "108", "78", "88"]'::jsonb,3,'Psicotécnicos','204 − 116 = 88.',null),
-('admin-navarra:28-9c50733745','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
-Sede | Febrero | Marzo | Abril | Mayo
-Sede A | 211 | 62 | 206 | 95
-Sede B | 240 | 120 | 143 | 221
-Sede C | 69 | 186 | 147 | 121
-Sede D | 224 | 115 | 66 | 87
-¿Cuántas solicitudes registró Sede C en total entre febrero y mayo?','["523", "532", "513", "503"]'::jsonb,0,'Psicotécnicos','69 + 186 + 147 + 121 = 523.',null),
-('admin-navarra:28-426745c33b','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
-Sede | Febrero | Marzo | Abril | Mayo
-Sede A | 211 | 62 | 206 | 95
-Sede B | 240 | 120 | 143 | 221
-Sede C | 69 | 186 | 147 | 121
-Sede D | 224 | 115 | 66 | 87
-¿En qué mes hubo más solicitudes sumando las cuatro filas?','["Marzo", "Mayo", "Abril", "Febrero"]'::jsonb,3,'Psicotécnicos','Totales por mes: febrero, 744; marzo, 483; abril, 562; mayo, 524.',null),
-('admin-navarra:28-833b7fb619','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
-Sede | Febrero | Marzo | Abril | Mayo
-Sede A | 211 | 62 | 206 | 95
-Sede B | 240 | 120 | 143 | 221
-Sede C | 69 | 186 | 147 | 121
-Sede D | 224 | 115 | 66 | 87
-Sumando los cuatro meses, ¿qué sede registró menos solicitudes?','["Sede D", "Sede A", "Sede C", "Sede B"]'::jsonb,0,'Psicotécnicos','Totales: Sede A, 574; Sede B, 724; Sede C, 523; Sede D, 492.',null),
-('admin-navarra:28-3e2e661b6b','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
-Sede | Febrero | Marzo | Abril | Mayo
-Sede A | 211 | 62 | 206 | 95
-Sede B | 240 | 120 | 143 | 221
-Sede C | 69 | 186 | 147 | 121
-Sede D | 224 | 115 | 66 | 87
-¿Cuántas solicitudes más registró Sede C en abril que en mayo?','["27", "16", "26", "21"]'::jsonb,2,'Psicotécnicos','147 − 121 = 26.',null),
-('admin-navarra:28-c1b336bd7a','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
-Ventanilla | Marzo | Abril | Mayo | Junio
-Ventanilla 1 | 183 | 73 | 82 | 209
-Ventanilla 2 | 122 | 69 | 77 | 91
-Ventanilla 3 | 163 | 224 | 176 | 168
-Ventanilla 4 | 131 | 220 | 65 | 214
-¿Cuántas personas más atendió Ventanilla 1 en marzo que en mayo?','["100", "102", "101", "106"]'::jsonb,2,'Psicotécnicos','183 − 82 = 101.',null),
-('admin-navarra:28-d742f99359','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
-Ventanilla | Marzo | Abril | Mayo | Junio
-Ventanilla 1 | 183 | 73 | 82 | 209
-Ventanilla 2 | 122 | 69 | 77 | 91
-Ventanilla 3 | 163 | 224 | 176 | 168
-Ventanilla 4 | 131 | 220 | 65 | 214
-Sumando los cuatro meses, ¿qué ventanilla atendió menos personas?','["Ventanilla 3", "Ventanilla 4", "Ventanilla 1", "Ventanilla 2"]'::jsonb,3,'Psicotécnicos','Totales: Ventanilla 1, 547; Ventanilla 2, 359; Ventanilla 3, 731; Ventanilla 4, 630.',null),
-('admin-navarra:28-a432f92446','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
-Ventanilla | Marzo | Abril | Mayo | Junio
-Ventanilla 1 | 183 | 73 | 82 | 209
-Ventanilla 2 | 122 | 69 | 77 | 91
-Ventanilla 3 | 163 | 224 | 176 | 168
-Ventanilla 4 | 131 | 220 | 65 | 214
-¿Cuántas personas hubo en total en mayo?','["400", "409", "380", "420"]'::jsonb,0,'Psicotécnicos','82 + 77 + 176 + 65 = 400.',null),
-('admin-navarra:28-750d9c8fb8','admin-navarra',28,'La tabla recoge los documentos digitalizados por cuatro auxiliares:
-Auxiliar | Febrero | Marzo | Abril | Mayo
-Ana | 60 | 142 | 106 | 218
-Luis | 169 | 100 | 103 | 193
-Marta | 180 | 79 | 231 | 137
-Jorge | 121 | 91 | 221 | 167
-¿Cuántos documentos hubo en total en marzo?','["412", "402", "421", "432"]'::jsonb,0,'Psicotécnicos','142 + 100 + 79 + 91 = 412.',null),
-('admin-navarra:28-5f55221c3d','admin-navarra',28,'La tabla recoge los documentos digitalizados por cuatro auxiliares:
-Auxiliar | Febrero | Marzo | Abril | Mayo
-Ana | 60 | 142 | 106 | 218
-Luis | 169 | 100 | 103 | 193
-Marta | 180 | 79 | 231 | 137
-Jorge | 121 | 91 | 221 | 167
-¿Qué porcentaje del total de documentos de abril corresponde a Ana, redondeado a la unidad?','["10 %", "13 %", "19 %", "16 %"]'::jsonb,3,'Psicotécnicos','106 / 661 × 100 = 16,0 %, que redondeado es 16 %.',null),
-('admin-navarra:28-ddba7292d9','admin-navarra',28,'La tabla recoge los documentos digitalizados por cuatro auxiliares:
-Auxiliar | Febrero | Marzo | Abril | Mayo
-Ana | 60 | 142 | 106 | 218
-Luis | 169 | 100 | 103 | 193
-Marta | 180 | 79 | 231 | 137
-Jorge | 121 | 91 | 221 | 167
-¿Cuántos documentos digitalizó Marta en total entre febrero y mayo?','["636", "616", "617", "627"]'::jsonb,3,'Psicotécnicos','180 + 79 + 231 + 137 = 627.',null),
-('admin-navarra:28-126e336319','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
-Unidad | Enero | Febrero | Marzo | Abril
-Registro | 209 | 75 | 169 | 161
-Personal | 134 | 211 | 219 | 90
-Contratación | 201 | 170 | 155 | 156
-Información | 105 | 187 | 78 | 201
-¿En qué mes hubo más expedientes sumando las cuatro filas?','["Febrero", "Abril", "Enero", "Marzo"]'::jsonb,2,'Psicotécnicos','Totales por mes: enero, 649; febrero, 643; marzo, 621; abril, 608.',null),
-('admin-navarra:28-0fcfaee0b1','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
-Unidad | Enero | Febrero | Marzo | Abril
-Registro | 209 | 75 | 169 | 161
-Personal | 134 | 211 | 219 | 90
-Contratación | 201 | 170 | 155 | 156
-Información | 105 | 187 | 78 | 201
-¿Qué porcentaje del total de expedientes de marzo corresponde a Registro, redondeado a la unidad?','["21 %", "30 %", "27 %", "22 %"]'::jsonb,2,'Psicotécnicos','169 / 621 × 100 = 27,2 %, que redondeado es 27 %.',null),
-('admin-navarra:28-8efbf32170','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
-Unidad | Enero | Febrero | Marzo | Abril
-Registro | 209 | 75 | 169 | 161
-Personal | 134 | 211 | 219 | 90
-Contratación | 201 | 170 | 155 | 156
-Información | 105 | 187 | 78 | 201
-¿Cuántos expedientes más tramitó Registro en enero que en febrero?','["124", "154", "135", "134"]'::jsonb,3,'Psicotécnicos','209 − 75 = 134.',null),
-('admin-navarra:28-c4253dc0e9','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
-Unidad | Enero | Febrero | Marzo | Abril
-Registro | 209 | 75 | 169 | 161
-Personal | 134 | 211 | 219 | 90
-Contratación | 201 | 170 | 155 | 156
-Información | 105 | 187 | 78 | 201
-Sumando los cuatro meses, ¿qué unidad tramitó más expedientes?','["Información", "Contratación", "Registro", "Personal"]'::jsonb,1,'Psicotécnicos','Totales: Registro, 614; Personal, 654; Contratación, 682; Información, 571.',null),
-('admin-navarra:28-cb2ce17cd6','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
-Sede | Enero | Febrero | Marzo | Abril
-Sede A | 116 | 100 | 225 | 138
-Sede B | 82 | 233 | 130 | 182
-Sede C | 78 | 152 | 197 | 197
-Sede D | 143 | 222 | 121 | 187
-¿Cuántas solicitudes registró Sede A en total entre enero y abril?','["568", "588", "579", "569"]'::jsonb,2,'Psicotécnicos','116 + 100 + 225 + 138 = 579.',null),
-('admin-navarra:28-e1a22e99a4','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
-Sede | Enero | Febrero | Marzo | Abril
-Sede A | 116 | 100 | 225 | 138
-Sede B | 82 | 233 | 130 | 182
-Sede C | 78 | 152 | 197 | 197
-Sede D | 143 | 222 | 121 | 187
-¿Cuántas solicitudes más registró Sede D en febrero que en abril?','["34", "35", "36", "30"]'::jsonb,1,'Psicotécnicos','222 − 187 = 35.',null),
-('admin-navarra:28-597363cb4d','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
-Sede | Enero | Febrero | Marzo | Abril
-Sede A | 116 | 100 | 225 | 138
-Sede B | 82 | 233 | 130 | 182
-Sede C | 78 | 152 | 197 | 197
-Sede D | 143 | 222 | 121 | 187
-¿En qué mes hubo más solicitudes sumando las cuatro filas?','["Abril", "Enero", "Marzo", "Febrero"]'::jsonb,3,'Psicotécnicos','Totales por mes: enero, 419; febrero, 707; marzo, 673; abril, 704.',null),
-('admin-navarra:28-d6a75fd093','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
-Ventanilla | Marzo | Abril | Mayo | Junio
-Ventanilla 1 | 210 | 179 | 159 | 178
-Ventanilla 2 | 88 | 90 | 137 | 214
-Ventanilla 3 | 201 | 198 | 224 | 78
-Ventanilla 4 | 141 | 121 | 82 | 101
-Sumando los cuatro meses, ¿qué ventanilla atendió menos personas?','["Ventanilla 4", "Ventanilla 2", "Ventanilla 1", "Ventanilla 3"]'::jsonb,0,'Psicotécnicos','Totales: Ventanilla 1, 726; Ventanilla 2, 529; Ventanilla 3, 701; Ventanilla 4, 445.',null),
-('admin-navarra:28-c66cdc1765','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
-Ventanilla | Marzo | Abril | Mayo | Junio
-Ventanilla 1 | 210 | 179 | 159 | 178
-Ventanilla 2 | 88 | 90 | 137 | 214
-Ventanilla 3 | 201 | 198 | 224 | 78
-Ventanilla 4 | 141 | 121 | 82 | 101
-¿Cuántas personas atendió Ventanilla 1 en total entre marzo y junio?','["726", "716", "736", "516"]'::jsonb,0,'Psicotécnicos','210 + 179 + 159 + 178 = 726.',null),
-('admin-navarra:28-00c9b070ad','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en quinto lugar? Gascón, Garrido, Garcés, Garzón, Gallego, Gálvez','["Gallego", "Garzón", "Garrido", "Gascón"]'::jsonb,1,'Psicotécnicos','Orden alfabético: Gallego, Gálvez, Garcés, Garrido, Garzón, Gascón. La tilde no cuenta y la Ñ va después de la N.',null),
-('admin-navarra:28-24fca88a85','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en tercer lugar? Martín, Marco, Mata, Matas, Marín, Mas','["Marco", "Marín", "Mas", "Martín"]'::jsonb,3,'Psicotécnicos','Orden alfabético: Marco, Marín, Martín, Mas, Mata, Matas. La tilde no cuenta y la Ñ va después de la N.',null),
-('admin-navarra:28-610b9dbeac','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en tercer lugar? Pereira, Perea, Pena, Peña, Pérez, Peral','["Pena", "Perea", "Peral", "Peña"]'::jsonb,2,'Psicotécnicos','Orden alfabético: Pena, Peña, Peral, Perea, Pereira, Pérez. La tilde no cuenta y la Ñ va después de la N.',null),
-('admin-navarra:28-346299c1c7','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en cuarto lugar? Salinas, Saez, Sánchez, Salas, Sandoval, Sainz','["Sandoval", "Salas", "Salinas", "Sánchez"]'::jsonb,2,'Psicotécnicos','Orden alfabético: Saez, Sainz, Salas, Salinas, Sánchez, Sandoval. La tilde no cuenta y la Ñ va después de la N.',null),
-('admin-navarra:28-53e232412f','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en segundo lugar? Román, Rosa, Romero, Rubio, Rojas, Rojo','["Rosa", "Román", "Rojo", "Rojas"]'::jsonb,2,'Psicotécnicos','Orden alfabético: Rojas, Rojo, Román, Romero, Rosa, Rubio. La tilde no cuenta y la Ñ va después de la N.',null),
-('admin-navarra:28-c2afe4e95c','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en segundo lugar? Nogales, Noguera, Núñez, Nava, Naranjo, Nieto','["Nava", "Nieto", "Núñez", "Naranjo"]'::jsonb,0,'Psicotécnicos','Orden alfabético: Naranjo, Nava, Nieto, Nogales, Noguera, Núñez. La tilde no cuenta y la Ñ va después de la N.',null),
-('admin-navarra:28-72cf125b5f','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en quinto lugar? Calvo, Castro, Camacho, Campos, Casas, Casado','["Casas", "Casado", "Calvo", "Castro"]'::jsonb,0,'Psicotécnicos','Orden alfabético: Calvo, Camacho, Campos, Casado, Casas, Castro. La tilde no cuenta y la Ñ va después de la N.',null),
-('admin-navarra:28-134441b275','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en segundo lugar? Olmedo, Osorio, Orozco, Olmo, Oliver, Oliva','["Orozco", "Oliver", "Olmedo", "Oliva"]'::jsonb,1,'Psicotécnicos','Orden alfabético: Oliva, Oliver, Olmedo, Olmo, Orozco, Osorio. La tilde no cuenta y la Ñ va después de la N.',null),
-('admin-navarra:28-2d95b9d217','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en segundo lugar? Garcés, Gallardo, Gamero, Galán, Gascón, García','["Galán", "Garcés", "Gallardo", "Gamero"]'::jsonb,2,'Psicotécnicos','Orden alfabético: Galán, Gallardo, Gamero, Garcés, García, Gascón. La tilde no cuenta y la Ñ va después de la N.',null),
-('admin-navarra:28-2e7729c89a','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en tercer lugar? Mata, Márquez, Marco, Mariño, Matas, Martínez','["Márquez", "Mariño", "Mata", "Martínez"]'::jsonb,0,'Psicotécnicos','Orden alfabético: Marco, Mariño, Márquez, Martínez, Mata, Matas. La tilde no cuenta y la Ñ va después de la N.',null),
-('admin-navarra:28-f71922d7fb','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en segundo lugar? Pelayo, Pereira, Penalva, Peñalver, Perea, Peña','["Pelayo", "Peña", "Peñalver", "Penalva"]'::jsonb,3,'Psicotécnicos','Orden alfabético: Pelayo, Penalva, Peña, Peñalver, Perea, Pereira. La tilde no cuenta y la Ñ va después de la N.',null),
-('admin-navarra:28-7746b8311e','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en segundo lugar? Sanz, Sainz, Saez, Salinas, Salas, Sandoval','["Sainz", "Saez", "Salinas", "Salas"]'::jsonb,0,'Psicotécnicos','Orden alfabético: Saez, Sainz, Salas, Salinas, Sandoval, Sanz. La tilde no cuenta y la Ñ va después de la N.',null),
-('admin-navarra:28-6fb2d5a85e','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en tercer lugar? Rubio, Rojo, Roldán, Rosales, Rosa, Romo','["Romo", "Rosa", "Roldán", "Rubio"]'::jsonb,0,'Psicotécnicos','Orden alfabético: Rojo, Roldán, Romo, Rosa, Rosales, Rubio. La tilde no cuenta y la Ñ va después de la N.',null),
-('admin-navarra:28-57a52c2ac8','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en cuarto lugar? Núñez, Nadal, Navas, Nogales, Naranjo, Nava','["Navas", "Nava", "Nogales", "Naranjo"]'::jsonb,0,'Psicotécnicos','Orden alfabético: Nadal, Naranjo, Nava, Navas, Nogales, Núñez. La tilde no cuenta y la Ñ va después de la N.',null),
-('admin-navarra:28-e2571178c4','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en tercer lugar? Cantero, Castillo, Cano, Castaño, Camacho, Casado','["Cantero", "Cano", "Casado", "Castillo"]'::jsonb,0,'Psicotécnicos','Orden alfabético: Camacho, Cano, Cantero, Casado, Castaño, Castillo. La tilde no cuenta y la Ñ va después de la N.',null),
-('admin-navarra:28-d7144ae306','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en segundo lugar? Oliver, Osorio, Olmo, Olmedo, Otero, Orozco','["Oliver", "Olmo", "Olmedo", "Osorio"]'::jsonb,2,'Psicotécnicos','Orden alfabético: Oliver, Olmedo, Olmo, Orozco, Osorio, Otero. La tilde no cuenta y la Ñ va después de la N.',null),
-('admin-navarra:28-f76ddf899f','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en segundo lugar? Garcés, Galán, Gallego, Garzón, Gascón, García','["Galán", "Garcés", "Garzón", "Gallego"]'::jsonb,3,'Psicotécnicos','Orden alfabético: Galán, Gallego, Garcés, García, Garzón, Gascón. La tilde no cuenta y la Ñ va después de la N.',null),
-('admin-navarra:28-0af5b505f9','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en tercer lugar? Martínez, Mas, Matas, Marín, Marco, Mármol','["Marco", "Martínez", "Marín", "Mármol"]'::jsonb,3,'Psicotécnicos','Orden alfabético: Marco, Marín, Mármol, Martínez, Mas, Matas. La tilde no cuenta y la Ñ va después de la N.',null),
-('admin-navarra:28-e839f466ad','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en cuarto lugar? Penalva, Peñalver, Pérez, Pena, Pereira, Perea','["Peñalver", "Pereira", "Pérez", "Perea"]'::jsonb,3,'Psicotécnicos','Orden alfabético: Pena, Penalva, Peñalver, Perea, Pereira, Pérez. La tilde no cuenta y la Ñ va después de la N.',null),
-('admin-navarra:28-52953b0184','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en quinto lugar? Sanz, Sainz, Salas, Sandoval, Saez, Salinas','["Sandoval", "Saez", "Sanz", "Salinas"]'::jsonb,0,'Psicotécnicos','Orden alfabético: Saez, Sainz, Salas, Salinas, Sandoval, Sanz. La tilde no cuenta y la Ñ va después de la N.',null),
-('admin-navarra:28-40c926f8d8','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en segundo lugar? Rojo, Rosa, Romero, Rubio, Román, Rojas','["Román", "Rojo", "Rojas", "Rosa"]'::jsonb,1,'Psicotécnicos','Orden alfabético: Rojas, Rojo, Román, Romero, Rosa, Rubio. La tilde no cuenta y la Ñ va después de la N.',null),
-('admin-navarra:28-f7079b0e6c','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en quinto lugar? Noguera, Nava, Navas, Nadal, Núñez, Nieto','["Noguera", "Nava", "Núñez", "Nieto"]'::jsonb,0,'Psicotécnicos','Orden alfabético: Nadal, Nava, Navas, Nieto, Noguera, Núñez. La tilde no cuenta y la Ñ va después de la N.',null),
-('admin-navarra:28-269df9fa13','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en quinto lugar? Casas, Casado, Campos, Camacho, Calvo, Castro','["Campos", "Casas", "Casado", "Castro"]'::jsonb,1,'Psicotécnicos','Orden alfabético: Calvo, Camacho, Campos, Casado, Casas, Castro. La tilde no cuenta y la Ñ va después de la N.',null),
-('admin-navarra:28-b7348e8aad','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en segundo lugar? Osorio, Otero, Ortiz, Olmo, Ortuño, Ortega','["Ortuño", "Ortiz", "Ortega", "Olmo"]'::jsonb,2,'Psicotécnicos','Orden alfabético: Olmo, Ortega, Ortiz, Ortuño, Osorio, Otero. La tilde no cuenta y la Ñ va después de la N.',null),
-('admin-navarra:28-b5e68467a4','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en quinto lugar? Gallardo, Gascón, Gamero, Garcés, Gallego, Garrido','["Gascón", "Garrido", "Gamero", "Garcés"]'::jsonb,1,'Psicotécnicos','Orden alfabético: Gallardo, Gallego, Gamero, Garcés, Garrido, Gascón. La tilde no cuenta y la Ñ va después de la N.',null),
-('admin-navarra:28-2b8c00356f','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en cuarto lugar? Matas, Mármol, Marco, Mata, Mariño, Mas','["Marco", "Mas", "Mármol", "Mata"]'::jsonb,1,'Psicotécnicos','Orden alfabético: Marco, Mariño, Mármol, Mas, Mata, Matas. La tilde no cuenta y la Ñ va después de la N.',null),
-('admin-navarra:28-cecd5adbaa','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en segundo lugar? Pereira, Penalva, Pérez, Peral, Pedraza, Pena','["Penalva", "Pena", "Pereira", "Pedraza"]'::jsonb,1,'Psicotécnicos','Orden alfabético: Pedraza, Pena, Penalva, Peral, Pereira, Pérez. La tilde no cuenta y la Ñ va después de la N.',null),
-('admin-navarra:28-bfa4a160c8','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en tercer lugar? Salinas, Sanz, Sánchez, Sandoval, Sanjuán, Sainz','["Sandoval", "Sánchez", "Sanjuán", "Salinas"]'::jsonb,1,'Psicotécnicos','Orden alfabético: Sainz, Salinas, Sánchez, Sandoval, Sanjuán, Sanz. La tilde no cuenta y la Ñ va después de la N.',null),
-('admin-navarra:28-0c211e215e','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en tercer lugar? Rosa, Ruano, Román, Rojo, Roldán, Romero','["Román", "Ruano", "Roldán", "Romero"]'::jsonb,0,'Psicotécnicos','Orden alfabético: Rojo, Roldán, Román, Romero, Rosa, Ruano. La tilde no cuenta y la Ñ va después de la N.',null),
-('admin-navarra:28-aa85420164','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en tercer lugar? Naranjo, Nieto, Nogales, Nava, Núñez, Nadal','["Nadal", "Nieto", "Naranjo", "Nava"]'::jsonb,3,'Psicotécnicos','Orden alfabético: Nadal, Naranjo, Nava, Nieto, Nogales, Núñez. La tilde no cuenta y la Ñ va después de la N.',null),
-('admin-navarra:28-9527a73fa7','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en cuarto lugar? Casas, Camacho, Calvo, Castro, Cano, Casado','["Casado", "Casas", "Camacho", "Cano"]'::jsonb,0,'Psicotécnicos','Orden alfabético: Calvo, Camacho, Cano, Casado, Casas, Castro. La tilde no cuenta y la Ñ va después de la N.',null),
-('admin-navarra:28-9526ab77a3','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en quinto lugar? Otero, Ortiz, Olmo, Oliver, Olmedo, Osorio','["Otero", "Osorio", "Ortiz", "Olmo"]'::jsonb,1,'Psicotécnicos','Orden alfabético: Oliver, Olmedo, Olmo, Ortiz, Osorio, Otero. La tilde no cuenta y la Ñ va después de la N.',null),
-('admin-navarra:28-4d155e41e8','admin-navarra',28,'Se archivan estas fichas por orden alfabético (primer apellido, segundo apellido y nombre). ¿Cuál va en tercer lugar? Gallardo Sánchez, Javier; Gallardo Salinas, Pablo; Gascón Salas, Óscar; Gallardo Sanz, Sara; Gascón Salas, Carmen','["Gallardo Sanz, Sara", "Gascón Salas, Óscar", "Gallardo Sánchez, Javier", "Gascón Salas, Carmen"]'::jsonb,0,'Psicotécnicos','Orden: Gallardo Salinas, Pablo; Gallardo Sánchez, Javier; Gallardo Sanz, Sara; Gascón Salas, Carmen; Gascón Salas, Óscar. Si coincide el primer apellido, decide el segundo; si también coincide, el nombre.',null),
-('admin-navarra:28-fcc0328c87','admin-navarra',28,'Se archivan estas fichas por orden alfabético (primer apellido, segundo apellido y nombre). ¿Cuál va en cuarto lugar? Márquez Rubio, Raúl; Mármol Román, Luis; Mármol Román, Irene; Márquez Román, Elena; Mármol Rosales, Javier','["Mármol Rosales, Javier", "Mármol Román, Luis", "Márquez Román, Elena", "Márquez Rubio, Raúl"]'::jsonb,2,'Psicotécnicos','Orden: Mármol Román, Irene; Mármol Román, Luis; Mármol Rosales, Javier; Márquez Román, Elena; Márquez Rubio, Raúl. Si coincide el primer apellido, decide el segundo; si también coincide, el nombre.',null),
-('admin-navarra:28-905063807c','admin-navarra',28,'Se archivan estas fichas por orden alfabético (primer apellido, segundo apellido y nombre). ¿Cuál va en cuarto lugar? Pérez Nieto, Pablo; Pelayo Navarro, Ana; Pelayo Nava, Óscar; Pena Núñez, Irene; Pelayo Nogales, Sara','["Pelayo Navarro, Ana", "Pena Núñez, Irene", "Pelayo Nogales, Sara", "Pelayo Nava, Óscar"]'::jsonb,1,'Psicotécnicos','Orden: Pelayo Nava, Óscar; Pelayo Navarro, Ana; Pelayo Nogales, Sara; Pena Núñez, Irene; Pérez Nieto, Pablo. Si coincide el primer apellido, decide el segundo; si también coincide, el nombre.',null),
-('admin-navarra:28-af8f122999','admin-navarra',28,'Se archivan estas fichas por orden alfabético (primer apellido, segundo apellido y nombre). ¿Cuál va en tercer lugar? Salas Camacho, Sara; Sanz Campos, Óscar; Salas Camacho, Ana; Sancho Castro, Pablo; Salas Castaño, Lucía','["Sanz Campos, Óscar", "Sancho Castro, Pablo", "Salas Castaño, Lucía", "Salas Camacho, Ana"]'::jsonb,2,'Psicotécnicos','Orden: Salas Camacho, Ana; Salas Camacho, Sara; Salas Castaño, Lucía; Sancho Castro, Pablo; Sanz Campos, Óscar. Si coincide el primer apellido, decide el segundo; si también coincide, el nombre.',null),
-('admin-navarra:28-6d1810e545','admin-navarra',28,'Se archivan estas fichas por orden alfabético (primer apellido, segundo apellido y nombre). ¿Cuál va en tercer lugar? Román Oliver, Javier; Rojo Ortega, Raúl; Rojo Ortega, Lucía; Román Olmedo, Ana; Rojo Olmo, Pablo','["Rojo Ortega, Raúl", "Rojo Olmo, Pablo", "Román Olmedo, Ana", "Rojo Ortega, Lucía"]'::jsonb,0,'Psicotécnicos','Orden: Rojo Olmo, Pablo; Rojo Ortega, Lucía; Rojo Ortega, Raúl; Román Oliver, Javier; Román Olmedo, Ana. Si coincide el primer apellido, decide el segundo; si también coincide, el nombre.',null),
-('admin-navarra:28-52a462b07e','admin-navarra',28,'Se archivan estas fichas por orden alfabético (primer apellido, segundo apellido y nombre). ¿Cuál va en segundo lugar? Navarro Gamero, Diego; Nava Gascón, Sara; Nava Gamero, Javier; Nava Galán, Lucía; Navarro Garrido, Carmen','["Nava Gamero, Javier", "Nava Galán, Lucía", "Navarro Gamero, Diego", "Nava Gascón, Sara"]'::jsonb,0,'Psicotécnicos','Orden: Nava Galán, Lucía; Nava Gamero, Javier; Nava Gascón, Sara; Navarro Gamero, Diego; Navarro Garrido, Carmen. Si coincide el primer apellido, decide el segundo; si también coincide, el nombre.',null),
-('admin-navarra:28-dd502d6b65','admin-navarra',28,'Se archivan estas fichas por orden alfabético (primer apellido, segundo apellido y nombre). ¿Cuál va en cuarto lugar? Casas Matas, Lucía; Casado Martínez, Carmen; Casas Mata, Lucía; Cano Márquez, Ana; Casado Marín, Raúl','["Casado Martínez, Carmen", "Casas Mata, Lucía", "Cano Márquez, Ana", "Casado Marín, Raúl"]'::jsonb,1,'Psicotécnicos','Orden: Cano Márquez, Ana; Casado Marín, Raúl; Casado Martínez, Carmen; Casas Mata, Lucía; Casas Matas, Lucía. Si coincide el primer apellido, decide el segundo; si también coincide, el nombre.',null),
-('admin-navarra:28-b11b0d12b1','admin-navarra',28,'Se archivan estas fichas por orden alfabético (primer apellido, segundo apellido y nombre). ¿Cuál va en tercer lugar? Osorio Peñalver, Óscar; Osorio Pedraza, Irene; Ortuño Peral, Óscar; Osorio Perea, Javier; Otero Pedraza, Javier','["Osorio Pedraza, Irene", "Osorio Peñalver, Óscar", "Otero Pedraza, Javier", "Ortuño Peral, Óscar"]'::jsonb,1,'Psicotécnicos','Orden: Ortuño Peral, Óscar; Osorio Pedraza, Irene; Osorio Peñalver, Óscar; Osorio Perea, Javier; Otero Pedraza, Javier. Si coincide el primer apellido, decide el segundo; si también coincide, el nombre.',null),
-('admin-navarra:28-171b02857b','admin-navarra',28,'Se archivan estas fichas por orden alfabético (primer apellido, segundo apellido y nombre). ¿Cuál va en segundo lugar? Gálvez Santos, Sara; Gálvez Sanjuán, Pablo; Gálvez Sainz, Óscar; Garcés Salas, Javier; Garcés Santos, Irene','["Gálvez Santos, Sara", "Gálvez Sainz, Óscar", "Garcés Santos, Irene", "Gálvez Sanjuán, Pablo"]'::jsonb,3,'Psicotécnicos','Orden: Gálvez Sainz, Óscar; Gálvez Sanjuán, Pablo; Gálvez Santos, Sara; Garcés Salas, Javier; Garcés Santos, Irene. Si coincide el primer apellido, decide el segundo; si también coincide, el nombre.',null),
-('admin-navarra:28-24a41f1d48','admin-navarra',28,'Se archivan estas fichas por orden alfabético (primer apellido, segundo apellido y nombre). ¿Cuál va en cuarto lugar? Matas Roldán, Irene; Mas Rojo, Luis; Matas Rosales, Raúl; Mas Román, Luis; Matas Román, Ana','["Matas Román, Ana", "Mas Román, Luis", "Mas Rojo, Luis", "Matas Rosales, Raúl"]'::jsonb,0,'Psicotécnicos','Orden: Mas Rojo, Luis; Mas Román, Luis; Matas Roldán, Irene; Matas Román, Ana; Matas Rosales, Raúl. Si coincide el primer apellido, decide el segundo; si también coincide, el nombre.',null),
-('admin-navarra:28-d504a5b9a7','admin-navarra',28,'Se archivan estas fichas por orden alfabético (primer apellido, segundo apellido y nombre). ¿Cuál va en tercer lugar? Pérez Navarro, Sara; Peña Nieves, Raúl; Pérez Navarro, Pablo; Pereira Noguera, Elena; Peña Nieves, Sara','["Peña Nieves, Sara", "Pereira Noguera, Elena", "Peña Nieves, Raúl", "Pérez Navarro, Sara"]'::jsonb,1,'Psicotécnicos','Orden: Peña Nieves, Raúl; Peña Nieves, Sara; Pereira Noguera, Elena; Pérez Navarro, Pablo; Pérez Navarro, Sara. Si coincide el primer apellido, decide el segundo; si también coincide, el nombre.',null),
-('admin-navarra:28-bb7922145c','admin-navarra',28,'Se archivan estas fichas por orden alfabético (primer apellido, segundo apellido y nombre). ¿Cuál va en segundo lugar? Sanz Cano, Carmen; Salinas Calvo, Pablo; Salinas Castaño, Pablo; Salinas Calvo, Luis; Sanz Casas, Elena','["Salinas Calvo, Pablo", "Salinas Calvo, Luis", "Sanz Casas, Elena", "Sanz Cano, Carmen"]'::jsonb,0,'Psicotécnicos','Orden: Salinas Calvo, Luis; Salinas Calvo, Pablo; Salinas Castaño, Pablo; Sanz Cano, Carmen; Sanz Casas, Elena. Si coincide el primer apellido, decide el segundo; si también coincide, el nombre.',null),
-('admin-navarra:28-492d37cc07','admin-navarra',28,'Se archivan estas fichas por orden alfabético (primer apellido, segundo apellido y nombre). ¿Cuál va en tercer lugar? Roldán Orozco, Javier; Ruano Ortega, Carmen; Ruano Oliver, Lucía; Ruano Otero, Lucía; Romero Ortuño, Luis','["Romero Ortuño, Luis", "Roldán Orozco, Javier", "Ruano Oliver, Lucía", "Ruano Otero, Lucía"]'::jsonb,2,'Psicotécnicos','Orden: Roldán Orozco, Javier; Romero Ortuño, Luis; Ruano Oliver, Lucía; Ruano Ortega, Carmen; Ruano Otero, Lucía. Si coincide el primer apellido, decide el segundo; si también coincide, el nombre.',null),
-('admin-navarra:28-d7d50e5f4d','admin-navarra',28,'Se archivan estas fichas por orden alfabético (primer apellido, segundo apellido y nombre). ¿Cuál va en segundo lugar? Navas Gallardo, Sara; Navarro Galán, Carmen; Navarro Garcés, Elena; Núñez Gascón, Luis; Núñez Garzón, Sara','["Núñez Gascón, Luis", "Navas Gallardo, Sara", "Navarro Garcés, Elena", "Núñez Garzón, Sara"]'::jsonb,2,'Psicotécnicos','Orden: Navarro Galán, Carmen; Navarro Garcés, Elena; Navas Gallardo, Sara; Núñez Garzón, Sara; Núñez Gascón, Luis. Si coincide el primer apellido, decide el segundo; si también coincide, el nombre.',null),
-('admin-navarra:28-39bad15648','admin-navarra',28,'Ordenadas de la más antigua a la más reciente, ¿qué fecha ocupa el segundo lugar? 23/05/2024, 15/01/2024, 24/10/2025, 08/04/2024, 23/06/2025','["24/10/2025", "23/06/2025", "08/04/2024", "15/01/2024"]'::jsonb,2,'Psicotécnicos','Orden: 15/01/2024, 08/04/2024, 23/05/2024, 23/06/2025, 24/10/2025. Se compara primero el año, luego el mes y por último el día.',null),
-('admin-navarra:28-c94ddea960','admin-navarra',28,'Ordenadas de la más antigua a la más reciente, ¿qué fecha ocupa el segundo lugar? 19/11/2027, 13/12/2026, 11/09/2026, 15/06/2026, 23/09/2027','["19/11/2027", "13/12/2026", "15/06/2026", "11/09/2026"]'::jsonb,3,'Psicotécnicos','Orden: 15/06/2026, 11/09/2026, 13/12/2026, 23/09/2027, 19/11/2027. Se compara primero el año, luego el mes y por último el día.',null),
-('admin-navarra:28-d87e6022fb','admin-navarra',28,'Ordenadas de la más antigua a la más reciente, ¿qué fecha ocupa el cuarto lugar? 27/09/2026, 18/05/2025, 25/09/2026, 26/08/2025, 11/03/2025','["25/09/2026", "27/09/2026", "11/03/2025", "26/08/2025"]'::jsonb,0,'Psicotécnicos','Orden: 11/03/2025, 18/05/2025, 26/08/2025, 25/09/2026, 27/09/2026. Se compara primero el año, luego el mes y por último el día.',null),
-('admin-navarra:28-6e1a73c8ce','admin-navarra',28,'Ordenadas de la más antigua a la más reciente, ¿qué fecha ocupa el tercer lugar? 24/09/2027, 10/12/2026, 01/09/2026, 19/06/2026, 25/10/2027','["10/12/2026", "24/09/2027", "19/06/2026", "25/10/2027"]'::jsonb,0,'Psicotécnicos','Orden: 19/06/2026, 01/09/2026, 10/12/2026, 24/09/2027, 25/10/2027. Se compara primero el año, luego el mes y por último el día.',null),
-('admin-navarra:28-7c6666abeb','admin-navarra',28,'Ordenadas de la más antigua a la más reciente, ¿qué fecha ocupa el cuarto lugar? 14/07/2025, 14/12/2026, 12/07/2026, 27/06/2026, 10/09/2025','["27/06/2026", "14/07/2025", "12/07/2026", "14/12/2026"]'::jsonb,2,'Psicotécnicos','Orden: 14/07/2025, 10/09/2025, 27/06/2026, 12/07/2026, 14/12/2026. Se compara primero el año, luego el mes y por último el día.',null),
-('admin-navarra:28-e27aaeb9a8','admin-navarra',28,'Ordenadas de la más antigua a la más reciente, ¿qué fecha ocupa el tercer lugar? 15/04/2026, 14/07/2026, 02/02/2026, 04/04/2027, 19/11/2026','["14/07/2026", "15/04/2026", "02/02/2026", "19/11/2026"]'::jsonb,0,'Psicotécnicos','Orden: 02/02/2026, 15/04/2026, 14/07/2026, 19/11/2026, 04/04/2027. Se compara primero el año, luego el mes y por último el día.',null),
-('admin-navarra:28-222c9c44d4','admin-navarra',28,'Ordenadas de la más antigua a la más reciente, ¿qué fecha ocupa el tercer lugar? 15/07/2025, 26/01/2025, 22/12/2025, 15/06/2025, 25/06/2025','["15/06/2025", "25/06/2025", "26/01/2025", "15/07/2025"]'::jsonb,1,'Psicotécnicos','Orden: 26/01/2025, 15/06/2025, 25/06/2025, 15/07/2025, 22/12/2025. Se compara primero el año, luego el mes y por último el día.',null),
-('admin-navarra:28-d959f923ed','admin-navarra',28,'Ordenadas de la más antigua a la más reciente, ¿qué fecha ocupa el cuarto lugar? 03/08/2025, 22/09/2024, 22/11/2024, 19/08/2024, 25/05/2024','["03/08/2025", "25/05/2024", "22/11/2024", "22/09/2024"]'::jsonb,2,'Psicotécnicos','Orden: 25/05/2024, 19/08/2024, 22/09/2024, 22/11/2024, 03/08/2025. Se compara primero el año, luego el mes y por último el día.',null),
-('admin-navarra:28-6209bdca7f','admin-navarra',28,'Ordenadas de la más antigua a la más reciente, ¿qué fecha ocupa el cuarto lugar? 05/11/2026, 24/04/2025, 23/04/2025, 07/10/2025, 22/02/2026','["23/04/2025", "07/10/2025", "22/02/2026", "24/04/2025"]'::jsonb,2,'Psicotécnicos','Orden: 23/04/2025, 24/04/2025, 07/10/2025, 22/02/2026, 05/11/2026. Se compara primero el año, luego el mes y por último el día.',null),
-('admin-navarra:28-27c7390f61','admin-navarra',28,'Ordenadas de la más antigua a la más reciente, ¿qué fecha ocupa el tercer lugar? 01/11/2025, 24/07/2025, 02/07/2025, 01/04/2025, 05/12/2026','["01/04/2025", "02/07/2025", "24/07/2025", "05/12/2026"]'::jsonb,2,'Psicotécnicos','Orden: 01/04/2025, 02/07/2025, 24/07/2025, 01/11/2025, 05/12/2026. Se compara primero el año, luego el mes y por último el día.',null),
-('admin-navarra:28-3f49eddee7','admin-navarra',28,'Ordenadas de la más antigua a la más reciente, ¿qué fecha ocupa el tercer lugar? 02/02/2026, 20/03/2025, 18/09/2025, 25/02/2025, 02/09/2026','["18/09/2025", "25/02/2025", "02/02/2026", "20/03/2025"]'::jsonb,0,'Psicotécnicos','Orden: 25/02/2025, 20/03/2025, 18/09/2025, 02/02/2026, 02/09/2026. Se compara primero el año, luego el mes y por último el día.',null),
-('admin-navarra:28-eb39b61bf8','admin-navarra',28,'Ordenadas de la más antigua a la más reciente, ¿qué fecha ocupa el cuarto lugar? 19/03/2027, 18/02/2026, 07/03/2026, 09/02/2026, 18/07/2026','["09/02/2026", "19/03/2027", "18/07/2026", "18/02/2026"]'::jsonb,2,'Psicotécnicos','Orden: 09/02/2026, 18/02/2026, 07/03/2026, 18/07/2026, 19/03/2027. Se compara primero el año, luego el mes y por último el día.',null),
-('admin-navarra:28-549f71b3f5','admin-navarra',28,'Ordenadas de la más antigua a la más reciente, ¿qué fecha ocupa el segundo lugar? 28/09/2024, 07/12/2024, 15/06/2024, 22/02/2024, 19/04/2024','["19/04/2024", "28/09/2024", "07/12/2024", "15/06/2024"]'::jsonb,0,'Psicotécnicos','Orden: 22/02/2024, 19/04/2024, 15/06/2024, 28/09/2024, 07/12/2024. Se compara primero el año, luego el mes y por último el día.',null),
-('admin-navarra:28-77bcdd05d6','admin-navarra',28,'Ordenadas de la más antigua a la más reciente, ¿qué fecha ocupa el tercer lugar? 14/11/2027, 08/01/2026, 13/06/2026, 20/04/2027, 16/11/2027','["20/04/2027", "16/11/2027", "13/06/2026", "08/01/2026"]'::jsonb,0,'Psicotécnicos','Orden: 08/01/2026, 13/06/2026, 20/04/2027, 14/11/2027, 16/11/2027. Se compara primero el año, luego el mes y por último el día.',null),
-('admin-navarra:28-a62f055b6f','admin-navarra',28,'Ordenados de menor a mayor, ¿qué número de expediente ocupa el cuarto lugar? 2026/09175, 2026/07159, 2026/05719, 2026/05197, 2026/07591','["2026/05197", "2026/05719", "2026/07591", "2026/09175"]'::jsonb,2,'Psicotécnicos','Orden: 2026/05197, 2026/05719, 2026/07159, 2026/07591, 2026/09175.',null),
-('admin-navarra:28-7fa7580072','admin-navarra',28,'Ordenados de menor a mayor, ¿qué número de expediente ocupa el cuarto lugar? 2025/08973, 2025/09738, 2025/09873, 2025/03897, 2025/03789','["2025/03789", "2025/09738", "2025/08973", "2025/09873"]'::jsonb,1,'Psicotécnicos','Orden: 2025/03789, 2025/03897, 2025/08973, 2025/09738, 2025/09873.',null),
-('admin-navarra:28-4e515ba39b','admin-navarra',28,'Ordenados de mayor a menor, ¿qué número de expediente ocupa el tercer lugar? 2026/05179, 2026/07195, 2026/01759, 2026/09157, 2026/09517','["2026/09157", "2026/07195", "2026/01759", "2026/05179"]'::jsonb,1,'Psicotécnicos','Orden: 2026/09517, 2026/09157, 2026/07195, 2026/05179, 2026/01759.',null),
-('admin-navarra:28-cd168d3c30','admin-navarra',28,'Ordenados de mayor a menor, ¿qué número de expediente ocupa el tercer lugar? 2025/08524, 2025/04528, 2025/02548, 2025/04852, 2025/08425','["2025/08425", "2025/08524", "2025/04852", "2025/04528"]'::jsonb,2,'Psicotécnicos','Orden: 2025/08524, 2025/08425, 2025/04852, 2025/04528, 2025/02548.',null),
-('admin-navarra:28-e0a19a449d','admin-navarra',28,'Ordenados de menor a mayor, ¿qué número de expediente ocupa el tercer lugar? 2026/04206, 2026/06420, 2026/06204, 2026/00246, 2026/06240','["2026/00246", "2026/06204", "2026/06240", "2026/06420"]'::jsonb,1,'Psicotécnicos','Orden: 2026/00246, 2026/04206, 2026/06204, 2026/06240, 2026/06420.',null),
-('admin-navarra:28-1a5c1a5349','admin-navarra',28,'Ordenados de menor a mayor, ¿qué número de expediente ocupa el tercer lugar? 2025/01597, 2025/01759, 2025/09175, 2025/09751, 2025/09517','["2025/01759", "2025/09175", "2025/09751", "2025/09517"]'::jsonb,1,'Psicotécnicos','Orden: 2025/01597, 2025/01759, 2025/09175, 2025/09517, 2025/09751.',null),
-('admin-navarra:28-a0f371ab3b','admin-navarra',28,'Ordenados de menor a mayor, ¿qué número de expediente ocupa el tercer lugar? 2025/09840, 2025/04809, 2025/09084, 2025/00984, 2025/04980','["2025/04809", "2025/04980", "2025/09840", "2025/09084"]'::jsonb,1,'Psicotécnicos','Orden: 2025/00984, 2025/04809, 2025/04980, 2025/09084, 2025/09840.',null),
-('admin-navarra:28-2c68cc0c50','admin-navarra',28,'Ordenados de mayor a menor, ¿qué número de expediente ocupa el cuarto lugar? 2025/06028, 2025/06820, 2025/06802, 2025/00682, 2025/00628','["2025/00628", "2025/06028", "2025/00682", "2025/06802"]'::jsonb,2,'Psicotécnicos','Orden: 2025/06820, 2025/06802, 2025/06028, 2025/00682, 2025/00628.',null),
-('admin-navarra:28-f54c85226e','admin-navarra',28,'Ordenados de mayor a menor, ¿qué número de expediente ocupa el tercer lugar? 2025/07591, 2025/05197, 2025/05971, 2025/07915, 2025/09715','["2025/07591", "2025/05971", "2025/09715", "2025/05197"]'::jsonb,0,'Psicotécnicos','Orden: 2025/09715, 2025/07915, 2025/07591, 2025/05971, 2025/05197.',null),
-('admin-navarra:28-53bf093379','admin-navarra',28,'Ordenados de mayor a menor, ¿qué número de expediente ocupa el tercer lugar? 2025/02507, 2025/05027, 2025/07502, 2025/00527, 2025/00572','["2025/07502", "2025/00572", "2025/00527", "2025/02507"]'::jsonb,3,'Psicotécnicos','Orden: 2025/07502, 2025/05027, 2025/02507, 2025/00572, 2025/00527.',null),
-('admin-navarra:28-f69d0bfa27','admin-navarra',28,'Ordenados de menor a mayor, ¿qué número de expediente ocupa el cuarto lugar? 2026/09412, 2026/02941, 2026/09214, 2026/09124, 2026/09421','["2026/09214", "2026/09124", "2026/09421", "2026/09412"]'::jsonb,3,'Psicotécnicos','Orden: 2026/02941, 2026/09124, 2026/09214, 2026/09412, 2026/09421.',null),
-('admin-navarra:28-a0bd0e42b2','admin-navarra',28,'Ordenados de mayor a menor, ¿qué número de expediente ocupa el cuarto lugar? 2025/09135, 2025/05193, 2025/03159, 2025/09351, 2025/05391','["2025/05391", "2025/09351", "2025/05193", "2025/03159"]'::jsonb,2,'Psicotécnicos','Orden: 2025/09351, 2025/09135, 2025/05391, 2025/05193, 2025/03159.',null),
-('admin-navarra:28-677828edd0','admin-navarra',28,'Clave:
-Z | S | I | O | P | L | A
-8 | 3 | 4 | 1 | 6 | 2 | 5
-Con esta clave, ¿cómo se escribe la palabra PLAZO?','["62581", "22581", "62851", "64581"]'::jsonb,0,'Psicotécnicos','Letra a letra: P=6, L=2, A=5, Z=8, O=1 → 62581.',null),
-('admin-navarra:28-0999d09881','admin-navarra',28,'Clave:
-M | R | O | U | N | A | G
-9 | 5 | 6 | 1 | 2 | 7 | 0
-Con esta clave, ¿qué palabra corresponde al código 26597?','["NORMA", "NOMRA", "NORAA", "NGRMA"]'::jsonb,0,'Psicotécnicos','Cifra a cifra: 2=N, 6=O, 5=R, 9=M, 7=A → NORMA.',null),
-('admin-navarra:28-6cdf8406fd','admin-navarra',28,'Clave:
-I | C | O | H | E | R | S | T
-1 | 7 | 5 | 9 | 8 | 2 | 4 | 6
-Con esta clave, ¿cómo se escribe la palabra CORTES?','["756284", "752684", "752648", "752644"]'::jsonb,1,'Psicotécnicos','Letra a letra: C=7, O=5, R=2, T=6, E=8, S=4 → 752684.',null),
-('admin-navarra:28-7385d36d6b','admin-navarra',28,'Clave:
-A | D | E | I | N | S | O | G
-8 | 7 | 6 | 2 | 1 | 3 | 5 | 0
-Con esta clave, ¿qué palabra corresponde al código 361875?','["SNEADO", "SENADO", "SENAGO", "SENAOD"]'::jsonb,1,'Psicotécnicos','Cifra a cifra: 3=S, 6=E, 1=N, 8=A, 7=D, 5=O → SENADO.',null),
-('admin-navarra:28-6ecbd0a471','admin-navarra',28,'Clave:
-Z | E | D | R | U | O | T | C
-6 | 8 | 3 | 2 | 4 | 9 | 7 | 0
-Con esta clave, ¿cómo se escribe la palabra DECRETO?','["6802879", "3802879", "3892879", "3802899"]'::jsonb,1,'Psicotécnicos','Letra a letra: D=3, E=8, C=0, R=2, E=8, T=7, O=9 → 3802879.',null),
-('admin-navarra:28-dda18e3924','admin-navarra',28,'Clave:
-F | A | R | O | I | N | M
-3 | 2 | 9 | 6 | 1 | 0 | 7
-Con esta clave, ¿qué palabra corresponde al código 31972?','["AIRMA", "FARMA", "FIRMA", "IFRMA"]'::jsonb,2,'Psicotécnicos','Cifra a cifra: 3=F, 1=I, 9=R, 7=M, 2=A → FIRMA.',null),
-('admin-navarra:28-babb662aba','admin-navarra',28,'Clave:
-P | L | H | E | S | O
-4 | 0 | 3 | 5 | 6 | 1
-Con esta clave, ¿cómo se escribe la palabra SELLO?','["15001", "65010", "56001", "65001"]'::jsonb,3,'Psicotécnicos','Letra a letra: S=6, E=5, L=0, L=0, O=1 → 65001.',null),
-('admin-navarra:28-679b0d8596','admin-navarra',28,'Clave:
-E | C | U | T | S | O | D | R
-5 | 0 | 8 | 6 | 1 | 2 | 4 | 9
-Con esta clave, ¿qué palabra corresponde al código 9508912?','["RDCURSO", "RECURSO", "RECUUSO", "RERURSO"]'::jsonb,1,'Psicotécnicos','Cifra a cifra: 9=R, 5=E, 0=C, 8=U, 9=R, 1=S, 2=O → RECURSO.',null),
-('admin-navarra:28-4fe4df3e05','admin-navarra',28,'Clave:
-T | R | E | I | M | B | A | L
-2 | 1 | 8 | 4 | 5 | 6 | 3 | 0
-Con esta clave, ¿cómo se escribe la palabra TRAMITE?','["2135482", "2315428", "2153428", "2135428"]'::jsonb,3,'Psicotécnicos','Letra a letra: T=2, R=1, A=3, M=5, I=4, T=2, E=8 → 2135428.',null),
-('admin-navarra:28-880bb9d67d','admin-navarra',28,'Clave:
-I | R | O | A | H | C | E | V | L
-2 | 8 | 7 | 9 | 5 | 0 | 4 | 1 | 3
-Con esta clave, ¿qué palabra corresponde al código 9805217?','["ARCHVIO", "ARCIHVO", "ARCHIVO", "AICHIVO"]'::jsonb,2,'Psicotécnicos','Cifra a cifra: 9=A, 8=R, 0=C, 5=H, 2=I, 1=V, 7=O → ARCHIVO.',null),
-('admin-navarra:28-191bb8bb52','admin-navarra',28,'Clave:
-A | O | S | H | T | C
-2 | 9 | 6 | 5 | 4 | 3
-Con esta clave, ¿cómo se escribe la palabra ACTAS?','["23426", "25426", "23226", "32426"]'::jsonb,0,'Psicotécnicos','Letra a letra: A=2, C=3, T=4, A=2, S=6 → 23426.',null),
-('admin-navarra:28-4a133a1711','admin-navarra',28,'Clave:
-S | L | E | Y | I
-4 | 8 | 6 | 9 | 2
-Con esta clave, ¿qué palabra corresponde al código 869?','["LYY", "LEY", "ELY", "SEY"]'::jsonb,1,'Psicotécnicos','Cifra a cifra: 8=L, 6=E, 9=Y → LEY.',null),
-('admin-navarra:28-0a276c7e18','admin-navarra',28,'Clave:
-N | L | E | O | S | P | C
-5 | 2 | 9 | 3 | 0 | 4 | 7
-Con esta clave, ¿cómo se escribe la palabra PLENO?','["42593", "24953", "42935", "42953"]'::jsonb,3,'Psicotécnicos','Letra a letra: P=4, L=2, E=9, N=5, O=3 → 42953.',null),
-('admin-navarra:28-181a32279b','admin-navarra',28,'Clave:
-L | N | I | O | C | U | M
-5 | 1 | 8 | 0 | 9 | 2 | 7
-Con esta clave, ¿qué palabra corresponde al código 709801?','["MOCION", "MCOION", "MOOION", "UOCION"]'::jsonb,0,'Psicotécnicos','Cifra a cifra: 7=M, 0=O, 9=C, 8=I, 0=O, 1=N → MOCION.',null),
-('admin-navarra:28-4cb9f8c68d','admin-navarra',28,'Clave:
-J | O | S | I | E | C | Z | N
-3 | 9 | 5 | 1 | 8 | 0 | 6 | 4
-Con esta clave, ¿cómo se escribe la palabra CONSEJO?','["0945839", "6945839", "9045839", "0945819"]'::jsonb,0,'Psicotécnicos','Letra a letra: C=0, O=9, N=4, S=5, E=8, J=3, O=9 → 0945839.',null),
-('admin-navarra:28-a8199b6a94','admin-navarra',28,'Clave:
-G | O | D | R | N | E | H
-5 | 4 | 0 | 6 | 8 | 7 | 2
-Con esta clave, ¿qué palabra corresponde al código 46078?','["ORNEN", "ORDNE", "OREDN", "ORDEN"]'::jsonb,3,'Psicotécnicos','Cifra a cifra: 4=O, 6=R, 0=D, 7=E, 8=N → ORDEN.',null),
-('admin-navarra:28-cf694da593','admin-navarra',28,'Clave:
-O | S | C | D | T | N | E
-4 | 5 | 3 | 9 | 8 | 2 | 0
-Con esta clave, ¿cómo se escribe la palabra CENSO?','["32054", "30454", "38254", "30254"]'::jsonb,3,'Psicotécnicos','Letra a letra: C=3, E=0, N=2, S=5, O=4 → 30254.',null),
-('admin-navarra:28-30aa559c30','admin-navarra',28,'Clave:
-S | A | T | F | R
-8 | 5 | 0 | 2 | 9
-Con esta clave, ¿qué palabra corresponde al código 0585?','["TASA", "ATSA", "SASA", "TAAS"]'::jsonb,0,'Psicotécnicos','Cifra a cifra: 0=T, 5=A, 8=S, 5=A → TASA.',null),
-('admin-navarra:28-6d3c947719','admin-navarra',28,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? F, G, I, L, O, …','["R", "U", "T", "S"]'::jsonb,2,'Psicotécnicos','Los saltos aumentan de uno en uno (se avanzan 1, 2, 3, 4 letras…); ahora toca avanzar 5: tras la O viene la T.',null),
-('admin-navarra:28-6eec16a56b','admin-navarra',28,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? D, E, G, J, N, …','["P", "R", "Q", "S"]'::jsonb,1,'Psicotécnicos','Los saltos aumentan de uno en uno (se avanzan 1, 2, 3, 4 letras…); ahora toca avanzar 5: tras la N viene la R.',null),
-('admin-navarra:28-2cb3341ab9','admin-navarra',28,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? B, C, E, H, L, …','["O", "Q", "Ñ", "P"]'::jsonb,3,'Psicotécnicos','Los saltos aumentan de uno en uno (se avanzan 1, 2, 3, 4 letras…); ahora toca avanzar 5: tras la L viene la P.',null),
-('admin-navarra:28-ee1440cfac','admin-navarra',28,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? A, B, D, G, K, …','["N", "O", "P", "Ñ"]'::jsonb,1,'Psicotécnicos','Los saltos aumentan de uno en uno (se avanzan 1, 2, 3, 4 letras…); ahora toca avanzar 5: tras la K viene la O.',null),
-('admin-navarra:28-d56990f519','admin-navarra',28,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? E, F, H, K, Ñ, …','["Q", "R", "T", "S"]'::jsonb,3,'Psicotécnicos','Los saltos aumentan de uno en uno (se avanzan 1, 2, 3, 4 letras…); ahora toca avanzar 5: tras la Ñ viene la S.',null),
-('admin-navarra:28-635e09eb3a','admin-navarra',28,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? X, V, T, R, P, …','["N", "Q", "Ñ", "O"]'::jsonb,2,'Psicotécnicos','Se retroceden 2 letras cada vez: antes de la P, contando hacia atrás 2, está la Ñ. Recuerda la Ñ.',null),
-('admin-navarra:28-32c64f95d8','admin-navarra',28,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? U, S, Q, O, N, …','["L", "K", "M", "Ñ"]'::jsonb,0,'Psicotécnicos','Se retroceden 2 letras cada vez: antes de la N, contando hacia atrás 2, está la L. Recuerda la Ñ.',null),
-('admin-navarra:28-286aeb101a','admin-navarra',28,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? W, T, Q, Ñ, L, …','["H", "I", "J", "M"]'::jsonb,1,'Psicotécnicos','Se retroceden 3 letras cada vez: antes de la L, contando hacia atrás 3, está la I. Recuerda la Ñ.',null),
-('admin-navarra:28-d229380d85','admin-navarra',28,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? W, U, S, Q, O, …','["M", "N", "P", "Ñ"]'::jsonb,1,'Psicotécnicos','Se retroceden 2 letras cada vez: antes de la O, contando hacia atrás 2, está la N. Recuerda la Ñ.',null),
-('admin-navarra:28-641e302771','admin-navarra',28,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? R, P, Ñ, M, K, …','["J", "I", "H", "L"]'::jsonb,1,'Psicotécnicos','Se retroceden 2 letras cada vez: antes de la K, contando hacia atrás 2, está la I. Recuerda la Ñ.',null),
-('admin-navarra:28-0d4bacd040','admin-navarra',28,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? Z, X, V, T, R, …','["S", "O", "Q", "P"]'::jsonb,3,'Psicotécnicos','Se retroceden 2 letras cada vez: antes de la R, contando hacia atrás 2, está la P. Recuerda la Ñ.',null),
-('admin-navarra:28-8bf57bcb17','admin-navarra',28,'¿Qué número continúa la serie? 6, 12, 17, 34, 39, 78, …','["151", "156", "158", "161"]'::jsonb,1,'Psicotécnicos','Se alternan dos operaciones: multiplicar por 2 y sumar 5. Tras sumar 5 toca multiplicar: 78 × 2 = 156.',null),
-('admin-navarra:28-df74dfd4ee','admin-navarra',28,'¿Qué número continúa la serie? 4, 12, 16, 48, 52, 156, …','["468", "472", "471", "160"]'::jsonb,0,'Psicotécnicos','Se alternan dos operaciones: multiplicar por 3 y sumar 4. Tras sumar 4 toca multiplicar: 156 × 3 = 468.',null),
-('admin-navarra:28-02bf0f5f50','admin-navarra',28,'¿Qué número continúa la serie? 3, 6, 7, 14, 15, 30, …','["59", "62", "31", "60"]'::jsonb,3,'Psicotécnicos','Se alternan dos operaciones: multiplicar por 2 y sumar 1. Tras sumar 1 toca multiplicar: 30 × 2 = 60.',null),
-('admin-navarra:28-cd17cef93e','admin-navarra',28,'¿Qué número continúa la serie? 6, 18, 19, 57, 58, 174, …','["525", "522", "523", "521"]'::jsonb,1,'Psicotécnicos','Se alternan dos operaciones: multiplicar por 3 y sumar 1. Tras sumar 1 toca multiplicar: 174 × 3 = 522.',null),
-('admin-navarra:28-21c30ece7c','admin-navarra',28,'¿Qué número continúa la serie? 5, 10, 12, 24, 26, 52, …','["54", "104", "106", "102"]'::jsonb,1,'Psicotécnicos','Se alternan dos operaciones: multiplicar por 2 y sumar 2. Tras sumar 2 toca multiplicar: 52 × 2 = 104.',null),
-('admin-navarra:28-9a94eeba60','admin-navarra',28,'¿Qué número continúa la serie? 1, 3, 5, 15, 17, 51, …','["156", "153", "53", "155"]'::jsonb,1,'Psicotécnicos','Se alternan dos operaciones: multiplicar por 3 y sumar 2. Tras sumar 2 toca multiplicar: 51 × 3 = 153.',null),
-('admin-navarra:28-8df0a8ed12','admin-navarra',28,'¿Qué número continúa la serie? 1, 3, 7, 21, 25, 75, …','["225", "229", "79", "221"]'::jsonb,0,'Psicotécnicos','Se alternan dos operaciones: multiplicar por 3 y sumar 4. Tras sumar 4 toca multiplicar: 75 × 3 = 225.',null),
-('admin-navarra:28-4ee5d5f2cd','admin-navarra',28,'¿Qué número continúa la serie? 21, 31, 28, 38, 35, 45, 42, …','["55", "51", "39", "52"]'::jsonb,3,'Psicotécnicos','Se alterna sumar 10 y restar 3. Ahora toca sumar: 42 + 10 = 52.',null),
-('admin-navarra:28-50f1691a71','admin-navarra',28,'¿Qué número continúa la serie? 26, 37, 31, 42, 36, 47, 41, …','["53", "52", "40", "58"]'::jsonb,1,'Psicotécnicos','Se alterna sumar 11 y restar 6. Ahora toca sumar: 41 + 11 = 52.',null),
-('admin-navarra:28-d309c87c33','admin-navarra',28,'¿Qué número continúa la serie? 26, 36, 29, 39, 32, 42, 35, …','["31", "46", "44", "45"]'::jsonb,3,'Psicotécnicos','Se alterna sumar 10 y restar 7. Ahora toca sumar: 35 + 10 = 45.',null),
-('admin-navarra:28-b42924cff1','admin-navarra',28,'¿Qué número continúa la serie? 17, 21, 18, 22, 19, 23, 20, …','["18", "23", "17", "24"]'::jsonb,3,'Psicotécnicos','Se alterna sumar 4 y restar 3. Ahora toca sumar: 20 + 4 = 24.',null),
-('admin-navarra:28-38f640e669','admin-navarra',28,'¿Qué número continúa la serie? 22, 32, 27, 37, 32, 42, 37, …','["46", "32", "52", "47"]'::jsonb,3,'Psicotécnicos','Se alterna sumar 10 y restar 5. Ahora toca sumar: 37 + 10 = 47.',null),
-('admin-navarra:28-24a0a86d47','admin-navarra',28,'¿Qué número continúa la serie? 6, 12, 8, 14, 10, 16, 12, …','["19", "10", "8", "18"]'::jsonb,3,'Psicotécnicos','Se alterna sumar 6 y restar 4. Ahora toca sumar: 12 + 6 = 18.',null),
-('admin-navarra:28-8a30534393','admin-navarra',28,'¿Qué número continúa la serie? 21, 26, 25, 30, 29, 34, 33, …','["38", "32", "39", "37"]'::jsonb,0,'Psicotécnicos','Se alterna sumar 5 y restar 1. Ahora toca sumar: 33 + 5 = 38.',null)
+('admin-navarra:28-cc82f5c3f2','admin-navarra',28,'¿Qué palabra NO pertenece al grupo? Martillo, destornillador, alicates, pincel, llave inglesa','["Alicates", "Destornillador", "Martillo", "Pincel"]'::jsonb,3,'Psicotécnicos','Todas son herramientas de bricolaje o mecánica salvo el pincel, que es un útil de pintura.',null)
 on conflict (id) do update set oposicion=excluded.oposicion,tema=excluded.tema,pregunta=excluded.pregunta,opciones=excluded.opciones,correcta=excluded.correcta,articulo=excluded.articulo,explicacion=excluded.explicacion,examen=excluded.examen;

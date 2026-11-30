@@ -1,5 +1,613 @@
--- Banco de preguntas, parte 19 de 24. Ejecútalo en Supabase → SQL Editor DESPUÉS de 1-configuracion.sql y 8-oposiciones.sql.
+-- Banco de preguntas, parte 19 de 27. Ejecútalo en Supabase → SQL Editor DESPUÉS de 1-configuracion.sql y 8-oposiciones.sql.
 insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,articulo,explicacion,examen) values
+('admin-navarra:28-256f425878','admin-navarra',28,'¿Qué palabra NO pertenece al grupo? Ley, reglamento, orden ministerial, sentencia, real decreto','["Real decreto", "Reglamento", "Sentencia", "Orden ministerial"]'::jsonb,2,'Psicotécnicos','Todas son normas jurídicas salvo la sentencia, que es una resolución judicial.',null),
+('admin-navarra:28-10d72cf2d6','admin-navarra',28,'Libro es a biblioteca como cuadro es a:','["Pintor", "Museo", "Marco", "Pincel"]'::jsonb,1,'Psicotécnicos','Los libros se guardan y exponen en bibliotecas; los cuadros, en museos.',null),
+('admin-navarra:28-bcd0bd6c81','admin-navarra',28,'Juez es a sentencia como legislador es a:','["Tribunal", "Ley", "Parlamento", "Juicio"]'::jsonb,1,'Psicotécnicos','El juez dicta sentencias; el legislador aprueba leyes.',null),
+('admin-navarra:28-f5c2cbff66','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
+Unidad | Marzo | Abril | Mayo | Junio
+Registro | 196 | 117 | 125 | 226
+Personal | 67 | 191 | 85 | 187
+Contratación | 107 | 109 | 68 | 206
+Información | 121 | 65 | 207 | 86
+¿Cuántos expedientes más tramitó Registro en marzo que en abril?','["99", "79", "84", "78"]'::jsonb,1,'Psicotécnicos','196 − 117 = 79.',null),
+('admin-navarra:28-1ca5dae077','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
+Unidad | Marzo | Abril | Mayo | Junio
+Registro | 196 | 117 | 125 | 226
+Personal | 67 | 191 | 85 | 187
+Contratación | 107 | 109 | 68 | 206
+Información | 121 | 65 | 207 | 86
+¿Cuántos expedientes tramitó Información en total entre marzo y junio?','["479", "499", "488", "468"]'::jsonb,0,'Psicotécnicos','121 + 65 + 207 + 86 = 479.',null),
+('admin-navarra:28-bc37acdc72','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
+Unidad | Marzo | Abril | Mayo | Junio
+Registro | 196 | 117 | 125 | 226
+Personal | 67 | 191 | 85 | 187
+Contratación | 107 | 109 | 68 | 206
+Información | 121 | 65 | 207 | 86
+¿En qué mes hubo más expedientes sumando las cuatro filas?','["Marzo", "Abril", "Junio", "Mayo"]'::jsonb,2,'Psicotécnicos','Totales por mes: marzo, 491; abril, 482; mayo, 485; junio, 705.',null),
+('admin-navarra:28-4411978b94','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
+Sede | Febrero | Marzo | Abril | Mayo
+Sede A | 115 | 99 | 144 | 108
+Sede B | 137 | 158 | 133 | 183
+Sede C | 107 | 85 | 219 | 84
+Sede D | 121 | 223 | 192 | 212
+¿Cuántas solicitudes registró Sede D en total entre febrero y mayo?','["748", "738", "757", "627"]'::jsonb,0,'Psicotécnicos','121 + 223 + 192 + 212 = 748.',null),
+('admin-navarra:28-8a6c2000d9','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
+Sede | Febrero | Marzo | Abril | Mayo
+Sede A | 115 | 99 | 144 | 108
+Sede B | 137 | 158 | 133 | 183
+Sede C | 107 | 85 | 219 | 84
+Sede D | 121 | 223 | 192 | 212
+¿Cuántas solicitudes más registró Sede C en febrero que en marzo?','["21", "32", "22", "17"]'::jsonb,2,'Psicotécnicos','107 − 85 = 22.',null),
+('admin-navarra:28-db30ed5d2b','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
+Sede | Febrero | Marzo | Abril | Mayo
+Sede A | 115 | 99 | 144 | 108
+Sede B | 137 | 158 | 133 | 183
+Sede C | 107 | 85 | 219 | 84
+Sede D | 121 | 223 | 192 | 212
+¿Cuántas solicitudes hubo en total en mayo?','["578", "587", "596", "607"]'::jsonb,1,'Psicotécnicos','108 + 183 + 84 + 212 = 587.',null),
+('admin-navarra:28-3b7a9edf38','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
+Ventanilla | Marzo | Abril | Mayo | Junio
+Ventanilla 1 | 155 | 194 | 234 | 98
+Ventanilla 2 | 153 | 204 | 141 | 228
+Ventanilla 3 | 117 | 102 | 170 | 192
+Ventanilla 4 | 207 | 134 | 240 | 105
+¿Cuántas personas hubo en total en mayo?','["795", "785", "775", "805"]'::jsonb,1,'Psicotécnicos','234 + 141 + 170 + 240 = 785.',null),
+('admin-navarra:28-662d729be4','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
+Ventanilla | Marzo | Abril | Mayo | Junio
+Ventanilla 1 | 155 | 194 | 234 | 98
+Ventanilla 2 | 153 | 204 | 141 | 228
+Ventanilla 3 | 117 | 102 | 170 | 192
+Ventanilla 4 | 207 | 134 | 240 | 105
+¿Qué porcentaje del total de personas de junio corresponde a Ventanilla 1, redondeado a la unidad?','["21 %", "16 %", "22 %", "13 %"]'::jsonb,1,'Psicotécnicos','98 / 623 × 100 = 15,7 %, que redondeado es 16 %.',null),
+('admin-navarra:28-8f8212c08c','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
+Ventanilla | Marzo | Abril | Mayo | Junio
+Ventanilla 1 | 155 | 194 | 234 | 98
+Ventanilla 2 | 153 | 204 | 141 | 228
+Ventanilla 3 | 117 | 102 | 170 | 192
+Ventanilla 4 | 207 | 134 | 240 | 105
+¿Cuántas personas atendió Ventanilla 3 en total entre marzo y junio?','["571", "601", "581", "464"]'::jsonb,2,'Psicotécnicos','117 + 102 + 170 + 192 = 581.',null),
+('admin-navarra:28-c84b9525ad','admin-navarra',28,'La tabla recoge los documentos digitalizados por cuatro auxiliares:
+Auxiliar | Marzo | Abril | Mayo | Junio
+Ana | 224 | 61 | 213 | 83
+Luis | 235 | 86 | 189 | 202
+Marta | 62 | 220 | 205 | 120
+Jorge | 163 | 150 | 157 | 199
+Sumando los cuatro meses, ¿qué auxiliar digitalizó más documentos?','["Luis", "Ana", "Jorge", "Marta"]'::jsonb,0,'Psicotécnicos','Totales: Ana, 581; Luis, 712; Marta, 607; Jorge, 669.',null),
+('admin-navarra:28-dc883c25fd','admin-navarra',28,'La tabla recoge los documentos digitalizados por cuatro auxiliares:
+Auxiliar | Marzo | Abril | Mayo | Junio
+Ana | 224 | 61 | 213 | 83
+Luis | 235 | 86 | 189 | 202
+Marta | 62 | 220 | 205 | 120
+Jorge | 163 | 150 | 157 | 199
+¿Cuántos documentos más digitalizó Jorge en marzo que en abril?','["3", "13", "18", "23"]'::jsonb,1,'Psicotécnicos','163 − 150 = 13.',null),
+('admin-navarra:28-7c7163bc9e','admin-navarra',28,'La tabla recoge los documentos digitalizados por cuatro auxiliares:
+Auxiliar | Marzo | Abril | Mayo | Junio
+Ana | 224 | 61 | 213 | 83
+Luis | 235 | 86 | 189 | 202
+Marta | 62 | 220 | 205 | 120
+Jorge | 163 | 150 | 157 | 199
+¿Cuántos documentos hubo en total en junio?','["595", "624", "604", "613"]'::jsonb,2,'Psicotécnicos','83 + 202 + 120 + 199 = 604.',null),
+('admin-navarra:28-e32decceae','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
+Unidad | Febrero | Marzo | Abril | Mayo
+Registro | 176 | 162 | 109 | 214
+Personal | 148 | 97 | 143 | 198
+Contratación | 126 | 189 | 100 | 93
+Información | 205 | 112 | 203 | 200
+¿Cuántos expedientes más tramitó Registro en mayo que en febrero?','["58", "38", "39", "37"]'::jsonb,1,'Psicotécnicos','214 − 176 = 38.',null),
+('admin-navarra:28-bada7f57e0','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
+Unidad | Febrero | Marzo | Abril | Mayo
+Registro | 176 | 162 | 109 | 214
+Personal | 148 | 97 | 143 | 198
+Contratación | 126 | 189 | 100 | 93
+Información | 205 | 112 | 203 | 200
+¿Cuántos expedientes hubo en total en mayo?','["705", "715", "685", "696"]'::jsonb,0,'Psicotécnicos','214 + 198 + 93 + 200 = 705.',null),
+('admin-navarra:28-819b3c9547','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
+Unidad | Febrero | Marzo | Abril | Mayo
+Registro | 176 | 162 | 109 | 214
+Personal | 148 | 97 | 143 | 198
+Contratación | 126 | 189 | 100 | 93
+Información | 205 | 112 | 203 | 200
+¿Cuántos expedientes tramitó Personal en total entre febrero y mayo?','["595", "586", "438", "575"]'::jsonb,1,'Psicotécnicos','148 + 97 + 143 + 198 = 586.',null),
+('admin-navarra:28-08ec8246e0','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
+Sede | Enero | Febrero | Marzo | Abril
+Sede A | 137 | 62 | 101 | 84
+Sede B | 136 | 236 | 109 | 77
+Sede C | 62 | 170 | 107 | 115
+Sede D | 125 | 135 | 174 | 129
+¿Cuántas solicitudes registró Sede D en total entre enero y abril?','["543", "438", "583", "563"]'::jsonb,3,'Psicotécnicos','125 + 135 + 174 + 129 = 563.',null),
+('admin-navarra:28-be1d8ca1b8','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
+Sede | Enero | Febrero | Marzo | Abril
+Sede A | 137 | 62 | 101 | 84
+Sede B | 136 | 236 | 109 | 77
+Sede C | 62 | 170 | 107 | 115
+Sede D | 125 | 135 | 174 | 129
+¿En qué mes hubo más solicitudes sumando las cuatro filas?','["Enero", "Marzo", "Abril", "Febrero"]'::jsonb,3,'Psicotécnicos','Totales por mes: enero, 460; febrero, 603; marzo, 491; abril, 405.',null),
+('admin-navarra:28-a0b799f879','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
+Sede | Enero | Febrero | Marzo | Abril
+Sede A | 137 | 62 | 101 | 84
+Sede B | 136 | 236 | 109 | 77
+Sede C | 62 | 170 | 107 | 115
+Sede D | 125 | 135 | 174 | 129
+Sumando los cuatro meses, ¿qué sede registró menos solicitudes?','["Sede A", "Sede B", "Sede D", "Sede C"]'::jsonb,0,'Psicotécnicos','Totales: Sede A, 384; Sede B, 558; Sede C, 454; Sede D, 563.',null),
+('admin-navarra:28-3b91af77ae','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
+Ventanilla | Marzo | Abril | Mayo | Junio
+Ventanilla 1 | 163 | 162 | 71 | 208
+Ventanilla 2 | 194 | 128 | 153 | 100
+Ventanilla 3 | 133 | 70 | 157 | 96
+Ventanilla 4 | 186 | 73 | 123 | 210
+¿Qué porcentaje del total de personas de abril corresponde a Ventanilla 3, redondeado a la unidad?','["19 %", "11 %", "10 %", "16 %"]'::jsonb,3,'Psicotécnicos','70 / 433 × 100 = 16,2 %, que redondeado es 16 %.',null),
+('admin-navarra:28-ffc8c3a7fa','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
+Ventanilla | Marzo | Abril | Mayo | Junio
+Ventanilla 1 | 163 | 162 | 71 | 208
+Ventanilla 2 | 194 | 128 | 153 | 100
+Ventanilla 3 | 133 | 70 | 157 | 96
+Ventanilla 4 | 186 | 73 | 123 | 210
+Sumando los cuatro meses, ¿qué ventanilla atendió más personas?','["Ventanilla 3", "Ventanilla 4", "Ventanilla 2", "Ventanilla 1"]'::jsonb,3,'Psicotécnicos','Totales: Ventanilla 1, 604; Ventanilla 2, 575; Ventanilla 3, 456; Ventanilla 4, 592.',null),
+('admin-navarra:28-bf8e84dbe0','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
+Ventanilla | Marzo | Abril | Mayo | Junio
+Ventanilla 1 | 163 | 162 | 71 | 208
+Ventanilla 2 | 194 | 128 | 153 | 100
+Ventanilla 3 | 133 | 70 | 157 | 96
+Ventanilla 4 | 186 | 73 | 123 | 210
+¿Cuántas personas atendió Ventanilla 4 en total entre marzo y junio?','["602", "592", "581", "406"]'::jsonb,1,'Psicotécnicos','186 + 73 + 123 + 210 = 592.',null),
+('admin-navarra:28-b24b514544','admin-navarra',28,'La tabla recoge los documentos digitalizados por cuatro auxiliares:
+Auxiliar | Marzo | Abril | Mayo | Junio
+Ana | 193 | 68 | 66 | 215
+Luis | 128 | 89 | 109 | 112
+Marta | 239 | 87 | 179 | 151
+Jorge | 151 | 187 | 139 | 119
+¿En qué mes hubo más documentos sumando las cuatro filas?','["Mayo", "Marzo", "Abril", "Junio"]'::jsonb,1,'Psicotécnicos','Totales por mes: marzo, 711; abril, 431; mayo, 493; junio, 597.',null),
+('admin-navarra:28-996053545b','admin-navarra',28,'La tabla recoge los documentos digitalizados por cuatro auxiliares:
+Auxiliar | Marzo | Abril | Mayo | Junio
+Ana | 193 | 68 | 66 | 215
+Luis | 128 | 89 | 109 | 112
+Marta | 239 | 87 | 179 | 151
+Jorge | 151 | 187 | 139 | 119
+¿Cuántos documentos digitalizó Jorge en total entre marzo y junio?','["616", "606", "445", "596"]'::jsonb,3,'Psicotécnicos','151 + 187 + 139 + 119 = 596.',null),
+('admin-navarra:28-4f4e58eaf8','admin-navarra',28,'La tabla recoge los documentos digitalizados por cuatro auxiliares:
+Auxiliar | Marzo | Abril | Mayo | Junio
+Ana | 193 | 68 | 66 | 215
+Luis | 128 | 89 | 109 | 112
+Marta | 239 | 87 | 179 | 151
+Jorge | 151 | 187 | 139 | 119
+¿Cuántos documentos más digitalizó Jorge en abril que en mayo?','["53", "43", "48", "58"]'::jsonb,2,'Psicotécnicos','187 − 139 = 48.',null),
+('admin-navarra:28-d1cfcc644c','admin-navarra',28,'La tabla recoge los documentos digitalizados por cuatro auxiliares:
+Auxiliar | Marzo | Abril | Mayo | Junio
+Ana | 193 | 68 | 66 | 215
+Luis | 128 | 89 | 109 | 112
+Marta | 239 | 87 | 179 | 151
+Jorge | 151 | 187 | 139 | 119
+¿Qué porcentaje del total de documentos de abril corresponde a Marta, redondeado a la unidad?','["17 %", "15 %", "26 %", "20 %"]'::jsonb,3,'Psicotécnicos','87 / 431 × 100 = 20,2 %, que redondeado es 20 %.',null),
+('admin-navarra:28-b51daede4b','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
+Unidad | Febrero | Marzo | Abril | Mayo
+Registro | 198 | 154 | 73 | 196
+Personal | 103 | 140 | 100 | 128
+Contratación | 104 | 184 | 235 | 60
+Información | 192 | 171 | 74 | 82
+¿En qué mes hubo más expedientes sumando las cuatro filas?','["Abril", "Mayo", "Febrero", "Marzo"]'::jsonb,3,'Psicotécnicos','Totales por mes: febrero, 597; marzo, 649; abril, 482; mayo, 466.',null),
+('admin-navarra:28-02a3ef22a9','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
+Unidad | Febrero | Marzo | Abril | Mayo
+Registro | 198 | 154 | 73 | 196
+Personal | 103 | 140 | 100 | 128
+Contratación | 104 | 184 | 235 | 60
+Información | 192 | 171 | 74 | 82
+¿Qué porcentaje del total de expedientes de febrero corresponde a Personal, redondeado a la unidad?','["14 %", "23 %", "17 %", "20 %"]'::jsonb,2,'Psicotécnicos','103 / 597 × 100 = 17,3 %, que redondeado es 17 %.',null),
+('admin-navarra:28-6a591aba48','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
+Unidad | Febrero | Marzo | Abril | Mayo
+Registro | 198 | 154 | 73 | 196
+Personal | 103 | 140 | 100 | 128
+Contratación | 104 | 184 | 235 | 60
+Información | 192 | 171 | 74 | 82
+¿Cuántos expedientes tramitó Registro en total entre febrero y mayo?','["621", "423", "601", "630"]'::jsonb,0,'Psicotécnicos','198 + 154 + 73 + 196 = 621.',null),
+('admin-navarra:28-6294a933f9','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
+Unidad | Febrero | Marzo | Abril | Mayo
+Registro | 198 | 154 | 73 | 196
+Personal | 103 | 140 | 100 | 128
+Contratación | 104 | 184 | 235 | 60
+Información | 192 | 171 | 74 | 82
+Sumando los cuatro meses, ¿qué unidad tramitó menos expedientes?','["Personal", "Información", "Registro", "Contratación"]'::jsonb,0,'Psicotécnicos','Totales: Registro, 621; Personal, 471; Contratación, 583; Información, 519.',null),
+('admin-navarra:28-ed5961649b','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
+Sede | Febrero | Marzo | Abril | Mayo
+Sede A | 150 | 174 | 220 | 231
+Sede B | 228 | 170 | 214 | 150
+Sede C | 112 | 149 | 104 | 64
+Sede D | 235 | 71 | 120 | 161
+¿Cuántas solicitudes hubo en total en marzo?','["564", "584", "573", "555"]'::jsonb,0,'Psicotécnicos','174 + 170 + 149 + 71 = 564.',null),
+('admin-navarra:28-2350a07ff1','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
+Sede | Febrero | Marzo | Abril | Mayo
+Sede A | 150 | 174 | 220 | 231
+Sede B | 228 | 170 | 214 | 150
+Sede C | 112 | 149 | 104 | 64
+Sede D | 235 | 71 | 120 | 161
+Sumando los cuatro meses, ¿qué sede registró menos solicitudes?','["Sede D", "Sede A", "Sede B", "Sede C"]'::jsonb,3,'Psicotécnicos','Totales: Sede A, 775; Sede B, 762; Sede C, 429; Sede D, 587.',null),
+('admin-navarra:28-e81be73b69','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
+Sede | Febrero | Marzo | Abril | Mayo
+Sede A | 150 | 174 | 220 | 231
+Sede B | 228 | 170 | 214 | 150
+Sede C | 112 | 149 | 104 | 64
+Sede D | 235 | 71 | 120 | 161
+¿En qué mes hubo más solicitudes sumando las cuatro filas?','["Mayo", "Marzo", "Abril", "Febrero"]'::jsonb,3,'Psicotécnicos','Totales por mes: febrero, 725; marzo, 564; abril, 658; mayo, 606.',null),
+('admin-navarra:28-310ffcb56a','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
+Ventanilla | Febrero | Marzo | Abril | Mayo
+Ventanilla 1 | 154 | 88 | 218 | 215
+Ventanilla 2 | 220 | 94 | 182 | 65
+Ventanilla 3 | 142 | 141 | 64 | 82
+Ventanilla 4 | 198 | 85 | 163 | 130
+¿Cuántas personas más atendió Ventanilla 2 en abril que en marzo?','["88", "108", "87", "98"]'::jsonb,0,'Psicotécnicos','182 − 94 = 88.',null),
+('admin-navarra:28-a92bbcef95','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
+Ventanilla | Febrero | Marzo | Abril | Mayo
+Ventanilla 1 | 154 | 88 | 218 | 215
+Ventanilla 2 | 220 | 94 | 182 | 65
+Ventanilla 3 | 142 | 141 | 64 | 82
+Ventanilla 4 | 198 | 85 | 163 | 130
+Sumando los cuatro meses, ¿qué ventanilla atendió menos personas?','["Ventanilla 4", "Ventanilla 2", "Ventanilla 3", "Ventanilla 1"]'::jsonb,2,'Psicotécnicos','Totales: Ventanilla 1, 675; Ventanilla 2, 561; Ventanilla 3, 429; Ventanilla 4, 576.',null),
+('admin-navarra:28-b8cae3f6ac','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
+Ventanilla | Febrero | Marzo | Abril | Mayo
+Ventanilla 1 | 154 | 88 | 218 | 215
+Ventanilla 2 | 220 | 94 | 182 | 65
+Ventanilla 3 | 142 | 141 | 64 | 82
+Ventanilla 4 | 198 | 85 | 163 | 130
+¿Cuántas personas hubo en total en mayo?','["492", "502", "483", "501"]'::jsonb,0,'Psicotécnicos','215 + 65 + 82 + 130 = 492.',null),
+('admin-navarra:28-1a03f51338','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
+Ventanilla | Febrero | Marzo | Abril | Mayo
+Ventanilla 1 | 154 | 88 | 218 | 215
+Ventanilla 2 | 220 | 94 | 182 | 65
+Ventanilla 3 | 142 | 141 | 64 | 82
+Ventanilla 4 | 198 | 85 | 163 | 130
+¿Cuántas personas atendió Ventanilla 1 en total entre febrero y mayo?','["675", "521", "685", "664"]'::jsonb,0,'Psicotécnicos','154 + 88 + 218 + 215 = 675.',null),
+('admin-navarra:28-eec4d91d8b','admin-navarra',28,'La tabla recoge los documentos digitalizados por cuatro auxiliares:
+Auxiliar | Marzo | Abril | Mayo | Junio
+Ana | 103 | 126 | 71 | 61
+Luis | 87 | 215 | 222 | 108
+Marta | 137 | 91 | 227 | 212
+Jorge | 237 | 139 | 191 | 118
+¿Cuántos documentos digitalizó Marta en total entre marzo y junio?','["687", "667", "676", "530"]'::jsonb,1,'Psicotécnicos','137 + 91 + 227 + 212 = 667.',null),
+('admin-navarra:28-c9bb986b93','admin-navarra',28,'La tabla recoge los documentos digitalizados por cuatro auxiliares:
+Auxiliar | Marzo | Abril | Mayo | Junio
+Ana | 103 | 126 | 71 | 61
+Luis | 87 | 215 | 222 | 108
+Marta | 137 | 91 | 227 | 212
+Jorge | 237 | 139 | 191 | 118
+¿Cuántos documentos más digitalizó Luis en mayo que en marzo?','["135", "125", "136", "134"]'::jsonb,0,'Psicotécnicos','222 − 87 = 135.',null),
+('admin-navarra:28-57edc96197','admin-navarra',28,'La tabla recoge los documentos digitalizados por cuatro auxiliares:
+Auxiliar | Marzo | Abril | Mayo | Junio
+Ana | 103 | 126 | 71 | 61
+Luis | 87 | 215 | 222 | 108
+Marta | 137 | 91 | 227 | 212
+Jorge | 237 | 139 | 191 | 118
+¿En qué mes hubo más documentos sumando las cuatro filas?','["Mayo", "Marzo", "Abril", "Junio"]'::jsonb,0,'Psicotécnicos','Totales por mes: marzo, 564; abril, 571; mayo, 711; junio, 499.',null),
+('admin-navarra:28-0caf60a709','admin-navarra',28,'La tabla recoge los documentos digitalizados por cuatro auxiliares:
+Auxiliar | Marzo | Abril | Mayo | Junio
+Ana | 103 | 126 | 71 | 61
+Luis | 87 | 215 | 222 | 108
+Marta | 137 | 91 | 227 | 212
+Jorge | 237 | 139 | 191 | 118
+Sumando los cuatro meses, ¿qué auxiliar digitalizó menos documentos?','["Marta", "Luis", "Jorge", "Ana"]'::jsonb,3,'Psicotécnicos','Totales: Ana, 361; Luis, 632; Marta, 667; Jorge, 685.',null),
+('admin-navarra:28-4ef2b64f3f','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
+Unidad | Marzo | Abril | Mayo | Junio
+Registro | 198 | 204 | 116 | 220
+Personal | 126 | 218 | 217 | 170
+Contratación | 136 | 150 | 122 | 162
+Información | 154 | 153 | 88 | 61
+¿Cuántos expedientes hubo en total en mayo?','["543", "533", "523", "553"]'::jsonb,0,'Psicotécnicos','116 + 217 + 122 + 88 = 543.',null),
+('admin-navarra:28-883272714e','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
+Unidad | Marzo | Abril | Mayo | Junio
+Registro | 198 | 204 | 116 | 220
+Personal | 126 | 218 | 217 | 170
+Contratación | 136 | 150 | 122 | 162
+Información | 154 | 153 | 88 | 61
+¿En qué mes hubo más expedientes sumando las cuatro filas?','["Marzo", "Mayo", "Abril", "Junio"]'::jsonb,2,'Psicotécnicos','Totales por mes: marzo, 614; abril, 725; mayo, 543; junio, 613.',null),
+('admin-navarra:28-26fdfa0b1d','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
+Unidad | Marzo | Abril | Mayo | Junio
+Registro | 198 | 204 | 116 | 220
+Personal | 126 | 218 | 217 | 170
+Contratación | 136 | 150 | 122 | 162
+Información | 154 | 153 | 88 | 61
+¿Cuántos expedientes más tramitó Registro en abril que en mayo?','["87", "108", "78", "88"]'::jsonb,3,'Psicotécnicos','204 − 116 = 88.',null),
+('admin-navarra:28-9c50733745','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
+Sede | Febrero | Marzo | Abril | Mayo
+Sede A | 211 | 62 | 206 | 95
+Sede B | 240 | 120 | 143 | 221
+Sede C | 69 | 186 | 147 | 121
+Sede D | 224 | 115 | 66 | 87
+¿Cuántas solicitudes registró Sede C en total entre febrero y mayo?','["523", "532", "513", "503"]'::jsonb,0,'Psicotécnicos','69 + 186 + 147 + 121 = 523.',null),
+('admin-navarra:28-426745c33b','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
+Sede | Febrero | Marzo | Abril | Mayo
+Sede A | 211 | 62 | 206 | 95
+Sede B | 240 | 120 | 143 | 221
+Sede C | 69 | 186 | 147 | 121
+Sede D | 224 | 115 | 66 | 87
+¿En qué mes hubo más solicitudes sumando las cuatro filas?','["Marzo", "Mayo", "Abril", "Febrero"]'::jsonb,3,'Psicotécnicos','Totales por mes: febrero, 744; marzo, 483; abril, 562; mayo, 524.',null),
+('admin-navarra:28-833b7fb619','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
+Sede | Febrero | Marzo | Abril | Mayo
+Sede A | 211 | 62 | 206 | 95
+Sede B | 240 | 120 | 143 | 221
+Sede C | 69 | 186 | 147 | 121
+Sede D | 224 | 115 | 66 | 87
+Sumando los cuatro meses, ¿qué sede registró menos solicitudes?','["Sede D", "Sede A", "Sede C", "Sede B"]'::jsonb,0,'Psicotécnicos','Totales: Sede A, 574; Sede B, 724; Sede C, 523; Sede D, 492.',null),
+('admin-navarra:28-3e2e661b6b','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
+Sede | Febrero | Marzo | Abril | Mayo
+Sede A | 211 | 62 | 206 | 95
+Sede B | 240 | 120 | 143 | 221
+Sede C | 69 | 186 | 147 | 121
+Sede D | 224 | 115 | 66 | 87
+¿Cuántas solicitudes más registró Sede C en abril que en mayo?','["27", "16", "26", "21"]'::jsonb,2,'Psicotécnicos','147 − 121 = 26.',null),
+('admin-navarra:28-c1b336bd7a','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
+Ventanilla | Marzo | Abril | Mayo | Junio
+Ventanilla 1 | 183 | 73 | 82 | 209
+Ventanilla 2 | 122 | 69 | 77 | 91
+Ventanilla 3 | 163 | 224 | 176 | 168
+Ventanilla 4 | 131 | 220 | 65 | 214
+¿Cuántas personas más atendió Ventanilla 1 en marzo que en mayo?','["100", "102", "101", "106"]'::jsonb,2,'Psicotécnicos','183 − 82 = 101.',null),
+('admin-navarra:28-d742f99359','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
+Ventanilla | Marzo | Abril | Mayo | Junio
+Ventanilla 1 | 183 | 73 | 82 | 209
+Ventanilla 2 | 122 | 69 | 77 | 91
+Ventanilla 3 | 163 | 224 | 176 | 168
+Ventanilla 4 | 131 | 220 | 65 | 214
+Sumando los cuatro meses, ¿qué ventanilla atendió menos personas?','["Ventanilla 3", "Ventanilla 4", "Ventanilla 1", "Ventanilla 2"]'::jsonb,3,'Psicotécnicos','Totales: Ventanilla 1, 547; Ventanilla 2, 359; Ventanilla 3, 731; Ventanilla 4, 630.',null),
+('admin-navarra:28-a432f92446','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
+Ventanilla | Marzo | Abril | Mayo | Junio
+Ventanilla 1 | 183 | 73 | 82 | 209
+Ventanilla 2 | 122 | 69 | 77 | 91
+Ventanilla 3 | 163 | 224 | 176 | 168
+Ventanilla 4 | 131 | 220 | 65 | 214
+¿Cuántas personas hubo en total en mayo?','["400", "409", "380", "420"]'::jsonb,0,'Psicotécnicos','82 + 77 + 176 + 65 = 400.',null),
+('admin-navarra:28-750d9c8fb8','admin-navarra',28,'La tabla recoge los documentos digitalizados por cuatro auxiliares:
+Auxiliar | Febrero | Marzo | Abril | Mayo
+Ana | 60 | 142 | 106 | 218
+Luis | 169 | 100 | 103 | 193
+Marta | 180 | 79 | 231 | 137
+Jorge | 121 | 91 | 221 | 167
+¿Cuántos documentos hubo en total en marzo?','["412", "402", "421", "432"]'::jsonb,0,'Psicotécnicos','142 + 100 + 79 + 91 = 412.',null),
+('admin-navarra:28-5f55221c3d','admin-navarra',28,'La tabla recoge los documentos digitalizados por cuatro auxiliares:
+Auxiliar | Febrero | Marzo | Abril | Mayo
+Ana | 60 | 142 | 106 | 218
+Luis | 169 | 100 | 103 | 193
+Marta | 180 | 79 | 231 | 137
+Jorge | 121 | 91 | 221 | 167
+¿Qué porcentaje del total de documentos de abril corresponde a Ana, redondeado a la unidad?','["10 %", "13 %", "19 %", "16 %"]'::jsonb,3,'Psicotécnicos','106 / 661 × 100 = 16,0 %, que redondeado es 16 %.',null),
+('admin-navarra:28-ddba7292d9','admin-navarra',28,'La tabla recoge los documentos digitalizados por cuatro auxiliares:
+Auxiliar | Febrero | Marzo | Abril | Mayo
+Ana | 60 | 142 | 106 | 218
+Luis | 169 | 100 | 103 | 193
+Marta | 180 | 79 | 231 | 137
+Jorge | 121 | 91 | 221 | 167
+¿Cuántos documentos digitalizó Marta en total entre febrero y mayo?','["636", "616", "617", "627"]'::jsonb,3,'Psicotécnicos','180 + 79 + 231 + 137 = 627.',null),
+('admin-navarra:28-126e336319','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
+Unidad | Enero | Febrero | Marzo | Abril
+Registro | 209 | 75 | 169 | 161
+Personal | 134 | 211 | 219 | 90
+Contratación | 201 | 170 | 155 | 156
+Información | 105 | 187 | 78 | 201
+¿En qué mes hubo más expedientes sumando las cuatro filas?','["Febrero", "Abril", "Enero", "Marzo"]'::jsonb,2,'Psicotécnicos','Totales por mes: enero, 649; febrero, 643; marzo, 621; abril, 608.',null),
+('admin-navarra:28-0fcfaee0b1','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
+Unidad | Enero | Febrero | Marzo | Abril
+Registro | 209 | 75 | 169 | 161
+Personal | 134 | 211 | 219 | 90
+Contratación | 201 | 170 | 155 | 156
+Información | 105 | 187 | 78 | 201
+¿Qué porcentaje del total de expedientes de marzo corresponde a Registro, redondeado a la unidad?','["21 %", "30 %", "27 %", "22 %"]'::jsonb,2,'Psicotécnicos','169 / 621 × 100 = 27,2 %, que redondeado es 27 %.',null),
+('admin-navarra:28-8efbf32170','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
+Unidad | Enero | Febrero | Marzo | Abril
+Registro | 209 | 75 | 169 | 161
+Personal | 134 | 211 | 219 | 90
+Contratación | 201 | 170 | 155 | 156
+Información | 105 | 187 | 78 | 201
+¿Cuántos expedientes más tramitó Registro en enero que en febrero?','["124", "154", "135", "134"]'::jsonb,3,'Psicotécnicos','209 − 75 = 134.',null),
+('admin-navarra:28-c4253dc0e9','admin-navarra',28,'La tabla recoge los expedientes tramitados por cuatro unidades de una consejería:
+Unidad | Enero | Febrero | Marzo | Abril
+Registro | 209 | 75 | 169 | 161
+Personal | 134 | 211 | 219 | 90
+Contratación | 201 | 170 | 155 | 156
+Información | 105 | 187 | 78 | 201
+Sumando los cuatro meses, ¿qué unidad tramitó más expedientes?','["Información", "Contratación", "Registro", "Personal"]'::jsonb,1,'Psicotécnicos','Totales: Registro, 614; Personal, 654; Contratación, 682; Información, 571.',null),
+('admin-navarra:28-cb2ce17cd6','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
+Sede | Enero | Febrero | Marzo | Abril
+Sede A | 116 | 100 | 225 | 138
+Sede B | 82 | 233 | 130 | 182
+Sede C | 78 | 152 | 197 | 197
+Sede D | 143 | 222 | 121 | 187
+¿Cuántas solicitudes registró Sede A en total entre enero y abril?','["568", "588", "579", "569"]'::jsonb,2,'Psicotécnicos','116 + 100 + 225 + 138 = 579.',null),
+('admin-navarra:28-e1a22e99a4','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
+Sede | Enero | Febrero | Marzo | Abril
+Sede A | 116 | 100 | 225 | 138
+Sede B | 82 | 233 | 130 | 182
+Sede C | 78 | 152 | 197 | 197
+Sede D | 143 | 222 | 121 | 187
+¿Cuántas solicitudes más registró Sede D en febrero que en abril?','["34", "35", "36", "30"]'::jsonb,1,'Psicotécnicos','222 − 187 = 35.',null),
+('admin-navarra:28-597363cb4d','admin-navarra',28,'La tabla recoge las solicitudes registradas en cuatro sedes de un organismo:
+Sede | Enero | Febrero | Marzo | Abril
+Sede A | 116 | 100 | 225 | 138
+Sede B | 82 | 233 | 130 | 182
+Sede C | 78 | 152 | 197 | 197
+Sede D | 143 | 222 | 121 | 187
+¿En qué mes hubo más solicitudes sumando las cuatro filas?','["Abril", "Enero", "Marzo", "Febrero"]'::jsonb,3,'Psicotécnicos','Totales por mes: enero, 419; febrero, 707; marzo, 673; abril, 704.',null),
+('admin-navarra:28-d6a75fd093','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
+Ventanilla | Marzo | Abril | Mayo | Junio
+Ventanilla 1 | 210 | 179 | 159 | 178
+Ventanilla 2 | 88 | 90 | 137 | 214
+Ventanilla 3 | 201 | 198 | 224 | 78
+Ventanilla 4 | 141 | 121 | 82 | 101
+Sumando los cuatro meses, ¿qué ventanilla atendió menos personas?','["Ventanilla 4", "Ventanilla 2", "Ventanilla 1", "Ventanilla 3"]'::jsonb,0,'Psicotécnicos','Totales: Ventanilla 1, 726; Ventanilla 2, 529; Ventanilla 3, 701; Ventanilla 4, 445.',null),
+('admin-navarra:28-c66cdc1765','admin-navarra',28,'La tabla recoge las personas atendidas en cuatro ventanillas de una oficina:
+Ventanilla | Marzo | Abril | Mayo | Junio
+Ventanilla 1 | 210 | 179 | 159 | 178
+Ventanilla 2 | 88 | 90 | 137 | 214
+Ventanilla 3 | 201 | 198 | 224 | 78
+Ventanilla 4 | 141 | 121 | 82 | 101
+¿Cuántas personas atendió Ventanilla 1 en total entre marzo y junio?','["726", "716", "736", "516"]'::jsonb,0,'Psicotécnicos','210 + 179 + 159 + 178 = 726.',null),
+('admin-navarra:28-00c9b070ad','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en quinto lugar? Gascón, Garrido, Garcés, Garzón, Gallego, Gálvez','["Gallego", "Garzón", "Garrido", "Gascón"]'::jsonb,1,'Psicotécnicos','Orden alfabético: Gallego, Gálvez, Garcés, Garrido, Garzón, Gascón. La tilde no cuenta y la Ñ va después de la N.',null),
+('admin-navarra:28-24fca88a85','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en tercer lugar? Martín, Marco, Mata, Matas, Marín, Mas','["Marco", "Marín", "Mas", "Martín"]'::jsonb,3,'Psicotécnicos','Orden alfabético: Marco, Marín, Martín, Mas, Mata, Matas. La tilde no cuenta y la Ñ va después de la N.',null),
+('admin-navarra:28-610b9dbeac','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en tercer lugar? Pereira, Perea, Pena, Peña, Pérez, Peral','["Pena", "Perea", "Peral", "Peña"]'::jsonb,2,'Psicotécnicos','Orden alfabético: Pena, Peña, Peral, Perea, Pereira, Pérez. La tilde no cuenta y la Ñ va después de la N.',null),
+('admin-navarra:28-346299c1c7','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en cuarto lugar? Salinas, Saez, Sánchez, Salas, Sandoval, Sainz','["Sandoval", "Salas", "Salinas", "Sánchez"]'::jsonb,2,'Psicotécnicos','Orden alfabético: Saez, Sainz, Salas, Salinas, Sánchez, Sandoval. La tilde no cuenta y la Ñ va después de la N.',null),
+('admin-navarra:28-53e232412f','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en segundo lugar? Román, Rosa, Romero, Rubio, Rojas, Rojo','["Rosa", "Román", "Rojo", "Rojas"]'::jsonb,2,'Psicotécnicos','Orden alfabético: Rojas, Rojo, Román, Romero, Rosa, Rubio. La tilde no cuenta y la Ñ va después de la N.',null),
+('admin-navarra:28-c2afe4e95c','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en segundo lugar? Nogales, Noguera, Núñez, Nava, Naranjo, Nieto','["Nava", "Nieto", "Núñez", "Naranjo"]'::jsonb,0,'Psicotécnicos','Orden alfabético: Naranjo, Nava, Nieto, Nogales, Noguera, Núñez. La tilde no cuenta y la Ñ va después de la N.',null),
+('admin-navarra:28-72cf125b5f','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en quinto lugar? Calvo, Castro, Camacho, Campos, Casas, Casado','["Casas", "Casado", "Calvo", "Castro"]'::jsonb,0,'Psicotécnicos','Orden alfabético: Calvo, Camacho, Campos, Casado, Casas, Castro. La tilde no cuenta y la Ñ va después de la N.',null),
+('admin-navarra:28-134441b275','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en segundo lugar? Olmedo, Osorio, Orozco, Olmo, Oliver, Oliva','["Orozco", "Oliver", "Olmedo", "Oliva"]'::jsonb,1,'Psicotécnicos','Orden alfabético: Oliva, Oliver, Olmedo, Olmo, Orozco, Osorio. La tilde no cuenta y la Ñ va después de la N.',null),
+('admin-navarra:28-2d95b9d217','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en segundo lugar? Garcés, Gallardo, Gamero, Galán, Gascón, García','["Galán", "Garcés", "Gallardo", "Gamero"]'::jsonb,2,'Psicotécnicos','Orden alfabético: Galán, Gallardo, Gamero, Garcés, García, Gascón. La tilde no cuenta y la Ñ va después de la N.',null),
+('admin-navarra:28-2e7729c89a','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en tercer lugar? Mata, Márquez, Marco, Mariño, Matas, Martínez','["Márquez", "Mariño", "Mata", "Martínez"]'::jsonb,0,'Psicotécnicos','Orden alfabético: Marco, Mariño, Márquez, Martínez, Mata, Matas. La tilde no cuenta y la Ñ va después de la N.',null),
+('admin-navarra:28-f71922d7fb','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en segundo lugar? Pelayo, Pereira, Penalva, Peñalver, Perea, Peña','["Pelayo", "Peña", "Peñalver", "Penalva"]'::jsonb,3,'Psicotécnicos','Orden alfabético: Pelayo, Penalva, Peña, Peñalver, Perea, Pereira. La tilde no cuenta y la Ñ va después de la N.',null),
+('admin-navarra:28-7746b8311e','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en segundo lugar? Sanz, Sainz, Saez, Salinas, Salas, Sandoval','["Sainz", "Saez", "Salinas", "Salas"]'::jsonb,0,'Psicotécnicos','Orden alfabético: Saez, Sainz, Salas, Salinas, Sandoval, Sanz. La tilde no cuenta y la Ñ va después de la N.',null),
+('admin-navarra:28-6fb2d5a85e','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en tercer lugar? Rubio, Rojo, Roldán, Rosales, Rosa, Romo','["Romo", "Rosa", "Roldán", "Rubio"]'::jsonb,0,'Psicotécnicos','Orden alfabético: Rojo, Roldán, Romo, Rosa, Rosales, Rubio. La tilde no cuenta y la Ñ va después de la N.',null),
+('admin-navarra:28-57a52c2ac8','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en cuarto lugar? Núñez, Nadal, Navas, Nogales, Naranjo, Nava','["Navas", "Nava", "Nogales", "Naranjo"]'::jsonb,0,'Psicotécnicos','Orden alfabético: Nadal, Naranjo, Nava, Navas, Nogales, Núñez. La tilde no cuenta y la Ñ va después de la N.',null),
+('admin-navarra:28-e2571178c4','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en tercer lugar? Cantero, Castillo, Cano, Castaño, Camacho, Casado','["Cantero", "Cano", "Casado", "Castillo"]'::jsonb,0,'Psicotécnicos','Orden alfabético: Camacho, Cano, Cantero, Casado, Castaño, Castillo. La tilde no cuenta y la Ñ va después de la N.',null),
+('admin-navarra:28-d7144ae306','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en segundo lugar? Oliver, Osorio, Olmo, Olmedo, Otero, Orozco','["Oliver", "Olmo", "Olmedo", "Osorio"]'::jsonb,2,'Psicotécnicos','Orden alfabético: Oliver, Olmedo, Olmo, Orozco, Osorio, Otero. La tilde no cuenta y la Ñ va después de la N.',null),
+('admin-navarra:28-f76ddf899f','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en segundo lugar? Garcés, Galán, Gallego, Garzón, Gascón, García','["Galán", "Garcés", "Garzón", "Gallego"]'::jsonb,3,'Psicotécnicos','Orden alfabético: Galán, Gallego, Garcés, García, Garzón, Gascón. La tilde no cuenta y la Ñ va después de la N.',null),
+('admin-navarra:28-0af5b505f9','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en tercer lugar? Martínez, Mas, Matas, Marín, Marco, Mármol','["Marco", "Martínez", "Marín", "Mármol"]'::jsonb,3,'Psicotécnicos','Orden alfabético: Marco, Marín, Mármol, Martínez, Mas, Matas. La tilde no cuenta y la Ñ va después de la N.',null),
+('admin-navarra:28-e839f466ad','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en cuarto lugar? Penalva, Peñalver, Pérez, Pena, Pereira, Perea','["Peñalver", "Pereira", "Pérez", "Perea"]'::jsonb,3,'Psicotécnicos','Orden alfabético: Pena, Penalva, Peñalver, Perea, Pereira, Pérez. La tilde no cuenta y la Ñ va después de la N.',null),
+('admin-navarra:28-52953b0184','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en quinto lugar? Sanz, Sainz, Salas, Sandoval, Saez, Salinas','["Sandoval", "Saez", "Sanz", "Salinas"]'::jsonb,0,'Psicotécnicos','Orden alfabético: Saez, Sainz, Salas, Salinas, Sandoval, Sanz. La tilde no cuenta y la Ñ va después de la N.',null),
+('admin-navarra:28-40c926f8d8','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en segundo lugar? Rojo, Rosa, Romero, Rubio, Román, Rojas','["Román", "Rojo", "Rojas", "Rosa"]'::jsonb,1,'Psicotécnicos','Orden alfabético: Rojas, Rojo, Román, Romero, Rosa, Rubio. La tilde no cuenta y la Ñ va después de la N.',null),
+('admin-navarra:28-f7079b0e6c','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en quinto lugar? Noguera, Nava, Navas, Nadal, Núñez, Nieto','["Noguera", "Nava", "Núñez", "Nieto"]'::jsonb,0,'Psicotécnicos','Orden alfabético: Nadal, Nava, Navas, Nieto, Noguera, Núñez. La tilde no cuenta y la Ñ va después de la N.',null),
+('admin-navarra:28-269df9fa13','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en quinto lugar? Casas, Casado, Campos, Camacho, Calvo, Castro','["Campos", "Casas", "Casado", "Castro"]'::jsonb,1,'Psicotécnicos','Orden alfabético: Calvo, Camacho, Campos, Casado, Casas, Castro. La tilde no cuenta y la Ñ va después de la N.',null),
+('admin-navarra:28-b7348e8aad','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en segundo lugar? Osorio, Otero, Ortiz, Olmo, Ortuño, Ortega','["Ortuño", "Ortiz", "Ortega", "Olmo"]'::jsonb,2,'Psicotécnicos','Orden alfabético: Olmo, Ortega, Ortiz, Ortuño, Osorio, Otero. La tilde no cuenta y la Ñ va después de la N.',null),
+('admin-navarra:28-b5e68467a4','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en quinto lugar? Gallardo, Gascón, Gamero, Garcés, Gallego, Garrido','["Gascón", "Garrido", "Gamero", "Garcés"]'::jsonb,1,'Psicotécnicos','Orden alfabético: Gallardo, Gallego, Gamero, Garcés, Garrido, Gascón. La tilde no cuenta y la Ñ va después de la N.',null),
+('admin-navarra:28-2b8c00356f','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en cuarto lugar? Matas, Mármol, Marco, Mata, Mariño, Mas','["Marco", "Mas", "Mármol", "Mata"]'::jsonb,1,'Psicotécnicos','Orden alfabético: Marco, Mariño, Mármol, Mas, Mata, Matas. La tilde no cuenta y la Ñ va después de la N.',null),
+('admin-navarra:28-cecd5adbaa','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en segundo lugar? Pereira, Penalva, Pérez, Peral, Pedraza, Pena','["Penalva", "Pena", "Pereira", "Pedraza"]'::jsonb,1,'Psicotécnicos','Orden alfabético: Pedraza, Pena, Penalva, Peral, Pereira, Pérez. La tilde no cuenta y la Ñ va después de la N.',null),
+('admin-navarra:28-bfa4a160c8','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en tercer lugar? Salinas, Sanz, Sánchez, Sandoval, Sanjuán, Sainz','["Sandoval", "Sánchez", "Sanjuán", "Salinas"]'::jsonb,1,'Psicotécnicos','Orden alfabético: Sainz, Salinas, Sánchez, Sandoval, Sanjuán, Sanz. La tilde no cuenta y la Ñ va después de la N.',null),
+('admin-navarra:28-0c211e215e','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en tercer lugar? Rosa, Ruano, Román, Rojo, Roldán, Romero','["Román", "Ruano", "Roldán", "Romero"]'::jsonb,0,'Psicotécnicos','Orden alfabético: Rojo, Roldán, Román, Romero, Rosa, Ruano. La tilde no cuenta y la Ñ va después de la N.',null),
+('admin-navarra:28-aa85420164','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en tercer lugar? Naranjo, Nieto, Nogales, Nava, Núñez, Nadal','["Nadal", "Nieto", "Naranjo", "Nava"]'::jsonb,3,'Psicotécnicos','Orden alfabético: Nadal, Naranjo, Nava, Nieto, Nogales, Núñez. La tilde no cuenta y la Ñ va después de la N.',null),
+('admin-navarra:28-9527a73fa7','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en cuarto lugar? Casas, Camacho, Calvo, Castro, Cano, Casado','["Casado", "Casas", "Camacho", "Cano"]'::jsonb,0,'Psicotécnicos','Orden alfabético: Calvo, Camacho, Cano, Casado, Casas, Castro. La tilde no cuenta y la Ñ va después de la N.',null),
+('admin-navarra:28-9526ab77a3','admin-navarra',28,'Si se ordenan alfabéticamente estos apellidos, ¿cuál queda en quinto lugar? Otero, Ortiz, Olmo, Oliver, Olmedo, Osorio','["Otero", "Osorio", "Ortiz", "Olmo"]'::jsonb,1,'Psicotécnicos','Orden alfabético: Oliver, Olmedo, Olmo, Ortiz, Osorio, Otero. La tilde no cuenta y la Ñ va después de la N.',null),
+('admin-navarra:28-4d155e41e8','admin-navarra',28,'Se archivan estas fichas por orden alfabético (primer apellido, segundo apellido y nombre). ¿Cuál va en tercer lugar? Gallardo Sánchez, Javier; Gallardo Salinas, Pablo; Gascón Salas, Óscar; Gallardo Sanz, Sara; Gascón Salas, Carmen','["Gallardo Sanz, Sara", "Gascón Salas, Óscar", "Gallardo Sánchez, Javier", "Gascón Salas, Carmen"]'::jsonb,0,'Psicotécnicos','Orden: Gallardo Salinas, Pablo; Gallardo Sánchez, Javier; Gallardo Sanz, Sara; Gascón Salas, Carmen; Gascón Salas, Óscar. Si coincide el primer apellido, decide el segundo; si también coincide, el nombre.',null),
+('admin-navarra:28-fcc0328c87','admin-navarra',28,'Se archivan estas fichas por orden alfabético (primer apellido, segundo apellido y nombre). ¿Cuál va en cuarto lugar? Márquez Rubio, Raúl; Mármol Román, Luis; Mármol Román, Irene; Márquez Román, Elena; Mármol Rosales, Javier','["Mármol Rosales, Javier", "Mármol Román, Luis", "Márquez Román, Elena", "Márquez Rubio, Raúl"]'::jsonb,2,'Psicotécnicos','Orden: Mármol Román, Irene; Mármol Román, Luis; Mármol Rosales, Javier; Márquez Román, Elena; Márquez Rubio, Raúl. Si coincide el primer apellido, decide el segundo; si también coincide, el nombre.',null),
+('admin-navarra:28-905063807c','admin-navarra',28,'Se archivan estas fichas por orden alfabético (primer apellido, segundo apellido y nombre). ¿Cuál va en cuarto lugar? Pérez Nieto, Pablo; Pelayo Navarro, Ana; Pelayo Nava, Óscar; Pena Núñez, Irene; Pelayo Nogales, Sara','["Pelayo Navarro, Ana", "Pena Núñez, Irene", "Pelayo Nogales, Sara", "Pelayo Nava, Óscar"]'::jsonb,1,'Psicotécnicos','Orden: Pelayo Nava, Óscar; Pelayo Navarro, Ana; Pelayo Nogales, Sara; Pena Núñez, Irene; Pérez Nieto, Pablo. Si coincide el primer apellido, decide el segundo; si también coincide, el nombre.',null),
+('admin-navarra:28-af8f122999','admin-navarra',28,'Se archivan estas fichas por orden alfabético (primer apellido, segundo apellido y nombre). ¿Cuál va en tercer lugar? Salas Camacho, Sara; Sanz Campos, Óscar; Salas Camacho, Ana; Sancho Castro, Pablo; Salas Castaño, Lucía','["Sanz Campos, Óscar", "Sancho Castro, Pablo", "Salas Castaño, Lucía", "Salas Camacho, Ana"]'::jsonb,2,'Psicotécnicos','Orden: Salas Camacho, Ana; Salas Camacho, Sara; Salas Castaño, Lucía; Sancho Castro, Pablo; Sanz Campos, Óscar. Si coincide el primer apellido, decide el segundo; si también coincide, el nombre.',null),
+('admin-navarra:28-6d1810e545','admin-navarra',28,'Se archivan estas fichas por orden alfabético (primer apellido, segundo apellido y nombre). ¿Cuál va en tercer lugar? Román Oliver, Javier; Rojo Ortega, Raúl; Rojo Ortega, Lucía; Román Olmedo, Ana; Rojo Olmo, Pablo','["Rojo Ortega, Raúl", "Rojo Olmo, Pablo", "Román Olmedo, Ana", "Rojo Ortega, Lucía"]'::jsonb,0,'Psicotécnicos','Orden: Rojo Olmo, Pablo; Rojo Ortega, Lucía; Rojo Ortega, Raúl; Román Oliver, Javier; Román Olmedo, Ana. Si coincide el primer apellido, decide el segundo; si también coincide, el nombre.',null),
+('admin-navarra:28-52a462b07e','admin-navarra',28,'Se archivan estas fichas por orden alfabético (primer apellido, segundo apellido y nombre). ¿Cuál va en segundo lugar? Navarro Gamero, Diego; Nava Gascón, Sara; Nava Gamero, Javier; Nava Galán, Lucía; Navarro Garrido, Carmen','["Nava Gamero, Javier", "Nava Galán, Lucía", "Navarro Gamero, Diego", "Nava Gascón, Sara"]'::jsonb,0,'Psicotécnicos','Orden: Nava Galán, Lucía; Nava Gamero, Javier; Nava Gascón, Sara; Navarro Gamero, Diego; Navarro Garrido, Carmen. Si coincide el primer apellido, decide el segundo; si también coincide, el nombre.',null),
+('admin-navarra:28-dd502d6b65','admin-navarra',28,'Se archivan estas fichas por orden alfabético (primer apellido, segundo apellido y nombre). ¿Cuál va en cuarto lugar? Casas Matas, Lucía; Casado Martínez, Carmen; Casas Mata, Lucía; Cano Márquez, Ana; Casado Marín, Raúl','["Casado Martínez, Carmen", "Casas Mata, Lucía", "Cano Márquez, Ana", "Casado Marín, Raúl"]'::jsonb,1,'Psicotécnicos','Orden: Cano Márquez, Ana; Casado Marín, Raúl; Casado Martínez, Carmen; Casas Mata, Lucía; Casas Matas, Lucía. Si coincide el primer apellido, decide el segundo; si también coincide, el nombre.',null),
+('admin-navarra:28-b11b0d12b1','admin-navarra',28,'Se archivan estas fichas por orden alfabético (primer apellido, segundo apellido y nombre). ¿Cuál va en tercer lugar? Osorio Peñalver, Óscar; Osorio Pedraza, Irene; Ortuño Peral, Óscar; Osorio Perea, Javier; Otero Pedraza, Javier','["Osorio Pedraza, Irene", "Osorio Peñalver, Óscar", "Otero Pedraza, Javier", "Ortuño Peral, Óscar"]'::jsonb,1,'Psicotécnicos','Orden: Ortuño Peral, Óscar; Osorio Pedraza, Irene; Osorio Peñalver, Óscar; Osorio Perea, Javier; Otero Pedraza, Javier. Si coincide el primer apellido, decide el segundo; si también coincide, el nombre.',null),
+('admin-navarra:28-171b02857b','admin-navarra',28,'Se archivan estas fichas por orden alfabético (primer apellido, segundo apellido y nombre). ¿Cuál va en segundo lugar? Gálvez Santos, Sara; Gálvez Sanjuán, Pablo; Gálvez Sainz, Óscar; Garcés Salas, Javier; Garcés Santos, Irene','["Gálvez Santos, Sara", "Gálvez Sainz, Óscar", "Garcés Santos, Irene", "Gálvez Sanjuán, Pablo"]'::jsonb,3,'Psicotécnicos','Orden: Gálvez Sainz, Óscar; Gálvez Sanjuán, Pablo; Gálvez Santos, Sara; Garcés Salas, Javier; Garcés Santos, Irene. Si coincide el primer apellido, decide el segundo; si también coincide, el nombre.',null),
+('admin-navarra:28-24a41f1d48','admin-navarra',28,'Se archivan estas fichas por orden alfabético (primer apellido, segundo apellido y nombre). ¿Cuál va en cuarto lugar? Matas Roldán, Irene; Mas Rojo, Luis; Matas Rosales, Raúl; Mas Román, Luis; Matas Román, Ana','["Matas Román, Ana", "Mas Román, Luis", "Mas Rojo, Luis", "Matas Rosales, Raúl"]'::jsonb,0,'Psicotécnicos','Orden: Mas Rojo, Luis; Mas Román, Luis; Matas Roldán, Irene; Matas Román, Ana; Matas Rosales, Raúl. Si coincide el primer apellido, decide el segundo; si también coincide, el nombre.',null),
+('admin-navarra:28-d504a5b9a7','admin-navarra',28,'Se archivan estas fichas por orden alfabético (primer apellido, segundo apellido y nombre). ¿Cuál va en tercer lugar? Pérez Navarro, Sara; Peña Nieves, Raúl; Pérez Navarro, Pablo; Pereira Noguera, Elena; Peña Nieves, Sara','["Peña Nieves, Sara", "Pereira Noguera, Elena", "Peña Nieves, Raúl", "Pérez Navarro, Sara"]'::jsonb,1,'Psicotécnicos','Orden: Peña Nieves, Raúl; Peña Nieves, Sara; Pereira Noguera, Elena; Pérez Navarro, Pablo; Pérez Navarro, Sara. Si coincide el primer apellido, decide el segundo; si también coincide, el nombre.',null),
+('admin-navarra:28-bb7922145c','admin-navarra',28,'Se archivan estas fichas por orden alfabético (primer apellido, segundo apellido y nombre). ¿Cuál va en segundo lugar? Sanz Cano, Carmen; Salinas Calvo, Pablo; Salinas Castaño, Pablo; Salinas Calvo, Luis; Sanz Casas, Elena','["Salinas Calvo, Pablo", "Salinas Calvo, Luis", "Sanz Casas, Elena", "Sanz Cano, Carmen"]'::jsonb,0,'Psicotécnicos','Orden: Salinas Calvo, Luis; Salinas Calvo, Pablo; Salinas Castaño, Pablo; Sanz Cano, Carmen; Sanz Casas, Elena. Si coincide el primer apellido, decide el segundo; si también coincide, el nombre.',null),
+('admin-navarra:28-492d37cc07','admin-navarra',28,'Se archivan estas fichas por orden alfabético (primer apellido, segundo apellido y nombre). ¿Cuál va en tercer lugar? Roldán Orozco, Javier; Ruano Ortega, Carmen; Ruano Oliver, Lucía; Ruano Otero, Lucía; Romero Ortuño, Luis','["Romero Ortuño, Luis", "Roldán Orozco, Javier", "Ruano Oliver, Lucía", "Ruano Otero, Lucía"]'::jsonb,2,'Psicotécnicos','Orden: Roldán Orozco, Javier; Romero Ortuño, Luis; Ruano Oliver, Lucía; Ruano Ortega, Carmen; Ruano Otero, Lucía. Si coincide el primer apellido, decide el segundo; si también coincide, el nombre.',null),
+('admin-navarra:28-d7d50e5f4d','admin-navarra',28,'Se archivan estas fichas por orden alfabético (primer apellido, segundo apellido y nombre). ¿Cuál va en segundo lugar? Navas Gallardo, Sara; Navarro Galán, Carmen; Navarro Garcés, Elena; Núñez Gascón, Luis; Núñez Garzón, Sara','["Núñez Gascón, Luis", "Navas Gallardo, Sara", "Navarro Garcés, Elena", "Núñez Garzón, Sara"]'::jsonb,2,'Psicotécnicos','Orden: Navarro Galán, Carmen; Navarro Garcés, Elena; Navas Gallardo, Sara; Núñez Garzón, Sara; Núñez Gascón, Luis. Si coincide el primer apellido, decide el segundo; si también coincide, el nombre.',null),
+('admin-navarra:28-39bad15648','admin-navarra',28,'Ordenadas de la más antigua a la más reciente, ¿qué fecha ocupa el segundo lugar? 23/05/2024, 15/01/2024, 24/10/2025, 08/04/2024, 23/06/2025','["24/10/2025", "23/06/2025", "08/04/2024", "15/01/2024"]'::jsonb,2,'Psicotécnicos','Orden: 15/01/2024, 08/04/2024, 23/05/2024, 23/06/2025, 24/10/2025. Se compara primero el año, luego el mes y por último el día.',null),
+('admin-navarra:28-c94ddea960','admin-navarra',28,'Ordenadas de la más antigua a la más reciente, ¿qué fecha ocupa el segundo lugar? 19/11/2027, 13/12/2026, 11/09/2026, 15/06/2026, 23/09/2027','["19/11/2027", "13/12/2026", "15/06/2026", "11/09/2026"]'::jsonb,3,'Psicotécnicos','Orden: 15/06/2026, 11/09/2026, 13/12/2026, 23/09/2027, 19/11/2027. Se compara primero el año, luego el mes y por último el día.',null),
+('admin-navarra:28-d87e6022fb','admin-navarra',28,'Ordenadas de la más antigua a la más reciente, ¿qué fecha ocupa el cuarto lugar? 27/09/2026, 18/05/2025, 25/09/2026, 26/08/2025, 11/03/2025','["25/09/2026", "27/09/2026", "11/03/2025", "26/08/2025"]'::jsonb,0,'Psicotécnicos','Orden: 11/03/2025, 18/05/2025, 26/08/2025, 25/09/2026, 27/09/2026. Se compara primero el año, luego el mes y por último el día.',null),
+('admin-navarra:28-6e1a73c8ce','admin-navarra',28,'Ordenadas de la más antigua a la más reciente, ¿qué fecha ocupa el tercer lugar? 24/09/2027, 10/12/2026, 01/09/2026, 19/06/2026, 25/10/2027','["10/12/2026", "24/09/2027", "19/06/2026", "25/10/2027"]'::jsonb,0,'Psicotécnicos','Orden: 19/06/2026, 01/09/2026, 10/12/2026, 24/09/2027, 25/10/2027. Se compara primero el año, luego el mes y por último el día.',null),
+('admin-navarra:28-7c6666abeb','admin-navarra',28,'Ordenadas de la más antigua a la más reciente, ¿qué fecha ocupa el cuarto lugar? 14/07/2025, 14/12/2026, 12/07/2026, 27/06/2026, 10/09/2025','["27/06/2026", "14/07/2025", "12/07/2026", "14/12/2026"]'::jsonb,2,'Psicotécnicos','Orden: 14/07/2025, 10/09/2025, 27/06/2026, 12/07/2026, 14/12/2026. Se compara primero el año, luego el mes y por último el día.',null),
+('admin-navarra:28-e27aaeb9a8','admin-navarra',28,'Ordenadas de la más antigua a la más reciente, ¿qué fecha ocupa el tercer lugar? 15/04/2026, 14/07/2026, 02/02/2026, 04/04/2027, 19/11/2026','["14/07/2026", "15/04/2026", "02/02/2026", "19/11/2026"]'::jsonb,0,'Psicotécnicos','Orden: 02/02/2026, 15/04/2026, 14/07/2026, 19/11/2026, 04/04/2027. Se compara primero el año, luego el mes y por último el día.',null),
+('admin-navarra:28-222c9c44d4','admin-navarra',28,'Ordenadas de la más antigua a la más reciente, ¿qué fecha ocupa el tercer lugar? 15/07/2025, 26/01/2025, 22/12/2025, 15/06/2025, 25/06/2025','["15/06/2025", "25/06/2025", "26/01/2025", "15/07/2025"]'::jsonb,1,'Psicotécnicos','Orden: 26/01/2025, 15/06/2025, 25/06/2025, 15/07/2025, 22/12/2025. Se compara primero el año, luego el mes y por último el día.',null),
+('admin-navarra:28-d959f923ed','admin-navarra',28,'Ordenadas de la más antigua a la más reciente, ¿qué fecha ocupa el cuarto lugar? 03/08/2025, 22/09/2024, 22/11/2024, 19/08/2024, 25/05/2024','["03/08/2025", "25/05/2024", "22/11/2024", "22/09/2024"]'::jsonb,2,'Psicotécnicos','Orden: 25/05/2024, 19/08/2024, 22/09/2024, 22/11/2024, 03/08/2025. Se compara primero el año, luego el mes y por último el día.',null),
+('admin-navarra:28-6209bdca7f','admin-navarra',28,'Ordenadas de la más antigua a la más reciente, ¿qué fecha ocupa el cuarto lugar? 05/11/2026, 24/04/2025, 23/04/2025, 07/10/2025, 22/02/2026','["23/04/2025", "07/10/2025", "22/02/2026", "24/04/2025"]'::jsonb,2,'Psicotécnicos','Orden: 23/04/2025, 24/04/2025, 07/10/2025, 22/02/2026, 05/11/2026. Se compara primero el año, luego el mes y por último el día.',null),
+('admin-navarra:28-27c7390f61','admin-navarra',28,'Ordenadas de la más antigua a la más reciente, ¿qué fecha ocupa el tercer lugar? 01/11/2025, 24/07/2025, 02/07/2025, 01/04/2025, 05/12/2026','["01/04/2025", "02/07/2025", "24/07/2025", "05/12/2026"]'::jsonb,2,'Psicotécnicos','Orden: 01/04/2025, 02/07/2025, 24/07/2025, 01/11/2025, 05/12/2026. Se compara primero el año, luego el mes y por último el día.',null),
+('admin-navarra:28-3f49eddee7','admin-navarra',28,'Ordenadas de la más antigua a la más reciente, ¿qué fecha ocupa el tercer lugar? 02/02/2026, 20/03/2025, 18/09/2025, 25/02/2025, 02/09/2026','["18/09/2025", "25/02/2025", "02/02/2026", "20/03/2025"]'::jsonb,0,'Psicotécnicos','Orden: 25/02/2025, 20/03/2025, 18/09/2025, 02/02/2026, 02/09/2026. Se compara primero el año, luego el mes y por último el día.',null),
+('admin-navarra:28-eb39b61bf8','admin-navarra',28,'Ordenadas de la más antigua a la más reciente, ¿qué fecha ocupa el cuarto lugar? 19/03/2027, 18/02/2026, 07/03/2026, 09/02/2026, 18/07/2026','["09/02/2026", "19/03/2027", "18/07/2026", "18/02/2026"]'::jsonb,2,'Psicotécnicos','Orden: 09/02/2026, 18/02/2026, 07/03/2026, 18/07/2026, 19/03/2027. Se compara primero el año, luego el mes y por último el día.',null),
+('admin-navarra:28-549f71b3f5','admin-navarra',28,'Ordenadas de la más antigua a la más reciente, ¿qué fecha ocupa el segundo lugar? 28/09/2024, 07/12/2024, 15/06/2024, 22/02/2024, 19/04/2024','["19/04/2024", "28/09/2024", "07/12/2024", "15/06/2024"]'::jsonb,0,'Psicotécnicos','Orden: 22/02/2024, 19/04/2024, 15/06/2024, 28/09/2024, 07/12/2024. Se compara primero el año, luego el mes y por último el día.',null),
+('admin-navarra:28-77bcdd05d6','admin-navarra',28,'Ordenadas de la más antigua a la más reciente, ¿qué fecha ocupa el tercer lugar? 14/11/2027, 08/01/2026, 13/06/2026, 20/04/2027, 16/11/2027','["20/04/2027", "16/11/2027", "13/06/2026", "08/01/2026"]'::jsonb,0,'Psicotécnicos','Orden: 08/01/2026, 13/06/2026, 20/04/2027, 14/11/2027, 16/11/2027. Se compara primero el año, luego el mes y por último el día.',null),
+('admin-navarra:28-a62f055b6f','admin-navarra',28,'Ordenados de menor a mayor, ¿qué número de expediente ocupa el cuarto lugar? 2026/09175, 2026/07159, 2026/05719, 2026/05197, 2026/07591','["2026/05197", "2026/05719", "2026/07591", "2026/09175"]'::jsonb,2,'Psicotécnicos','Orden: 2026/05197, 2026/05719, 2026/07159, 2026/07591, 2026/09175.',null),
+('admin-navarra:28-7fa7580072','admin-navarra',28,'Ordenados de menor a mayor, ¿qué número de expediente ocupa el cuarto lugar? 2025/08973, 2025/09738, 2025/09873, 2025/03897, 2025/03789','["2025/03789", "2025/09738", "2025/08973", "2025/09873"]'::jsonb,1,'Psicotécnicos','Orden: 2025/03789, 2025/03897, 2025/08973, 2025/09738, 2025/09873.',null),
+('admin-navarra:28-4e515ba39b','admin-navarra',28,'Ordenados de mayor a menor, ¿qué número de expediente ocupa el tercer lugar? 2026/05179, 2026/07195, 2026/01759, 2026/09157, 2026/09517','["2026/09157", "2026/07195", "2026/01759", "2026/05179"]'::jsonb,1,'Psicotécnicos','Orden: 2026/09517, 2026/09157, 2026/07195, 2026/05179, 2026/01759.',null),
+('admin-navarra:28-cd168d3c30','admin-navarra',28,'Ordenados de mayor a menor, ¿qué número de expediente ocupa el tercer lugar? 2025/08524, 2025/04528, 2025/02548, 2025/04852, 2025/08425','["2025/08425", "2025/08524", "2025/04852", "2025/04528"]'::jsonb,2,'Psicotécnicos','Orden: 2025/08524, 2025/08425, 2025/04852, 2025/04528, 2025/02548.',null),
+('admin-navarra:28-e0a19a449d','admin-navarra',28,'Ordenados de menor a mayor, ¿qué número de expediente ocupa el tercer lugar? 2026/04206, 2026/06420, 2026/06204, 2026/00246, 2026/06240','["2026/00246", "2026/06204", "2026/06240", "2026/06420"]'::jsonb,1,'Psicotécnicos','Orden: 2026/00246, 2026/04206, 2026/06204, 2026/06240, 2026/06420.',null),
+('admin-navarra:28-1a5c1a5349','admin-navarra',28,'Ordenados de menor a mayor, ¿qué número de expediente ocupa el tercer lugar? 2025/01597, 2025/01759, 2025/09175, 2025/09751, 2025/09517','["2025/01759", "2025/09175", "2025/09751", "2025/09517"]'::jsonb,1,'Psicotécnicos','Orden: 2025/01597, 2025/01759, 2025/09175, 2025/09517, 2025/09751.',null),
+('admin-navarra:28-a0f371ab3b','admin-navarra',28,'Ordenados de menor a mayor, ¿qué número de expediente ocupa el tercer lugar? 2025/09840, 2025/04809, 2025/09084, 2025/00984, 2025/04980','["2025/04809", "2025/04980", "2025/09840", "2025/09084"]'::jsonb,1,'Psicotécnicos','Orden: 2025/00984, 2025/04809, 2025/04980, 2025/09084, 2025/09840.',null),
+('admin-navarra:28-2c68cc0c50','admin-navarra',28,'Ordenados de mayor a menor, ¿qué número de expediente ocupa el cuarto lugar? 2025/06028, 2025/06820, 2025/06802, 2025/00682, 2025/00628','["2025/00628", "2025/06028", "2025/00682", "2025/06802"]'::jsonb,2,'Psicotécnicos','Orden: 2025/06820, 2025/06802, 2025/06028, 2025/00682, 2025/00628.',null),
+('admin-navarra:28-f54c85226e','admin-navarra',28,'Ordenados de mayor a menor, ¿qué número de expediente ocupa el tercer lugar? 2025/07591, 2025/05197, 2025/05971, 2025/07915, 2025/09715','["2025/07591", "2025/05971", "2025/09715", "2025/05197"]'::jsonb,0,'Psicotécnicos','Orden: 2025/09715, 2025/07915, 2025/07591, 2025/05971, 2025/05197.',null),
+('admin-navarra:28-53bf093379','admin-navarra',28,'Ordenados de mayor a menor, ¿qué número de expediente ocupa el tercer lugar? 2025/02507, 2025/05027, 2025/07502, 2025/00527, 2025/00572','["2025/07502", "2025/00572", "2025/00527", "2025/02507"]'::jsonb,3,'Psicotécnicos','Orden: 2025/07502, 2025/05027, 2025/02507, 2025/00572, 2025/00527.',null),
+('admin-navarra:28-f69d0bfa27','admin-navarra',28,'Ordenados de menor a mayor, ¿qué número de expediente ocupa el cuarto lugar? 2026/09412, 2026/02941, 2026/09214, 2026/09124, 2026/09421','["2026/09214", "2026/09124", "2026/09421", "2026/09412"]'::jsonb,3,'Psicotécnicos','Orden: 2026/02941, 2026/09124, 2026/09214, 2026/09412, 2026/09421.',null),
+('admin-navarra:28-a0bd0e42b2','admin-navarra',28,'Ordenados de mayor a menor, ¿qué número de expediente ocupa el cuarto lugar? 2025/09135, 2025/05193, 2025/03159, 2025/09351, 2025/05391','["2025/05391", "2025/09351", "2025/05193", "2025/03159"]'::jsonb,2,'Psicotécnicos','Orden: 2025/09351, 2025/09135, 2025/05391, 2025/05193, 2025/03159.',null),
+('admin-navarra:28-677828edd0','admin-navarra',28,'Clave:
+Z | S | I | O | P | L | A
+8 | 3 | 4 | 1 | 6 | 2 | 5
+Con esta clave, ¿cómo se escribe la palabra PLAZO?','["62581", "22581", "62851", "64581"]'::jsonb,0,'Psicotécnicos','Letra a letra: P=6, L=2, A=5, Z=8, O=1 → 62581.',null),
+('admin-navarra:28-0999d09881','admin-navarra',28,'Clave:
+M | R | O | U | N | A | G
+9 | 5 | 6 | 1 | 2 | 7 | 0
+Con esta clave, ¿qué palabra corresponde al código 26597?','["NORMA", "NOMRA", "NORAA", "NGRMA"]'::jsonb,0,'Psicotécnicos','Cifra a cifra: 2=N, 6=O, 5=R, 9=M, 7=A → NORMA.',null),
+('admin-navarra:28-6cdf8406fd','admin-navarra',28,'Clave:
+I | C | O | H | E | R | S | T
+1 | 7 | 5 | 9 | 8 | 2 | 4 | 6
+Con esta clave, ¿cómo se escribe la palabra CORTES?','["756284", "752684", "752648", "752644"]'::jsonb,1,'Psicotécnicos','Letra a letra: C=7, O=5, R=2, T=6, E=8, S=4 → 752684.',null),
+('admin-navarra:28-7385d36d6b','admin-navarra',28,'Clave:
+A | D | E | I | N | S | O | G
+8 | 7 | 6 | 2 | 1 | 3 | 5 | 0
+Con esta clave, ¿qué palabra corresponde al código 361875?','["SNEADO", "SENADO", "SENAGO", "SENAOD"]'::jsonb,1,'Psicotécnicos','Cifra a cifra: 3=S, 6=E, 1=N, 8=A, 7=D, 5=O → SENADO.',null),
+('admin-navarra:28-6ecbd0a471','admin-navarra',28,'Clave:
+Z | E | D | R | U | O | T | C
+6 | 8 | 3 | 2 | 4 | 9 | 7 | 0
+Con esta clave, ¿cómo se escribe la palabra DECRETO?','["6802879", "3802879", "3892879", "3802899"]'::jsonb,1,'Psicotécnicos','Letra a letra: D=3, E=8, C=0, R=2, E=8, T=7, O=9 → 3802879.',null),
+('admin-navarra:28-dda18e3924','admin-navarra',28,'Clave:
+F | A | R | O | I | N | M
+3 | 2 | 9 | 6 | 1 | 0 | 7
+Con esta clave, ¿qué palabra corresponde al código 31972?','["AIRMA", "FARMA", "FIRMA", "IFRMA"]'::jsonb,2,'Psicotécnicos','Cifra a cifra: 3=F, 1=I, 9=R, 7=M, 2=A → FIRMA.',null),
+('admin-navarra:28-babb662aba','admin-navarra',28,'Clave:
+P | L | H | E | S | O
+4 | 0 | 3 | 5 | 6 | 1
+Con esta clave, ¿cómo se escribe la palabra SELLO?','["15001", "65010", "56001", "65001"]'::jsonb,3,'Psicotécnicos','Letra a letra: S=6, E=5, L=0, L=0, O=1 → 65001.',null),
+('admin-navarra:28-679b0d8596','admin-navarra',28,'Clave:
+E | C | U | T | S | O | D | R
+5 | 0 | 8 | 6 | 1 | 2 | 4 | 9
+Con esta clave, ¿qué palabra corresponde al código 9508912?','["RDCURSO", "RECURSO", "RECUUSO", "RERURSO"]'::jsonb,1,'Psicotécnicos','Cifra a cifra: 9=R, 5=E, 0=C, 8=U, 9=R, 1=S, 2=O → RECURSO.',null),
+('admin-navarra:28-4fe4df3e05','admin-navarra',28,'Clave:
+T | R | E | I | M | B | A | L
+2 | 1 | 8 | 4 | 5 | 6 | 3 | 0
+Con esta clave, ¿cómo se escribe la palabra TRAMITE?','["2135482", "2315428", "2153428", "2135428"]'::jsonb,3,'Psicotécnicos','Letra a letra: T=2, R=1, A=3, M=5, I=4, T=2, E=8 → 2135428.',null),
+('admin-navarra:28-880bb9d67d','admin-navarra',28,'Clave:
+I | R | O | A | H | C | E | V | L
+2 | 8 | 7 | 9 | 5 | 0 | 4 | 1 | 3
+Con esta clave, ¿qué palabra corresponde al código 9805217?','["ARCHVIO", "ARCIHVO", "ARCHIVO", "AICHIVO"]'::jsonb,2,'Psicotécnicos','Cifra a cifra: 9=A, 8=R, 0=C, 5=H, 2=I, 1=V, 7=O → ARCHIVO.',null),
+('admin-navarra:28-191bb8bb52','admin-navarra',28,'Clave:
+A | O | S | H | T | C
+2 | 9 | 6 | 5 | 4 | 3
+Con esta clave, ¿cómo se escribe la palabra ACTAS?','["23426", "25426", "23226", "32426"]'::jsonb,0,'Psicotécnicos','Letra a letra: A=2, C=3, T=4, A=2, S=6 → 23426.',null),
+('admin-navarra:28-4a133a1711','admin-navarra',28,'Clave:
+S | L | E | Y | I
+4 | 8 | 6 | 9 | 2
+Con esta clave, ¿qué palabra corresponde al código 869?','["LYY", "LEY", "ELY", "SEY"]'::jsonb,1,'Psicotécnicos','Cifra a cifra: 8=L, 6=E, 9=Y → LEY.',null),
+('admin-navarra:28-0a276c7e18','admin-navarra',28,'Clave:
+N | L | E | O | S | P | C
+5 | 2 | 9 | 3 | 0 | 4 | 7
+Con esta clave, ¿cómo se escribe la palabra PLENO?','["42593", "24953", "42935", "42953"]'::jsonb,3,'Psicotécnicos','Letra a letra: P=4, L=2, E=9, N=5, O=3 → 42953.',null)
+on conflict (id) do update set oposicion=excluded.oposicion,tema=excluded.tema,pregunta=excluded.pregunta,opciones=excluded.opciones,correcta=excluded.correcta,articulo=excluded.articulo,explicacion=excluded.explicacion,examen=excluded.examen;
+insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,articulo,explicacion,examen) values
+('admin-navarra:28-181a32279b','admin-navarra',28,'Clave:
+L | N | I | O | C | U | M
+5 | 1 | 8 | 0 | 9 | 2 | 7
+Con esta clave, ¿qué palabra corresponde al código 709801?','["MOCION", "MCOION", "MOOION", "UOCION"]'::jsonb,0,'Psicotécnicos','Cifra a cifra: 7=M, 0=O, 9=C, 8=I, 0=O, 1=N → MOCION.',null),
+('admin-navarra:28-4cb9f8c68d','admin-navarra',28,'Clave:
+J | O | S | I | E | C | Z | N
+3 | 9 | 5 | 1 | 8 | 0 | 6 | 4
+Con esta clave, ¿cómo se escribe la palabra CONSEJO?','["0945839", "6945839", "9045839", "0945819"]'::jsonb,0,'Psicotécnicos','Letra a letra: C=0, O=9, N=4, S=5, E=8, J=3, O=9 → 0945839.',null),
+('admin-navarra:28-a8199b6a94','admin-navarra',28,'Clave:
+G | O | D | R | N | E | H
+5 | 4 | 0 | 6 | 8 | 7 | 2
+Con esta clave, ¿qué palabra corresponde al código 46078?','["ORNEN", "ORDNE", "OREDN", "ORDEN"]'::jsonb,3,'Psicotécnicos','Cifra a cifra: 4=O, 6=R, 0=D, 7=E, 8=N → ORDEN.',null),
+('admin-navarra:28-cf694da593','admin-navarra',28,'Clave:
+O | S | C | D | T | N | E
+4 | 5 | 3 | 9 | 8 | 2 | 0
+Con esta clave, ¿cómo se escribe la palabra CENSO?','["32054", "30454", "38254", "30254"]'::jsonb,3,'Psicotécnicos','Letra a letra: C=3, E=0, N=2, S=5, O=4 → 30254.',null),
+('admin-navarra:28-30aa559c30','admin-navarra',28,'Clave:
+S | A | T | F | R
+8 | 5 | 0 | 2 | 9
+Con esta clave, ¿qué palabra corresponde al código 0585?','["TASA", "ATSA", "SASA", "TAAS"]'::jsonb,0,'Psicotécnicos','Cifra a cifra: 0=T, 5=A, 8=S, 5=A → TASA.',null),
+('admin-navarra:28-6d3c947719','admin-navarra',28,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? F, G, I, L, O, …','["R", "U", "T", "S"]'::jsonb,2,'Psicotécnicos','Los saltos aumentan de uno en uno (se avanzan 1, 2, 3, 4 letras…); ahora toca avanzar 5: tras la O viene la T.',null),
+('admin-navarra:28-6eec16a56b','admin-navarra',28,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? D, E, G, J, N, …','["P", "R", "Q", "S"]'::jsonb,1,'Psicotécnicos','Los saltos aumentan de uno en uno (se avanzan 1, 2, 3, 4 letras…); ahora toca avanzar 5: tras la N viene la R.',null),
+('admin-navarra:28-2cb3341ab9','admin-navarra',28,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? B, C, E, H, L, …','["O", "Q", "Ñ", "P"]'::jsonb,3,'Psicotécnicos','Los saltos aumentan de uno en uno (se avanzan 1, 2, 3, 4 letras…); ahora toca avanzar 5: tras la L viene la P.',null),
+('admin-navarra:28-ee1440cfac','admin-navarra',28,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? A, B, D, G, K, …','["N", "O", "P", "Ñ"]'::jsonb,1,'Psicotécnicos','Los saltos aumentan de uno en uno (se avanzan 1, 2, 3, 4 letras…); ahora toca avanzar 5: tras la K viene la O.',null),
+('admin-navarra:28-d56990f519','admin-navarra',28,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? E, F, H, K, Ñ, …','["Q", "R", "T", "S"]'::jsonb,3,'Psicotécnicos','Los saltos aumentan de uno en uno (se avanzan 1, 2, 3, 4 letras…); ahora toca avanzar 5: tras la Ñ viene la S.',null),
+('admin-navarra:28-635e09eb3a','admin-navarra',28,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? X, V, T, R, P, …','["N", "Q", "Ñ", "O"]'::jsonb,2,'Psicotécnicos','Se retroceden 2 letras cada vez: antes de la P, contando hacia atrás 2, está la Ñ. Recuerda la Ñ.',null),
+('admin-navarra:28-32c64f95d8','admin-navarra',28,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? U, S, Q, O, N, …','["L", "K", "M", "Ñ"]'::jsonb,0,'Psicotécnicos','Se retroceden 2 letras cada vez: antes de la N, contando hacia atrás 2, está la L. Recuerda la Ñ.',null),
+('admin-navarra:28-286aeb101a','admin-navarra',28,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? W, T, Q, Ñ, L, …','["H", "I", "J", "M"]'::jsonb,1,'Psicotécnicos','Se retroceden 3 letras cada vez: antes de la L, contando hacia atrás 3, está la I. Recuerda la Ñ.',null),
+('admin-navarra:28-d229380d85','admin-navarra',28,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? W, U, S, Q, O, …','["M", "N", "P", "Ñ"]'::jsonb,1,'Psicotécnicos','Se retroceden 2 letras cada vez: antes de la O, contando hacia atrás 2, está la N. Recuerda la Ñ.',null),
+('admin-navarra:28-641e302771','admin-navarra',28,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? R, P, Ñ, M, K, …','["J", "I", "H", "L"]'::jsonb,1,'Psicotécnicos','Se retroceden 2 letras cada vez: antes de la K, contando hacia atrás 2, está la I. Recuerda la Ñ.',null),
+('admin-navarra:28-0d4bacd040','admin-navarra',28,'Teniendo en cuenta el alfabeto español (con la Ñ), ¿qué letra continúa la serie? Z, X, V, T, R, …','["S", "O", "Q", "P"]'::jsonb,3,'Psicotécnicos','Se retroceden 2 letras cada vez: antes de la R, contando hacia atrás 2, está la P. Recuerda la Ñ.',null),
+('admin-navarra:28-8bf57bcb17','admin-navarra',28,'¿Qué número continúa la serie? 6, 12, 17, 34, 39, 78, …','["151", "156", "158", "161"]'::jsonb,1,'Psicotécnicos','Se alternan dos operaciones: multiplicar por 2 y sumar 5. Tras sumar 5 toca multiplicar: 78 × 2 = 156.',null),
+('admin-navarra:28-df74dfd4ee','admin-navarra',28,'¿Qué número continúa la serie? 4, 12, 16, 48, 52, 156, …','["468", "472", "471", "160"]'::jsonb,0,'Psicotécnicos','Se alternan dos operaciones: multiplicar por 3 y sumar 4. Tras sumar 4 toca multiplicar: 156 × 3 = 468.',null),
+('admin-navarra:28-02bf0f5f50','admin-navarra',28,'¿Qué número continúa la serie? 3, 6, 7, 14, 15, 30, …','["59", "62", "31", "60"]'::jsonb,3,'Psicotécnicos','Se alternan dos operaciones: multiplicar por 2 y sumar 1. Tras sumar 1 toca multiplicar: 30 × 2 = 60.',null),
+('admin-navarra:28-cd17cef93e','admin-navarra',28,'¿Qué número continúa la serie? 6, 18, 19, 57, 58, 174, …','["525", "522", "523", "521"]'::jsonb,1,'Psicotécnicos','Se alternan dos operaciones: multiplicar por 3 y sumar 1. Tras sumar 1 toca multiplicar: 174 × 3 = 522.',null),
+('admin-navarra:28-21c30ece7c','admin-navarra',28,'¿Qué número continúa la serie? 5, 10, 12, 24, 26, 52, …','["54", "104", "106", "102"]'::jsonb,1,'Psicotécnicos','Se alternan dos operaciones: multiplicar por 2 y sumar 2. Tras sumar 2 toca multiplicar: 52 × 2 = 104.',null),
+('admin-navarra:28-9a94eeba60','admin-navarra',28,'¿Qué número continúa la serie? 1, 3, 5, 15, 17, 51, …','["156", "153", "53", "155"]'::jsonb,1,'Psicotécnicos','Se alternan dos operaciones: multiplicar por 3 y sumar 2. Tras sumar 2 toca multiplicar: 51 × 3 = 153.',null),
+('admin-navarra:28-8df0a8ed12','admin-navarra',28,'¿Qué número continúa la serie? 1, 3, 7, 21, 25, 75, …','["225", "229", "79", "221"]'::jsonb,0,'Psicotécnicos','Se alternan dos operaciones: multiplicar por 3 y sumar 4. Tras sumar 4 toca multiplicar: 75 × 3 = 225.',null),
+('admin-navarra:28-4ee5d5f2cd','admin-navarra',28,'¿Qué número continúa la serie? 21, 31, 28, 38, 35, 45, 42, …','["55", "51", "39", "52"]'::jsonb,3,'Psicotécnicos','Se alterna sumar 10 y restar 3. Ahora toca sumar: 42 + 10 = 52.',null),
+('admin-navarra:28-50f1691a71','admin-navarra',28,'¿Qué número continúa la serie? 26, 37, 31, 42, 36, 47, 41, …','["53", "52", "40", "58"]'::jsonb,1,'Psicotécnicos','Se alterna sumar 11 y restar 6. Ahora toca sumar: 41 + 11 = 52.',null),
+('admin-navarra:28-d309c87c33','admin-navarra',28,'¿Qué número continúa la serie? 26, 36, 29, 39, 32, 42, 35, …','["31", "46", "44", "45"]'::jsonb,3,'Psicotécnicos','Se alterna sumar 10 y restar 7. Ahora toca sumar: 35 + 10 = 45.',null),
+('admin-navarra:28-b42924cff1','admin-navarra',28,'¿Qué número continúa la serie? 17, 21, 18, 22, 19, 23, 20, …','["18", "23", "17", "24"]'::jsonb,3,'Psicotécnicos','Se alterna sumar 4 y restar 3. Ahora toca sumar: 20 + 4 = 24.',null),
+('admin-navarra:28-38f640e669','admin-navarra',28,'¿Qué número continúa la serie? 22, 32, 27, 37, 32, 42, 37, …','["46", "32", "52", "47"]'::jsonb,3,'Psicotécnicos','Se alterna sumar 10 y restar 5. Ahora toca sumar: 37 + 10 = 47.',null),
+('admin-navarra:28-24a0a86d47','admin-navarra',28,'¿Qué número continúa la serie? 6, 12, 8, 14, 10, 16, 12, …','["19", "10", "8", "18"]'::jsonb,3,'Psicotécnicos','Se alterna sumar 6 y restar 4. Ahora toca sumar: 12 + 6 = 18.',null),
+('admin-navarra:28-8a30534393','admin-navarra',28,'¿Qué número continúa la serie? 21, 26, 25, 30, 29, 34, 33, …','["38", "32", "39", "37"]'::jsonb,0,'Psicotécnicos','Se alterna sumar 5 y restar 1. Ahora toca sumar: 33 + 5 = 38.',null),
 ('admin-navarra:28-c0ef1d2e67','admin-navarra',28,'¿Qué número continúa la serie? 20, 24, 21, 25, 22, 26, 23, …','["26", "20", "27", "30"]'::jsonb,2,'Psicotécnicos','Se alterna sumar 4 y restar 3. Ahora toca sumar: 23 + 4 = 27.',null),
 ('admin-navarra:28-da7129edcf','admin-navarra',28,'¿Qué número continúa la serie? 13, 14, 16, 20, 28, 44, …','["77", "76", "60", "84"]'::jsonb,1,'Psicotécnicos','Las diferencias se duplican (1, 2, 4, 8, 16…); la siguiente es 32: 44 + 32 = 76.',null),
 ('admin-navarra:28-1229befbbb','admin-navarra',28,'¿Qué número continúa la serie? 16, 17, 19, 23, 31, 47, …','["80", "79", "77", "63"]'::jsonb,1,'Psicotécnicos','Las diferencias se duplican (1, 2, 4, 8, 16…); la siguiente es 32: 47 + 32 = 79.',null),
@@ -223,7 +831,9 @@ Patrimonio | 2 | B | de la 8 a la 23
 Becas | 2 | C | de la 5 a la 16
 Urbanismo | 3 | A | de la 6 a la 12
 Tributos | 3 | B | de la 1 a la 10
-¿Qué código corresponde a un expediente de Patrimonio guardado en su estantería n.º 19?','["2-B-19", "B-2-19", "2-C-19", "1-B-19"]'::jsonb,0,'Psicotécnicos','Patrimonio está en la planta 2, pasillo B: 2-B-19.',null),
+¿Qué código corresponde a un expediente de Patrimonio guardado en su estantería n.º 19?','["2-B-19", "B-2-19", "2-C-19", "1-B-19"]'::jsonb,0,'Psicotécnicos','Patrimonio está en la planta 2, pasillo B: 2-B-19.',null)
+on conflict (id) do update set oposicion=excluded.oposicion,tema=excluded.tema,pregunta=excluded.pregunta,opciones=excluded.opciones,correcta=excluded.correcta,articulo=excluded.articulo,explicacion=excluded.explicacion,examen=excluded.examen;
+insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,articulo,explicacion,examen) values
 ('admin-navarra:28-feaac4679e','admin-navarra',28,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
 Materia | Planta | Pasillo | Estanterías
 Nóminas | 1 | B | de la 3 a la 9
@@ -486,9 +1096,7 @@ Contratación pública | 48 | 44 | 11 | 30
 Atención al público | 36 | 36 | 9 | 40
 Protección de datos | 20 | 12 | 6 | 25
 Inglés | 24 | 12 | 3 | 15
-¿Qué porcentaje de los inscritos aprobó Protección de datos?','["50 %", "75 %", "30 %", "25 %"]'::jsonb,0,'Psicotécnicos','6 / 12 × 100 = 50 %.',null)
-on conflict (id) do update set oposicion=excluded.oposicion,tema=excluded.tema,pregunta=excluded.pregunta,opciones=excluded.opciones,correcta=excluded.correcta,articulo=excluded.articulo,explicacion=excluded.explicacion,examen=excluded.examen;
-insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,articulo,explicacion,examen) values
+¿Qué porcentaje de los inscritos aprobó Protección de datos?','["50 %", "75 %", "30 %", "25 %"]'::jsonb,0,'Psicotécnicos','6 / 12 × 100 = 50 %.',null),
 ('admin-navarra:28-f5b80c80e9','admin-navarra',28,'La tabla recoge los cursos de formación de una consejería:
 Curso | Plazas | Inscritos | Aprobados | Horas
 Excel avanzado | 24 | 16 | 4 | 20
@@ -1174,233 +1782,5 @@ Sanidad | 3
 ('admin-navarra:28-0715527827','admin-navarra',28,'En una caja hay 2 bolas rojas, 7 azules y 3 verdes. Si se saca una al azar, ¿qué probabilidad hay de que sea verde?','["3/4", "3/13", "1/4", "1/3"]'::jsonb,2,'Psicotécnicos','Casos favorables / casos posibles = 3 / 12 = 1/4.',null),
 ('admin-navarra:28-8628850884','admin-navarra',28,'En una caja hay 3 bolas rojas, 5 azules y 8 verdes. Si se saca una al azar, ¿qué probabilidad hay de que sea azul?','["3/8", "5/11", "5/16", "11/16"]'::jsonb,2,'Psicotécnicos','Casos favorables / casos posibles = 5 / 16.',null),
 ('admin-navarra:28-157a3c68c9','admin-navarra',28,'En una caja hay 2 bolas rojas, 5 azules y 1 bola verde. Si se saca una al azar, ¿qué probabilidad hay de que sea roja?','["3/4", "1/4", "3/8", "1/3"]'::jsonb,1,'Psicotécnicos','Casos favorables / casos posibles = 2 / 8 = 1/4.',null),
-('admin-navarra:28-2d6eac6d37','admin-navarra',28,'Al lanzar un dado normal de seis caras, ¿qué probabilidad hay de sacar un número par?','["3/5", "1/2", "1/6", "2/3"]'::jsonb,1,'Psicotécnicos','Hay 3 casos favorables (2, 4 y 6) de 6 posibles: 3/6 = 1/2.',null),
-('admin-navarra:28-f9ac3f36ca','admin-navarra',28,'Al lanzar un dado normal de seis caras, ¿qué probabilidad hay de sacar un número mayor que 4?','["2/3", "1/2", "1/3", "2/5"]'::jsonb,2,'Psicotécnicos','Hay 2 casos favorables (5 y 6) de 6 posibles: 2/6 = 1/3.',null),
-('admin-navarra:28-d4ca43c6fa','admin-navarra',28,'Al lanzar un dado normal de seis caras, ¿qué probabilidad hay de sacar un múltiplo de 3?','["2/3", "2/5", "1/3", "1/2"]'::jsonb,2,'Psicotécnicos','Hay 2 casos favorables (3 y 6) de 6 posibles: 2/6 = 1/3.',null),
-('admin-navarra:28-ea40548c6b','admin-navarra',28,'Al lanzar un dado normal de seis caras, ¿qué probabilidad hay de sacar un número menor que 3?','["2/5", "1/3", "2/3", "1/2"]'::jsonb,1,'Psicotécnicos','Hay 2 casos favorables (1 y 2) de 6 posibles: 2/6 = 1/3.',null),
-('admin-navarra:28-943910773e','admin-navarra',28,'Al lanzar un dado normal de seis caras, ¿qué probabilidad hay de sacar un número primo?','["3/5", "2/3", "1/6", "1/2"]'::jsonb,3,'Psicotécnicos','Hay 3 casos favorables (2, 3 y 5) de 6 posibles: 3/6 = 1/2.',null),
-('admin-navarra:28-fa1bcf80a9','admin-navarra',28,'Al lanzar un dado normal de seis caras, ¿qué probabilidad hay de sacar un 6?','["1/3", "5/6", "1/5", "1/6"]'::jsonb,3,'Psicotécnicos','Hay 1 caso favorable (solo el 6) de 6 posibles: 1/6.',null),
-('admin-navarra:28-a9c0958ed9','admin-navarra',28,'Se lanzan dos monedas. ¿Qué probabilidad hay de que salgan dos caras?','["3/4", "1/4", "1/2", "1/3"]'::jsonb,1,'Psicotécnicos','Los resultados posibles son cara-cara, cara-cruz, cruz-cara y cruz-cruz; solo uno es favorable: 1/4.',null),
-('admin-navarra:28-0bd2d46770','admin-navarra',28,'Se lanzan dos monedas. ¿Qué probabilidad hay de que salga al menos una cruz?','["1/2", "2/3", "1/4", "3/4"]'::jsonb,3,'Psicotécnicos','De los 4 resultados (CC, CX, XC, XX) tres tienen alguna cruz: 3/4.',null),
-('admin-navarra:28-729043a7de','admin-navarra',28,'Se lanzan dos dados. ¿Qué probabilidad hay de que sumen 7?','["1/6", "1/12", "1/9", "7/36"]'::jsonb,0,'Psicotécnicos','Hay 6 combinaciones que suman 7 (1-6, 2-5, 3-4, 4-3, 5-2, 6-1) de 36 posibles: 6/36 = 1/6.',null),
-('admin-navarra:28-3a552bcfec','admin-navarra',28,'Clave:
-I | G | H | D | T | L
-0101 | 1011 | 0100 | 0111 | 0001 | 1110
-Según la clave, ¿qué letras corresponden a la cadena 0001 0001 1110 0001?','["DTLT", "TDLT", "TLTT", "TTLT"]'::jsonb,3,'Psicotécnicos','Grupo a grupo: 0001=T, 0001=T, 1110=L, 0001=T → TTLT.',null),
-('admin-navarra:28-8eff1ff69c','admin-navarra',28,'Clave:
-D | M | A | J | C | T
-1010 | 0010 | 1100 | 1110 | 0101 | 0100
-Según la clave, ¿qué cadena corresponde a las letras TCTJ?','["0100 0101 0100 1010", "0101 0100 0100 1110", "0100 1010 0100 1110", "0100 0101 0100 1110"]'::jsonb,3,'Psicotécnicos','Letra a letra: T=0100, C=0101, T=0100, J=1110 → 0100 0101 0100 1110.',null),
-('admin-navarra:28-5139b1aee8','admin-navarra',28,'Clave:
-F | J | B | O | R | C
-1100 | 1110 | 0000 | 0101 | 1011 | 0100
-Según la clave, ¿qué letras corresponden a la cadena 0000 0100 0000 1100?','["BRBF", "BCBF", "BFBF", "BBCF"]'::jsonb,1,'Psicotécnicos','Grupo a grupo: 0000=B, 0100=C, 0000=B, 1100=F → BCBF.',null),
-('admin-navarra:28-58fb76091c','admin-navarra',28,'Clave:
-P | H | T | I | N | M
-1100 | 0101 | 0011 | 1101 | 1000 | 1011
-Según la clave, ¿qué cadena corresponde a las letras NNHP?','["1011 1000 0101 1100", "1000 1000 0101 1100", "1100 1000 0101 1000", "1000 1000 0101 0101"]'::jsonb,1,'Psicotécnicos','Letra a letra: N=1000, N=1000, H=0101, P=1100 → 1000 1000 0101 1100.',null),
-('admin-navarra:28-8416af6b2c','admin-navarra',28,'Clave:
-B | I | T | D | H | M
-0111 | 0000 | 1001 | 1011 | 0101 | 1010
-Según la clave, ¿qué letras corresponden a la cadena 1001 0101 0111 0000?','["THBI", "THTI", "TTBI", "THDI"]'::jsonb,0,'Psicotécnicos','Grupo a grupo: 1001=T, 0101=H, 0111=B, 0000=I → THBI.',null),
-('admin-navarra:28-617787263f','admin-navarra',28,'Clave:
-J | S | P | G | A | T
-1101 | 1010 | 0001 | 0110 | 1100 | 0000
-Según la clave, ¿qué cadena corresponde a las letras ASPS?','["1100 1010 0000 1010", "1100 1010 0001 1010", "0001 1010 0001 1010", "1100 0110 0001 1010"]'::jsonb,1,'Psicotécnicos','Letra a letra: A=1100, S=1010, P=0001, S=1010 → 1100 1010 0001 1010.',null),
-('admin-navarra:28-6fa9bfe750','admin-navarra',28,'Clave:
-B | L | H | M | T | F
-0011 | 0110 | 0010 | 1000 | 0111 | 0001
-Según la clave, ¿qué letras corresponden a la cadena 0011 0010 0011 0011?','["BHBB", "MHBB", "BBHB", "BHBH"]'::jsonb,0,'Psicotécnicos','Grupo a grupo: 0011=B, 0010=H, 0011=B, 0011=B → BHBB.',null),
-('admin-navarra:28-ffcddcd783','admin-navarra',28,'Clave:
-F | R | E | H | N | A
-0111 | 1000 | 0001 | 1100 | 0101 | 1111
-Según la clave, ¿qué cadena corresponde a las letras HEFR?','["1100 0001 0111 1000", "1000 0001 0111 1100", "0001 1100 0111 1000", "1100 0001 0001 1000"]'::jsonb,0,'Psicotécnicos','Letra a letra: H=1100, E=0001, F=0111, R=1000 → 1100 0001 0111 1000.',null),
-('admin-navarra:28-9561c1d191','admin-navarra',28,'Clave:
-P | D | C | J | S | T
-0111 | 1111 | 0011 | 0010 | 0000 | 0110
-Según la clave, ¿qué letras corresponden a la cadena 0011 0110 1111 0000?','["CTDJ", "CDTS", "CTDS", "CTCS"]'::jsonb,2,'Psicotécnicos','Grupo a grupo: 0011=C, 0110=T, 1111=D, 0000=S → CTDS.',null),
-('admin-navarra:28-da916ae078','admin-navarra',28,'Clave:
-T | F | H | C | D | I
-1001 | 0011 | 0101 | 0010 | 1101 | 1100
-Según la clave, ¿qué cadena corresponde a las letras FHII?','["0011 0101 1100 1100", "0011 0101 1100 1001", "0011 1100 0101 1100", "0010 0101 1100 1100"]'::jsonb,0,'Psicotécnicos','Letra a letra: F=0011, H=0101, I=1100, I=1100 → 0011 0101 1100 1100.',null),
-('admin-navarra:28-ab9a795bdd','admin-navarra',28,'Clave:
-R | A | B | F | M | E
-0101 | 0100 | 0110 | 0010 | 1000 | 1001
-Según la clave, ¿qué letras corresponden a la cadena 1000 1001 1000 1001?','["MEMF", "MERE", "MEME", "AEME"]'::jsonb,2,'Psicotécnicos','Grupo a grupo: 1000=M, 1001=E, 1000=M, 1001=E → MEME.',null),
-('admin-navarra:28-ed35becb7e','admin-navarra',28,'Clave:
-E | L | I | M | S | O
-1000 | 0010 | 1100 | 1110 | 1011 | 0100
-Según la clave, ¿qué cadena corresponde a las letras LSLL?','["0010 1011 0010 1110", "0010 1011 0010 0010", "1011 0010 0010 0010", "0010 1011 0010 1011"]'::jsonb,1,'Psicotécnicos','Letra a letra: L=0010, S=1011, L=0010, L=0010 → 0010 1011 0010 0010.',null),
-('admin-navarra:28-e03c5d8602','admin-navarra',28,'¿Qué significa «fehaciente»?','["Que prueba algo de forma indudable", "Que muestra entusiasmo y alegría", "Que se hace con prisa y sin cuidado", "Que se refiere a la fe religiosa"]'::jsonb,0,'Psicotécnicos','«Fehaciente» significa: que prueba algo de forma indudable.',null),
-('admin-navarra:28-0dee8c5f05','admin-navarra',28,'¿Qué significa «subsidiario»?','["Que se repite de forma periódica", "Que recibe una subvención pública", "Que está situado debajo de otro", "Que suple a otra cosa principal"]'::jsonb,3,'Psicotécnicos','«Subsidiario» significa: que suple a otra cosa principal.',null),
-('admin-navarra:28-ba89c355c0','admin-navarra',28,'¿Qué significa «taxativo»?','["Que avanza con mucha lentitud", "Que está sujeto al pago de tasas e impuestos", "Que se dice de forma vaga", "Que limita y no admite discusión"]'::jsonb,3,'Psicotécnicos','«Taxativo» significa: que limita y no admite discusión.',null),
-('admin-navarra:28-b351edeb1b','admin-navarra',28,'¿Qué significa «dádiva»?','["Cantidad que se cobra como multa", "Cosa que se da gratuitamente", "Duda sobre una decisión", "Deuda que está pendiente de pago"]'::jsonb,1,'Psicotécnicos','«Dádiva» significa: cosa que se da gratuitamente.',null),
-('admin-navarra:28-326e0876c8','admin-navarra',28,'¿Qué significa «ínfulas»?','["Inflamación de una herida", "Presunción o vanidad", "Falta de ganas de trabajar", "Influencia sobre los demás"]'::jsonb,1,'Psicotécnicos','«Ínfulas» significa: presunción o vanidad.',null),
-('admin-navarra:28-9a523beca4','admin-navarra',28,'¿Qué significa «ambiguo»?','["Que es propio de un ambiente", "Que puede entenderse de varios modos", "Que se mueve a la vez en dos direcciones opuestas", "Que tiene mucha ambición"]'::jsonb,1,'Psicotécnicos','«Ambiguo» significa: que puede entenderse de varios modos.',null),
-('admin-navarra:28-3f9a3e3f75','admin-navarra',28,'¿Qué significa «inexorable»?','["Que no tiene ningún valor", "Que no se puede explicar", "Que todavía no ha terminado", "Que no se puede evitar"]'::jsonb,3,'Psicotécnicos','«Inexorable» significa: que no se puede evitar.',null),
-('admin-navarra:28-1259667c98','admin-navarra',28,'¿Qué significa «exhortar»?','["Expulsar a alguien de un lugar", "Animar a alguien a hacer algo", "Extraer algo por la fuerza", "Exagerar los hechos al contarlos"]'::jsonb,1,'Psicotécnicos','«Exhortar» significa: animar a alguien a hacer algo.',null),
-('admin-navarra:28-a89f9b64cf','admin-navarra',28,'¿Qué significa «paliar»?','["Hablar en voz muy baja", "Empeorar una situación que ya era complicada", "Pelear con palabras", "Atenuar o mitigar un daño"]'::jsonb,3,'Psicotécnicos','«Paliar» significa: atenuar o mitigar un daño.',null),
-('admin-navarra:28-bba19b989e','admin-navarra',28,'¿Qué significa «ufano»?','["Triste y sin ánimo", "Que tiene mucha prisa", "Que desconoce por completo un asunto o materia", "Orgulloso y satisfecho de sí mismo"]'::jsonb,3,'Psicotécnicos','«Ufano» significa: orgulloso y satisfecho de sí mismo.',null),
-('admin-navarra:28-be4e3d8653','admin-navarra',28,'¿Qué significa «lacónico»?','["Que usa pocas palabras", "Que trabaja con lentitud", "Que tiene un color oscuro", "Que siente mucha tristeza"]'::jsonb,0,'Psicotécnicos','«Lacónico» significa: que usa pocas palabras.',null),
-('admin-navarra:28-b16d8c3964','admin-navarra',28,'¿Qué significa «diatriba»?','["División de un territorio en partes", "Alabanza pública de una persona", "Conversación tranquila entre dos o más personas", "Escrito o discurso violento contra alguien"]'::jsonb,3,'Psicotécnicos','«Diatriba» significa: escrito o discurso violento contra alguien.',null),
-('admin-navarra:28-45f1b765f8','admin-navarra',28,'¿Qué significa «enmendar»?','["Pedir dinero prestado a un familiar o amigo", "Corregir un error o defecto", "Enviar algo a otra persona", "Añadir un adorno a algo"]'::jsonb,1,'Psicotécnicos','«Enmendar» significa: corregir un error o defecto.',null),
-('admin-navarra:28-ad6ff44021','admin-navarra',28,'¿Qué significa «pernicioso»?','["Muy duradero", "Muy rápido", "Muy perjudicial", "Muy detallista y cuidadoso"]'::jsonb,2,'Psicotécnicos','«Pernicioso» significa: muy perjudicial.',null),
-('admin-navarra:28-94342bc8a4','admin-navarra',28,'¿Qué significa «escueto»?','["Escondido y secreto", "Breve y sin rodeos", "Abundante y variado", "Estricto y severo"]'::jsonb,1,'Psicotécnicos','«Escueto» significa: breve y sin rodeos.',null),
-('admin-navarra:28-b4e61811db','admin-navarra',28,'¿Qué significa «dirimir»?','["Resolver una controversia", "Aplazar una decisión hasta otro momento", "Disminuir una cantidad", "Dirigir una reunión"]'::jsonb,0,'Psicotécnicos','«Dirimir» significa: resolver una controversia.',null),
-('admin-navarra:28-eb7b542a69','admin-navarra',28,'¿Qué significa «coercitivo»?','["Que es lógico y coherente", "Que obliga o reprime", "Que colabora con otros", "Que se desarrolla despacio"]'::jsonb,1,'Psicotécnicos','«Coercitivo» significa: que obliga o reprime.',null),
-('admin-navarra:28-c9322e1e91','admin-navarra',28,'¿Qué significa «fútil»?','["De gran utilidad", "De larga duración", "De mucha dificultad", "De poca importancia"]'::jsonb,3,'Psicotécnicos','«Fútil» significa: de poca importancia.',null),
-('admin-navarra:28-015f526855','admin-navarra',28,'¿Qué significa «venial»?','["Que se puede vender", "Que es muy grave", "Leve y fácil de perdonar", "Que se repite cada año"]'::jsonb,2,'Psicotécnicos','«Venial» significa: leve y fácil de perdonar.',null),
-('admin-navarra:28-4da6774f59','admin-navarra',28,'¿Qué significa «acérrimo»?','["Muy antiguo o viejo", "Muy ácido o amargo", "Muy tenaz o decidido", "Muy cercano o próximo"]'::jsonb,2,'Psicotécnicos','«Acérrimo» significa: muy tenaz o decidido.',null),
-('admin-navarra:28-ba3010d182','admin-navarra',28,'¿Qué significa «compulsar»?','["Cotejar una copia con su original", "Pulsar una tecla varias veces", "Obligar a alguien a hacer algo", "Comprar algo de forma impulsiva"]'::jsonb,0,'Psicotécnicos','«Compulsar» significa: cotejar una copia con su original.',null),
-('admin-navarra:28-6de3988bc0','admin-navarra',28,'¿Qué significa «recusar»?','["Negarse a pagar una deuda", "Volver a acusar a una persona", "Corregir un error ya publicado", "Rechazar a quien no ofrece imparcialidad"]'::jsonb,3,'Psicotécnicos','«Recusar» significa: rechazar a quien no ofrece imparcialidad.',null),
-('admin-navarra:28-69392be1e0','admin-navarra',28,'¿Qué significa «notificar»?','["Firmar ante un notario", "Publicar algo en un periódico", "Comunicar formalmente una resolución", "Anotar algo en un registro"]'::jsonb,2,'Psicotécnicos','«Notificar» significa: comunicar formalmente una resolución.',null),
-('admin-navarra:28-4f4a5b92ac','admin-navarra',28,'¿Qué significa «caducidad»?','["Caída de un documento en un archivo", "Pérdida de un objeto por descuido", "Cuidado especial de un expediente", "Fin de un derecho o trámite por el paso del tiempo"]'::jsonb,3,'Psicotécnicos','«Caducidad» significa: fin de un derecho o trámite por el paso del tiempo.',null),
-('admin-navarra:28-f0fff72c50','admin-navarra',28,'¿Qué significa «desestimar»?','["Retrasar una petición", "Aceptar en parte una petición", "Calcular el valor de algo", "Denegar una petición"]'::jsonb,3,'Psicotécnicos','«Desestimar» significa: denegar una petición.',null)
-on conflict (id) do update set oposicion=excluded.oposicion,tema=excluded.tema,pregunta=excluded.pregunta,opciones=excluded.opciones,correcta=excluded.correcta,articulo=excluded.articulo,explicacion=excluded.explicacion,examen=excluded.examen;
-insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,articulo,explicacion,examen) values
-('admin-navarra:28-31c73af119','admin-navarra',28,'¿Qué significa «diligencia»?','["Cuidado y rapidez al hacer algo", "Orden de detener a alguien", "Pereza al hacer las tareas", "Reunión de varios dirigentes"]'::jsonb,0,'Psicotécnicos','«Diligencia» significa: cuidado y rapidez al hacer algo.',null),
-('aux-canarias:1-5dff5cec94','aux-canarias',1,'¿Cuáles son los valores superiores del ordenamiento jurídico según la Constitución?','["La libertad, la justicia, la igualdad y el pluralismo político", "La libertad, la seguridad, la igualdad y la solidaridad", "La justicia, la paz, la igualdad y la democracia", "La libertad, la justicia, la dignidad y el pluralismo político"]'::jsonb,0,'Art. 1.1 CE','España propugna como valores superiores la libertad, la justicia, la igualdad y el pluralismo político.',null),
-('aux-canarias:1-9977a4a04e','aux-canarias',1,'Según la Constitución, la soberanía nacional reside en:','["Las Cortes Generales", "El pueblo español", "El Rey", "La Nación y las Comunidades Autónomas"]'::jsonb,1,'Art. 1.2 CE','La soberanía nacional reside en el pueblo español, del que emanan los poderes del Estado.',null),
-('aux-canarias:1-d2e96286bc','aux-canarias',1,'La forma política del Estado español es:','["La Monarquía constitucional", "El Estado autonómico", "La Monarquía parlamentaria", "La República federal"]'::jsonb,2,'Art. 1.3 CE','La forma política del Estado español es la Monarquía parlamentaria.',null),
-('aux-canarias:1-b8fdb4cc03','aux-canarias',1,'Respecto al castellano, todos los españoles tienen:','["Solo el derecho a usarlo", "Solo el deber de conocerlo", "El derecho a conocerlo y el deber de usarlo", "El deber de conocerlo y el derecho a usarlo"]'::jsonb,3,'Art. 3.1 CE','Todos los españoles tienen el deber de conocer el castellano y el derecho a usarlo.',null),
-('aux-canarias:1-51f294df53','aux-canarias',1,'¿Cómo es la bandera de España según la Constitución?','["Tres franjas horizontales roja, amarilla y roja, siendo la amarilla de doble anchura que cada roja", "Tres franjas horizontales roja, amarilla y roja, las tres de la misma anchura entre sí", "Tres franjas verticales roja, amarilla y roja, siendo la amarilla de doble anchura que cada roja", "Tres franjas horizontales amarilla, roja y amarilla, siendo la roja de doble anchura que cada amarilla"]'::jsonb,0,'Art. 4.1 CE','Tres franjas horizontales roja, amarilla y roja, siendo la amarilla de doble anchura que cada una de las rojas.',null),
-('aux-canarias:1-45e58009d5','aux-canarias',1,'¿Cuál es la capital del Estado según la Constitución?','["La ciudad de Madrid y su área metropolitana", "La villa de Madrid", "La que determine una ley orgánica", "La sede del Gobierno, sea cual sea"]'::jsonb,1,'Art. 5 CE','La capital del Estado es la villa de Madrid.',null),
-('aux-canarias:1-fd57cc4d5c','aux-canarias',1,'Según el art. 6, los partidos políticos:','["Son órganos del Estado", "Necesitan autorización administrativa previa", "Expresan el pluralismo político", "Pueden tener estructura interna no democrática"]'::jsonb,2,'Art. 6 CE','Los partidos expresan el pluralismo político y su estructura interna y funcionamiento deben ser democráticos.',null),
-('aux-canarias:1-1058f470d5','aux-canarias',1,'¿Cuál de estos principios NO garantiza el art. 9.3 de la Constitución?','["La publicidad de las normas", "La jerarquía normativa", "La interdicción de la arbitrariedad de los poderes públicos", "La retroactividad de las disposiciones sancionadoras desfavorables"]'::jsonb,3,'Art. 9.3 CE','Se garantiza lo contrario: la irretroactividad de las disposiciones sancionadoras no favorables o restrictivas de derechos individuales.',null),
-('aux-canarias:1-b9d3c67c0a','aux-canarias',1,'Las normas sobre derechos fundamentales se interpretan de conformidad con:','["La Declaración Universal de Derechos Humanos y los tratados ratificados por España", "La jurisprudencia del Tribunal Supremo y los tratados ratificados por España, en ese orden de prelación", "La Declaración Universal de Derechos Humanos y las leyes orgánicas que los desarrollen", "La doctrina del Tribunal Constitucional y los Estatutos de Autonomía vigentes"]'::jsonb,0,'Art. 10.2 CE','Se interpretan conforme a la Declaración Universal de Derechos Humanos y los tratados y acuerdos internacionales ratificados por España.',null),
-('aux-canarias:1-042bab81ff','aux-canarias',1,'Según la Constitución, ¿puede un español de origen ser privado de su nacionalidad?','["Sí, por sentencia firme", "No, en ningún caso", "Sí, si adquiere otra nacionalidad", "Sí, por decisión del Gobierno"]'::jsonb,1,'Art. 11.2 CE','Ningún español de origen podrá ser privado de su nacionalidad.',null),
-('aux-canarias:1-37b11936c7','aux-canarias',1,'¿A qué edad son mayores de edad los españoles según la Constitución?','["16 años", "21 años", "18 años", "La fija cada Comunidad Autónoma"]'::jsonb,2,'Art. 12 CE','Los españoles son mayores de edad a los dieciocho años.',null),
-('aux-canarias:1-4818eecba1','aux-canarias',1,'Los extranjeros pueden ejercer el derecho de sufragio activo y pasivo:','["En las elecciones municipales y autonómicas, atendiendo a criterios de reciprocidad", "En las elecciones municipales, sin necesidad de criterios de reciprocidad", "En las elecciones municipales y europeas, siempre que residan en España", "En las elecciones municipales, atendiendo a criterios de reciprocidad"]'::jsonb,3,'Art. 13.2 CE','Solo los españoles son titulares del art. 23, salvo el sufragio activo y pasivo en las elecciones municipales con reciprocidad. Este apartado se reformó en 1992.',null),
-('aux-canarias:1-961708e5ba','aux-canarias',1,'Según el art. 15 de la Constitución, la pena de muerte:','["Queda abolida, salvo lo que dispongan las leyes penales militares para tiempos de guerra", "Queda abolida, salvo para los delitos de terrorismo que determine una ley orgánica", "Queda abolida en todo caso, sin ninguna excepción en el texto constitucional", "Queda abolida, salvo lo que dispongan las leyes penales militares en estado de sitio"]'::jsonb,0,'Art. 15 CE','Queda abolida la pena de muerte, salvo lo que puedan disponer las leyes penales militares para tiempos de guerra.',null),
-('aux-canarias:1-76fd5ff5f8','aux-canarias',1,'¿Cuánto puede durar como máximo la detención preventiva antes de poner al detenido en libertad o a disposición judicial?','["24 horas", "72 horas", "48 horas", "5 días"]'::jsonb,1,'Art. 17.2 CE','La detención preventiva no puede durar más de lo estrictamente necesario y, como máximo, 72 horas.',null),
-('aux-canarias:1-af2e596818','aux-canarias',1,'¿Qué procedimiento regula la ley para la inmediata puesta a disposición judicial de toda persona detenida ilegalmente?','["El recurso de amparo", "El recurso de inconstitucionalidad", "El habeas corpus", "La cuestión prejudicial"]'::jsonb,2,'Art. 17.4 CE','La ley regula el procedimiento de habeas corpus.',null),
-('aux-canarias:1-6931c53d26','aux-canarias',1,'¿En qué casos se puede entrar en un domicilio según la Constitución?','["Con consentimiento del titular, resolución judicial o autorización de la autoridad gubernativa", "Solo con resolución judicial o en caso de flagrante delito", "Con consentimiento del titular o resolución judicial, pero nunca sin ellos", "Con consentimiento del titular, resolución judicial o en caso de flagrante delito"]'::jsonb,3,'Art. 18.2 CE','Ninguna entrada o registro sin consentimiento del titular o resolución judicial, salvo flagrante delito.',null),
-('aux-canarias:1-32aedf4516','aux-canarias',1,'El secuestro de publicaciones y otros medios de información solo puede acordarse:','["En virtud de resolución judicial", "Por orden del Ministerio del Interior", "Por acuerdo del Consejo de Ministros", "Por la autoridad gubernativa en casos urgentes"]'::jsonb,0,'Art. 20.5 CE','Solo podrá acordarse el secuestro en virtud de resolución judicial.',null),
-('aux-canarias:1-7ff8116aaf','aux-canarias',1,'Para reuniones en lugares de tránsito público y manifestaciones se exige:','["Autorización previa de la autoridad", "Comunicación previa a la autoridad", "Autorización judicial", "Nada: son totalmente libres"]'::jsonb,1,'Art. 21.2 CE','Se da comunicación previa a la autoridad, que solo puede prohibirlas por razones fundadas de alteración del orden público.',null),
-('aux-canarias:1-1aaf2f3520','aux-canarias',1,'¿Qué asociaciones prohíbe expresamente la Constitución?','["Las secretas y las que persigan fines políticos", "Las no inscritas en el registro y las de carácter paramilitar", "Las secretas y las de carácter paramilitar", "Las de carácter paramilitar y las formadas solo por extranjeros"]'::jsonb,2,'Art. 22.5 CE','Se prohíben las asociaciones secretas y las de carácter paramilitar.',null),
-('aux-canarias:1-51906ec9a1','aux-canarias',1,'El art. 23.2 reconoce el derecho a acceder a las funciones y cargos públicos:','["En condiciones de igualdad, según el orden de antigüedad que fijen las leyes", "En condiciones de igualdad, siempre que se posea la nacionalidad española de origen", "Conforme a los méritos que libremente aprecie cada Administración", "En condiciones de igualdad, con los requisitos que señalen las leyes"]'::jsonb,3,'Art. 23.2 CE','Los ciudadanos tienen derecho a acceder en condiciones de igualdad a las funciones y cargos públicos, con los requisitos que señalen las leyes.',null),
-('aux-canarias:1-9b3c013cf7','aux-canarias',1,'Según el art. 24.2, todos tienen derecho:','["Al Juez ordinario predeterminado por la ley", "A elegir el juez que les juzgue", "A ser juzgados por un jurado en todo caso", "A un tribunal especial según su profesión"]'::jsonb,0,'Art. 24.2 CE','Todos tienen derecho al Juez ordinario predeterminado por la ley, a la defensa y a la asistencia de letrado, entre otros.',null),
-('aux-canarias:1-ff3c8b18af','aux-canarias',1,'La Administración civil puede imponer sanciones que impliquen privación de libertad:','["Sí, en casos graves", "No, en ningún caso", "Sí, con autorización judicial posterior", "Solo durante el estado de alarma"]'::jsonb,1,'Art. 25.3 CE','La Administración civil no podrá imponer sanciones que, directa o subsidiariamente, impliquen privación de libertad.',null),
-('aux-canarias:1-ec4f29b6a2','aux-canarias',1,'Según la Constitución, la enseñanza básica es:','["Voluntaria y gratuita", "Obligatoria y de pago", "Obligatoria y gratuita", "Voluntaria y de pago"]'::jsonb,2,'Art. 27.4 CE','La enseñanza básica es obligatoria y gratuita.',null),
-('aux-canarias:1-32601cfbc7','aux-canarias',1,'El derecho a la huelga de los trabajadores se reconoce en:','["El art. 37.2", "El art. 35.1", "El art. 7", "El art. 28.2"]'::jsonb,3,'Art. 28.2 CE','El art. 28.2 reconoce el derecho a la huelga de los trabajadores para la defensa de sus intereses.',null),
-('aux-canarias:1-d55acc2e90','aux-canarias',1,'Según el art. 30.1, defender a España es para los españoles:','["Un derecho y un deber", "Solo un deber", "Solo un derecho", "Una obligación exclusiva de las Fuerzas Armadas"]'::jsonb,0,'Art. 30.1 CE','Los españoles tienen el derecho y el deber de defender a España.',null),
-('aux-canarias:1-b51cc37e96','aux-canarias',1,'El art. 32.1 reconoce el derecho a contraer matrimonio:','["Al hombre y la mujer, a partir de la edad que fije cada Comunidad Autónoma", "Al hombre y la mujer, con plena igualdad jurídica", "Al hombre y la mujer, previa autorización del Registro Civil", "A los españoles mayores de edad, en forma civil o religiosa"]'::jsonb,1,'Art. 32.1 CE','El hombre y la mujer tienen derecho a contraer matrimonio con plena igualdad jurídica.',null),
-('aux-canarias:1-05a3954d03','aux-canarias',1,'¿Qué artículo modificó la reforma constitucional de 2024?','["El art. 135, sobre estabilidad presupuestaria", "El art. 13.2, sobre el sufragio de los extranjeros en elecciones municipales", "El art. 49, sobre las personas con discapacidad", "El art. 69.3, sobre la elección de los senadores provinciales"]'::jsonb,2,'Art. 49 CE','La reforma de febrero de 2024 modificó el art. 49. Las anteriores fueron la de 1992 (art. 13.2) y la de 2011 (art. 135); la de mayo de 2026 modificó el art. 69.3.',null),
-('aux-canarias:1-5a80a0d998','aux-canarias',1,'Según el art. 53.1, el ejercicio de los derechos del Capítulo II solo puede regularse:','["Por decreto-ley", "Por reglamento del Gobierno", "Por ley de las Comunidades Autónomas exclusivamente", "Por ley, que deberá respetar su contenido esencial"]'::jsonb,3,'Art. 53.1 CE','Vinculan a todos los poderes públicos y solo por ley, que respete su contenido esencial, podrá regularse su ejercicio.',null),
-('aux-canarias:1-5c0066ba6f','aux-canarias',1,'¿Qué derechos pueden protegerse mediante recurso de amparo ante el Tribunal Constitucional?','["El art. 14, la Sección 1.ª del Capítulo II y la objeción de conciencia del art. 30", "Todos los derechos del Capítulo II del Título I, incluida su Sección 2.ª", "El art. 14 y los principios rectores del Capítulo III del Título I", "La Sección 1.ª del Capítulo II, pero no la igualdad del art. 14"]'::jsonb,0,'Art. 53.2 CE','Cabe amparo para el art. 14, la Sección 1.ª del Capítulo II y la objeción de conciencia del art. 30, en su caso tras acudir a los tribunales ordinarios.',null),
-('aux-canarias:1-09a81868b0','aux-canarias',1,'El Defensor del Pueblo es:','["Alto comisionado del Gobierno, designado por el Consejo de Ministros", "Alto comisionado de las Cortes Generales, designado por estas", "Alto comisionado de las Cortes Generales, designado por el Rey", "Alto comisionado del Consejo General del Poder Judicial"]'::jsonb,1,'Art. 54 CE','Es alto comisionado de las Cortes Generales, designado por ellas para la defensa de los derechos del Título I.',null),
-('aux-canarias:1-7028abb8d8','aux-canarias',1,'Según el art. 55.1, los derechos pueden suspenderse cuando se declare el estado de:','["Alarma", "Alarma, excepción o sitio", "Excepción o sitio", "Solo sitio"]'::jsonb,2,'Art. 55.1 CE','La suspensión general cabe en el estado de excepción o de sitio, no en el de alarma.',null),
-('aux-canarias:1-4109852326','aux-canarias',1,'La suspensión individual de derechos para investigaciones sobre bandas armadas o terrorismo se regula mediante:','["Real decreto", "Ley ordinaria", "Orden ministerial", "Ley orgánica"]'::jsonb,3,'Art. 55.2 CE','Una ley orgánica puede determinar la suspensión individual de los derechos de los arts. 17.2 y 18.2 y 3 en esas investigaciones.',null),
-('aux-canarias:1-07762f0eca','aux-canarias',1,'¿Qué principios garantiza el art. 9.3 de la Constitución en relación con las normas?','["La legalidad, la jerarquía normativa y la retroactividad de las normas favorables", "La legalidad, la competencia normativa y la publicidad de las normas", "La legalidad, la jerarquía normativa y la publicidad de las normas", "La seguridad jurídica, la reserva de ley y la jerarquía normativa"]'::jsonb,2,'Art. 9.3 CE','Garantiza, entre otros, el principio de legalidad, la jerarquía normativa y la publicidad de las normas.',null),
-('aux-canarias:1-54172103dc','aux-canarias',1,'Según el art. 17.1, toda persona tiene derecho a:','["Una vivienda en propiedad", "La asistencia jurídica gratuita en cualquier caso", "La libertad y a la seguridad", "Un trabajo remunerado"]'::jsonb,2,'Art. 17.1 CE','Toda persona tiene derecho a la libertad y a la seguridad.',null),
-('aux-canarias:1-a558190c80','aux-canarias',1,'Según el art. 31.2, la programación y ejecución del gasto público responden a los criterios de:','["Rentabilidad y beneficio", "Discrecionalidad política", "Prioridad territorial", "Eficiencia y economía"]'::jsonb,3,'Art. 31.2 CE','El gasto público realizará una asignación equitativa de los recursos públicos, y su programación y ejecución responderán a los criterios de eficiencia y economía.',null),
-('aux-canarias:1-a77e6277f4','aux-canarias',1,'Según el art. 18.4, la ley limitará el uso de:','["El derecho de reunión y manifestación", "Los medios de comunicación social de titularidad pública", "La informática, para garantizar el honor y la intimidad", "Las armas de fuego, para garantizar la seguridad ciudadana"]'::jsonb,2,'Art. 18.4 CE','La ley limitará el uso de la informática para garantizar el honor y la intimidad personal y familiar.',null),
-('aux-canarias:1-e4280bb170','aux-canarias',1,'El ejercicio de la libertad de expresión e información:','["Requiere autorización previa en los medios de titularidad pública", "No puede restringirse mediante ningún tipo de censura previa", "Puede someterse a censura previa en estados de alarma, excepción y sitio, por ley orgánica", "Solo se ejerce por periodistas"]'::jsonb,1,'Art. 20.2 CE','El ejercicio de estos derechos no puede restringirse mediante ningún tipo de censura previa.',null),
-('aux-canarias:1-1924e9efcb','aux-canarias',1,'El secreto de las comunicaciones puede levantarse:','["Por decisión del Gobierno", "Mediante resolución judicial", "Por orden policial", "Nunca en ningún caso"]'::jsonb,1,'Art. 18.3 CE','Se garantiza el secreto de las comunicaciones, salvo resolución judicial.',null),
-('aux-canarias:1-dda7baf908','aux-canarias',1,'Las demás lenguas españolas distintas del castellano:','["Solo son oficiales en el ámbito educativo de cada Comunidad Autónoma", "Son también oficiales en las respectivas Comunidades Autónomas de acuerdo con sus Estatutos", "Son oficiales en todo el territorio nacional, junto al castellano", "Son oficiales en las respectivas Comunidades Autónomas, pero solo cuando lo establezca una ley orgánica estatal"]'::jsonb,1,'Art. 3.2 CE','Son oficiales en sus Comunidades Autónomas de acuerdo con sus Estatutos.',null),
-('aux-canarias:1-c3c5d34b13','aux-canarias',1,'Mediante ley podrán regularse los deberes de los ciudadanos en los casos de:','["Cambio de Gobierno o estado de alarma", "Grave riesgo, catástrofe o calamidad pública", "Huelga general", "Crisis económica grave declarada por el Gobierno"]'::jsonb,1,'Art. 30.4 CE','Podrán regularse los deberes de los ciudadanos en los casos de grave riesgo, catástrofe o calamidad pública.',null),
-('aux-canarias:1-a8aa88a9ce','aux-canarias',1,'La libertad ideológica, religiosa y de culto tiene como única limitación en sus manifestaciones:','["La moral pública y las buenas costumbres, según determine la ley", "La autorización gubernativa previa", "La que fije cada confesión religiosa", "La necesaria para el mantenimiento del orden público protegido por la ley"]'::jsonb,3,'Art. 16.1 CE','Sin más limitación, en sus manifestaciones, que la necesaria para el mantenimiento del orden público protegido por la ley.',null),
-('aux-canarias:1-38ad0eaa59','aux-canarias',1,'Según el art. 16.3, ¿alguna confesión tendrá carácter estatal?','["Sí, las que reconozca una ley orgánica", "No, ninguna confesión tendrá carácter estatal", "Sí, la católica", "Las que tengan más de un millón de fieles"]'::jsonb,1,'Art. 16.3 CE','Ninguna confesión tendrá carácter estatal, aunque los poderes públicos mantendrán relaciones de cooperación con la Iglesia Católica y las demás confesiones.',null),
-('aux-canarias:1-73c6aed45b','aux-canarias',1,'Los principios del Capítulo III del Título I (principios rectores de la política social y económica):','["Son directamente exigibles ante el Tribunal Constitucional en recurso de amparo", "Informarán la legislación positiva, la práctica judicial y la actuación de los poderes públicos", "Informarán la legislación positiva, pero no la práctica judicial ni la actuación de la Administración", "Solo vinculan al Parlamento, y son directamente exigibles ante los tribunales ordinarios por cualquier ciudadano"]'::jsonb,1,'Art. 53.3 CE','Informarán la legislación positiva, la práctica judicial y la actuación de los poderes públicos; solo podrán alegarse ante la jurisdicción ordinaria según las leyes que los desarrollen.',null),
-('aux-canarias:1-9215e65eee','aux-canarias',1,'El derecho a comunicar o recibir información, según el art. 20.1 d), se refiere a información:','["Veraz", "Oficial", "Gratuita", "Autorizada"]'::jsonb,0,'Art. 20.1 d) CE','Se reconoce el derecho a comunicar o recibir libremente información veraz por cualquier medio de difusión.',null),
-('aux-canarias:1-f4a4f08777','aux-canarias',1,'Los poderes públicos garantizan el derecho de los padres a que sus hijos reciban:','["Educación en su lengua materna en todo caso", "La formación religiosa y moral que esté de acuerdo con sus propias convicciones", "La formación religiosa y moral de la confesión mayoritaria, salvo renuncia expresa de los padres o tutores", "Educación exclusivamente pública"]'::jsonb,1,'Art. 27.3 CE','Garantizan que los hijos reciban la formación religiosa y moral acorde con las convicciones de sus padres.',null),
-('aux-canarias:1-b7fa1ab658','aux-canarias',1,'El principio de legalidad del art. 25.1 establece que nadie puede ser condenado o sancionado por acciones u omisiones que:','["En el momento de dictarse la resolución no constituyan delito, falta o infracción administrativa", "En el momento de producirse no constituyan delito, falta o infracción administrativa, según la legislación vigente", "En el momento de producirse no constituyan delito según la ley penal, aunque sí infracción según un reglamento", "Sean contrarias a la moral o hayan causado alarma social"]'::jsonb,1,'Art. 25.1 CE','Nadie puede ser condenado o sancionado por acciones u omisiones que, cuando se produjeron, no constituían delito, falta o infracción administrativa.',null),
-('aux-canarias:1-c6cd03f488','aux-canarias',1,'Según el art. 14, los españoles son iguales ante la ley sin que pueda prevalecer discriminación por razón de:','["Nacimiento, raza, sexo, religión u opinión, sin incluir otras circunstancias", "Sexo, raza, nacionalidad, ideología y orientación sexual, pero no por cualquier otra condición o circunstancia personal o social", "Nacimiento, raza, sexo, religión, opinión o cualquier otra condición o circunstancia personal o social", "Nacimiento, raza, sexo, religión, opinión o cualquier otra condición, salvo las circunstancias económicas y sociales, que regulan las leyes"]'::jsonb,2,'Art. 14 CE','No puede prevalecer discriminación alguna por razón de nacimiento, raza, sexo, religión, opinión o cualquier otra condición o circunstancia personal o social.',null),
-('aux-canarias:1-3a4e9e84f3','aux-canarias',1,'Son ilegales las asociaciones que:','["Reciban subvenciones públicas sin haberse inscrito previamente en el registro", "Persigan fines o utilicen medios tipificados como delito", "Tengan menos de diez socios fundadores", "No estén inscritas en un registro"]'::jsonb,1,'Art. 22.2 CE','Las asociaciones que persigan fines o utilicen medios tipificados como delito son ilegales.',null),
-('aux-canarias:1-1a84bafaca','aux-canarias',1,'La nacionalidad española se adquiere, se conserva y se pierde:','["Solo por nacimiento o por residencia legal continuada", "Según lo que establezca cada Comunidad Autónoma en su Estatuto", "De acuerdo con lo establecido por la ley", "Por decisión del Gobierno, mediante real decreto acordado en Consejo de Ministros"]'::jsonb,2,'Art. 11.1 CE','Se adquiere, conserva y pierde de acuerdo con lo establecido por la ley.',null),
-('aux-canarias:1-b9be27a279','aux-canarias',1,'El art. 40.2 encomienda a los poderes públicos garantizar el descanso necesario mediante:','["La jubilación anticipada y la reducción de la edad de jubilación", "La semana laboral de cuatro días y la jornada continua", "La limitación de la jornada laboral y las vacaciones periódicas retribuidas", "La limitación de la jornada laboral y los permisos retribuidos que fije cada convenio colectivo"]'::jsonb,2,'Art. 40.2 CE','Mediante la limitación de la jornada laboral, las vacaciones periódicas retribuidas y la promoción de centros adecuados.',null),
-('aux-canarias:1-f2f2ac358e','aux-canarias',1,'El derecho de reunión pacífica y sin armas:','["No necesita autorización previa", "Requiere autorización judicial", "Requiere autorización del Delegado del Gobierno", "Solo se ejerce en locales cerrados"]'::jsonb,0,'Art. 21.1 CE','Se reconoce el derecho de reunión pacífica y sin armas, cuyo ejercicio no necesita autorización previa.',null),
-('aux-canarias:1-0c7181ee7d','aux-canarias',1,'Según el art. 10.1, son fundamento del orden político y de la paz social:','["La monarquía parlamentaria, la soberanía nacional y la unidad de la Nación española", "La dignidad de la persona, los derechos inviolables que le son inherentes, el libre desarrollo de la personalidad, el respeto a la ley y a los derechos de los demás", "La dignidad de la persona, la soberanía popular, la economía social de mercado, la unidad de la Nación española y la solidaridad entre sus nacionalidades y regiones", "La unidad de mercado y la libertad de empresa"]'::jsonb,1,'Art. 10.1 CE','Lo son la dignidad de la persona, sus derechos inviolables, el libre desarrollo de la personalidad y el respeto a la ley y a los derechos de los demás.',null),
-('aux-canarias:1-0bf26dfdb0','aux-canarias',1,'La estructura interna y el funcionamiento de los Colegios Profesionales deberán ser:','["Fijados por el Gobierno", "Secretos", "Democráticos", "Jerárquicos"]'::jsonb,2,'Art. 36 CE','La ley regulará los Colegios Profesionales, cuya estructura interna y funcionamiento deberán ser democráticos.',null),
-('aux-canarias:1-a3e43947c6','aux-canarias',1,'Según el art. 7, los sindicatos de trabajadores y las asociaciones empresariales deben tener:','["Una estructura interna y un funcionamiento democráticos", "Un número mínimo de afiliados que fije la ley orgánica correspondiente", "Autorización administrativa previa", "Inscripción en el Registro de Partidos Políticos"]'::jsonb,0,'Art. 7 CE','Su estructura interna y funcionamiento deberán ser democráticos.',null),
-('aux-canarias:1-558a271c99','aux-canarias',1,'La riqueza de las distintas modalidades lingüísticas de España es, según la Constitución:','["Un asunto de las Comunidades sin protección constitucional", "Un límite a la libertad de expresión", "Un patrimonio cultural objeto de especial respeto y protección", "Una competencia exclusiva del Estado"]'::jsonb,2,'Art. 3.3 CE','Es un patrimonio cultural que será objeto de especial respeto y protección.',null),
-('aux-canarias:1-bb3559035b','aux-canarias',1,'La ley garantiza el derecho a la negociación colectiva laboral y:','["La prohibición de los convenios de empresa", "El arbitraje obligatorio", "La aprobación de los convenios por el Gobierno", "La fuerza vinculante de los convenios"]'::jsonb,3,'Art. 37.1 CE','La ley garantizará el derecho a la negociación colectiva laboral, así como la fuerza vinculante de los convenios.',null),
-('aux-canarias:1-e9abaca3e4','aux-canarias',1,'Los extranjeros gozan en España de las libertades públicas del Título I:','["En ningún caso, salvo los derechos inherentes a la dignidad humana", "En igualdad absoluta con los españoles, incluido el derecho de sufragio en todas las elecciones", "Solo si residen legalmente más de cinco años", "En los términos que establezcan los tratados y la ley"]'::jsonb,3,'Art. 13.1 CE','Gozarán de las libertades públicas que garantiza el Título I en los términos que establezcan los tratados y la ley.',null),
-('aux-canarias:1-76dbf6e964','aux-canarias',1,'Las libertades del art. 20 tienen su límite, especialmente, en:','["La opinión mayoritaria de la sociedad, los intereses económicos del Estado y las instrucciones del Gobierno sobre la información pública", "Las instrucciones del Gobierno en materia de comunicación", "La seguridad nacional, el orden público, los intereses económicos del Estado y las instrucciones del Gobierno en materia de comunicación", "El derecho al honor, a la intimidad, a la propia imagen y la protección de la juventud y de la infancia"]'::jsonb,3,'Art. 20.4 CE','Tienen su límite en los demás derechos del Título I y, especialmente, en el honor, la intimidad, la propia imagen y la protección de la juventud y la infancia.',null),
-('aux-canarias:1-f02f8425c6','aux-canarias',1,'Las penas privativas de libertad y las medidas de seguridad están orientadas a:','["El trabajo obligatorio en beneficio de la comunidad y la compensación económica a la víctima del delito", "La compensación económica a la víctima y a la sociedad", "La reeducación y la reinserción social, y no pueden consistir en trabajos forzados", "La reeducación y la reinserción social, y pueden incluir trabajos forzados en los casos que prevea la ley"]'::jsonb,2,'Art. 25.2 CE','Están orientadas hacia la reeducación y reinserción social y no podrán consistir en trabajos forzados.',null),
-('aux-canarias:1-63cb0e89a1','aux-canarias',1,'Las Fuerzas Armadas están constituidas, según la Constitución, por:','["El Ejército de Tierra y la Policía Nacional", "El Ejército de Tierra, la Armada y el Ejército del Aire", "Las Fuerzas y Cuerpos de Seguridad del Estado", "El Ejército de Tierra, la Guardia Civil y la Armada"]'::jsonb,1,'Art. 8.1 CE','Las constituyen el Ejército de Tierra, la Armada y el Ejército del Aire.',null),
-('aux-canarias:1-9080c5cf2a','aux-canarias',1,'Según el art. 33.3, nadie podrá ser privado de sus bienes y derechos sino:','["Por deudas con particulares reconocidas en sentencia firme", "Por orden del alcalde", "Por causa justificada de utilidad pública o interés social, sin indemnización cuando así lo decida el Gobierno mediante real decreto", "Por causa justificada de utilidad pública o interés social, mediante la correspondiente indemnización y de conformidad con la ley"]'::jsonb,3,'Art. 33.3 CE','Solo por causa justificada de utilidad pública o interés social, con indemnización y conforme a la ley.',null),
-('aux-canarias:1-64d6b73a0b','aux-canarias',1,'Según el art. 30.3, podrá establecerse:','["Un servicio civil para el cumplimiento de fines de interés general", "Un impuesto especial para la defensa nacional y la protección civil", "Un servicio militar universitario", "Una milicia en cada Comunidad Autónoma"]'::jsonb,0,'Art. 30.3 CE','Podrá establecerse un servicio civil para el cumplimiento de fines de interés general.',null),
-('aux-canarias:1-a0814ee411','aux-canarias',1,'Según el art. 43.3, los poderes públicos fomentarán:','["El deporte profesional y de alto rendimiento, exclusivamente", "La medicina preventiva privada mediante conciertos con las mutuas sanitarias", "La educación sanitaria, la educación física y el deporte", "La educación física y el deporte escolar, pero no la educación sanitaria"]'::jsonb,2,'Art. 43.3 CE','Fomentarán la educación sanitaria, la educación física y el deporte, y facilitarán la adecuada utilización del ocio.',null),
-('aux-canarias:1-8e7c64898c','aux-canarias',1,'Según el art. 33.1, se reconoce el derecho:','["A la herencia, pero solo entre cónyuges y descendientes", "A la propiedad privada y a la herencia", "A la propiedad privada y a una vivienda en propiedad para cada familia", "A una renta mínima garantizada"]'::jsonb,1,'Art. 33.1 CE','Se reconoce el derecho a la propiedad privada y a la herencia.',null),
-('aux-canarias:1-e8f46be85b','aux-canarias',1,'Según el art. 38, se reconoce la libertad de empresa en el marco de:','["La economía de mercado", "La economía cooperativa exclusivamente", "La planificación central obligatoria", "El monopolio estatal"]'::jsonb,0,'Art. 38 CE','Se reconoce la libertad de empresa en el marco de la economía de mercado.',null),
-('aux-canarias:1-8136eb10f3','aux-canarias',1,'Según el art. 35.1, todos los españoles tienen:','["Solo el derecho al trabajo", "El deber de trabajar y el derecho al trabajo", "Derecho a no trabajar sin consecuencias", "Derecho a un empleo público"]'::jsonb,1,'Art. 35.1 CE','Tienen el deber de trabajar y el derecho al trabajo, a la libre elección de profesión u oficio y a una remuneración suficiente.',null),
-('aux-canarias:1-34a7a22d15','aux-canarias',1,'Según el art. 28.1, respecto a la libertad sindical:','["La afiliación es obligatoria para los funcionarios", "Nadie podrá ser obligado a afiliarse a un sindicato", "Solo pueden sindicarse los trabajadores fijos", "Los jueces pueden sindicarse sin límites"]'::jsonb,1,'Art. 28.1 CE','Todos tienen derecho a sindicarse libremente y nadie podrá ser obligado a afiliarse a un sindicato.',null),
-('aux-canarias:1-0eb611146b','aux-canarias',1,'El derecho de petición, según el art. 29.1:','["Solo pueden ejercerlo las asociaciones", "Requiere abogado", "Es individual y colectivo, por escrito", "Solo es individual y verbal"]'::jsonb,2,'Art. 29.1 CE','Todos los españoles tienen el derecho de petición individual y colectiva, por escrito.',null),
-('aux-canarias:1-e2332e3e6f','aux-canarias',1,'El art. 43 reconoce el derecho a:','["La asistencia sanitaria privada gratuita", "La protección de la salud", "La elección libre de médico en todo caso", "Un seguro de vida"]'::jsonb,1,'Art. 43.1 CE','Se reconoce el derecho a la protección de la salud.',null),
-('aux-canarias:1-97cfb6326d','aux-canarias',1,'El art. 47 reconoce a todos los españoles el derecho a:','["Una ayuda pública al alquiler en todo caso, de cuantía fija", "Una vivienda en propiedad a precio tasado", "Disfrutar de una vivienda digna y adecuada", "Disfrutar de una vivienda digna, que los poderes públicos deben adjudicar directamente a quien la solicite"]'::jsonb,2,'Art. 47 CE','Todos los españoles tienen derecho a disfrutar de una vivienda digna y adecuada.',null),
-('aux-canarias:1-9dbab76543','aux-canarias',1,'Los poderes públicos garantizarán la conservación y promoverán el enriquecimiento de:','["Las empresas públicas y su patrimonio", "El patrimonio histórico, cultural y artístico de los pueblos de España", "El patrimonio histórico, cultural y artístico de titularidad pública, pero no el de titularidad privada", "Los bienes de la Corona"]'::jsonb,1,'Art. 46 CE','Garantizarán la conservación y promoverán el enriquecimiento del patrimonio histórico, cultural y artístico.',null),
-('aux-canarias:1-668962725d','aux-canarias',1,'Según el art. 24.1, todas las personas tienen derecho a obtener la tutela efectiva de los jueces y tribunales:','["Sin que, en ningún caso, pueda producirse indefensión", "Solo en asuntos penales y contencioso-administrativos", "Solo si están asistidas de abogado y procurador", "Previo pago de las tasas judiciales correspondientes"]'::jsonb,0,'Art. 24.1 CE','Tienen derecho a la tutela judicial efectiva sin que, en ningún caso, pueda producirse indefensión.',null),
-('aux-canarias:1-f3c1026c89','aux-canarias',1,'¿Qué prohíbe el art. 26 de la Constitución?','["Los colegios profesionales con adscripción obligatoria", "Los jurados populares en el ámbito penal", "Los tribunales militares en tiempo de guerra y en los supuestos de estado de sitio declarados por el Congreso", "Los Tribunales de Honor en el ámbito de la Administración civil y de las organizaciones profesionales"]'::jsonb,3,'Art. 26 CE','Se prohíben los Tribunales de Honor en el ámbito de la Administración civil y de las organizaciones profesionales.',null),
-('aux-canarias:1-a142d35069','aux-canarias',1,'El art. 18.1 garantiza el derecho:','["Al honor, a la intimidad personal y familiar y a la propia imagen", "A la propiedad privada y a la herencia", "A la libertad de empresa en el marco de la economía de mercado", "Al secreto de las comunicaciones"]'::jsonb,0,'Art. 18.1 CE','Garantiza el derecho al honor, a la intimidad personal y familiar y a la propia imagen.',null),
-('aux-canarias:1-5a030869d0','aux-canarias',1,'El derecho de fundación se reconoce:','["Para fines de interés general, con arreglo a la ley", "Solo a las empresas y sociedades mercantiles", "Solo para fines religiosos o benéficos", "Para cualquier fin, incluido el lucrativo, con arreglo a la ley"]'::jsonb,0,'Art. 34.1 CE','Se reconoce el derecho de fundación para fines de interés general, con arreglo a la ley.',null),
-('aux-canarias:1-555b0e1b2d','aux-canarias',1,'Según el art. 9.1, están sujetos a la Constitución y al resto del ordenamiento jurídico:','["Solo los ciudadanos españoles", "Solo los funcionarios y los poderes públicos", "Solo los poderes públicos y los funcionarios", "Los ciudadanos y los poderes públicos"]'::jsonb,3,'Art. 9.1 CE','Los ciudadanos y los poderes públicos están sujetos a la Constitución y al resto del ordenamiento jurídico.',null),
-('aux-canarias:1-cf754e7588','aux-canarias',1,'Las prestaciones personales o patrimoniales de carácter público solo pueden establecerse:','["Con arreglo a la ley", "Por reglamento", "Por orden ministerial", "Por acuerdo municipal"]'::jsonb,0,'Art. 31.3 CE','Solo podrán establecerse prestaciones personales o patrimoniales de carácter público con arreglo a la ley.',null),
-('aux-canarias:1-faa5937d98','aux-canarias',1,'Según el art. 44.2, los poderes públicos promoverán:','["La investigación militar y de defensa, y la cooperación científica con las Fuerzas Armadas aliadas", "Solo la investigación sanitaria y farmacéutica", "La investigación privada exclusivamente, mediante incentivos fiscales a las empresas", "La ciencia y la investigación científica y técnica en beneficio del interés general"]'::jsonb,3,'Art. 44.2 CE','Promoverán la ciencia y la investigación científica y técnica en beneficio del interés general.',null),
-('aux-canarias:1-c942f0c342','aux-canarias',1,'¿Quién establece los términos en que extranjeros y apátridas pueden gozar del derecho de asilo?','["Los tratados exclusivamente", "La ley", "El Defensor del Pueblo", "El Ministerio del Interior por orden"]'::jsonb,1,'Art. 13.4 CE','La ley establecerá los términos en que los ciudadanos de otros países y los apátridas podrán gozar del derecho de asilo.',null),
-('aux-canarias:1-6ab117283c','aux-canarias',1,'¿Qué regula la ley según el art. 20.3?','["La censura previa de los medios de comunicación privados", "Las tarifas publicitarias y el régimen de concesión de licencias de los medios de comunicación privados de ámbito estatal", "El control parlamentario de los medios de comunicación social dependientes del Estado o de cualquier ente público", "El control gubernamental de todos los medios de comunicación social, públicos y privados, a través de una autoridad independiente"]'::jsonb,2,'Art. 20.3 CE','La ley regulará la organización y el control parlamentario de los medios dependientes del Estado o de cualquier ente público.',null),
-('aux-canarias:1-bbe81a4859','aux-canarias',1,'Respecto a la extradición, la Constitución establece que:','["No se consideran delitos políticos los actos de terrorismo", "Solo la concede el Gobierno, sin intervención judicial", "Se concede sin necesidad de tratado ni de ley, por reciprocidad", "Está prohibida en todo caso respecto de los nacionales"]'::jsonb,0,'Art. 13.3 CE','La extradición se concede en cumplimiento de un tratado o de la ley, atendiendo a la reciprocidad; los actos de terrorismo no se consideran delitos políticos.',null),
-('aux-canarias:1-a153838ab4','aux-canarias',1,'Toda persona detenida debe ser informada:','["Solo si lo solicita su abogado o un familiar", "En el plazo máximo de 72 horas, una vez puesta a disposición judicial y en presencia de su abogado", "Solo cuando sea puesta a disposición judicial, en presencia de su abogado y en el plazo de setenta y dos horas", "De forma inmediata y comprensible de sus derechos y de las razones de su detención"]'::jsonb,3,'Art. 17.3 CE','Debe ser informada de forma inmediata, y de modo que le sea comprensible, de sus derechos y de las razones de su detención.',null),
-('aux-canarias:1-43c8d813cf','aux-canarias',1,'Según la Constitución, ¿puede alguien ser obligado a declarar sobre su ideología, religión o creencias?','["No", "Sí, ante un juez", "Sí, en los censos oficiales", "Solo los funcionarios"]'::jsonb,0,'Art. 16.2 CE','Nadie podrá ser obligado a declarar sobre su ideología, religión o creencias.',null),
-('aux-canarias:1-6ebd6b6995','aux-canarias',1,'Respecto al medio ambiente, el art. 45.1 reconoce:','["El derecho a disfrutar de un medio ambiente adecuado y el deber de conservarlo", "El derecho a disfrutar de un medio ambiente adecuado, sin establecer ningún deber de conservarlo", "El derecho a explotarlo libremente", "El deber de conservarlo, pero no el derecho a disfrutarlo, que se regula en los Estatutos"]'::jsonb,0,'Art. 45.1 CE','Todos tienen el derecho a disfrutar de un medio ambiente adecuado para el desarrollo de la persona, así como el deber de conservarlo.',null),
-('aux-canarias:1-8a9e7e7cc3','aux-canarias',1,'Las banderas propias de las Comunidades Autónomas:','["Las aprueba el Gobierno de la Nación a propuesta de cada Comunidad", "Están prohibidas en los edificios públicos del Estado", "Sustituyen a la bandera de España en los edificios y actos oficiales de su territorio, si así lo dispone su Estatuto", "Pueden ser reconocidas por los Estatutos y se utilizan junto a la bandera de España en sus edificios y actos oficiales"]'::jsonb,3,'Art. 4.2 CE','Los Estatutos pueden reconocerlas; se usan junto a la bandera de España en sus edificios públicos y actos oficiales.',null),
-('aux-canarias:1-2301c56eb2','aux-canarias',1,'Las asociaciones solo pueden ser disueltas o suspendidas en sus actividades:','["Por orden del Ministerio del Interior", "Por acuerdo del Consejo de Ministros", "En virtud de resolución judicial motivada", "Por decisión de la Delegación del Gobierno"]'::jsonb,2,'Art. 22.4 CE','Solo podrán ser disueltas o suspendidas en virtud de resolución judicial motivada.',null),
-('aux-canarias:1-89e151a5c5','aux-canarias',1,'Según el art. 27.2, la educación tiene por objeto:','["El pleno desarrollo de la personalidad humana en el respeto a los principios democráticos y a los derechos fundamentales", "Preparar para el acceso al empleo y a la función pública", "La formación profesional exclusivamente", "El pleno desarrollo de la personalidad humana en el respeto a la religión mayoritaria y a las tradiciones de cada Comunidad Autónoma"]'::jsonb,0,'Art. 27.2 CE','Tiene por objeto el pleno desarrollo de la personalidad humana en el respeto a los principios democráticos de convivencia y a los derechos y libertades fundamentales.',null),
-('aux-canarias:1-f31feb592f','aux-canarias',1,'Según el art. 2, la Constitución se fundamenta en:','["La indisoluble unidad de la Nación española, y reconoce el derecho a la autonomía de las nacionalidades y regiones", "La voluntad del Jefe del Estado", "La soberanía compartida del Estado y de las Comunidades Autónomas, y reconoce su derecho a la autodeterminación", "El pacto entre los territorios históricos"]'::jsonb,0,'Art. 2 CE','Se fundamenta en la indisoluble unidad de la Nación española y reconoce y garantiza el derecho a la autonomía de las nacionalidades y regiones y la solidaridad entre todas ellas.',null),
-('aux-canarias:1-46cfa36c2e','aux-canarias',1,'¿Quién inspecciona y homologa el sistema educativo?','["Los poderes públicos", "Las universidades", "Los colegios profesionales", "Las asociaciones de padres"]'::jsonb,0,'Art. 27.8 CE','Los poderes públicos inspeccionarán y homologarán el sistema educativo para garantizar el cumplimiento de las leyes.',null),
-('aux-canarias:1-0c3eb36e09','aux-canarias',1,'Según el art. 41, los poderes públicos mantendrán:','["Mutualidades profesionales obligatorias", "Un seguro médico solo para los trabajadores por cuenta ajena", "Un sistema privado de pensiones obligatorio", "Un régimen público de Seguridad Social para todos los ciudadanos"]'::jsonb,3,'Art. 41 CE','Mantendrán un régimen público de Seguridad Social para todos los ciudadanos.',null),
-('aux-canarias:1-ff438fb55d','aux-canarias',1,'Según el art. 39.1, los poderes públicos aseguran:','["Una vivienda digna a cada familia", "La protección social, económica y jurídica de la familia", "La protección social, económica y jurídica de la familia, pero solo de la fundada en el matrimonio", "La educación obligatoria hasta los 25 años"]'::jsonb,1,'Art. 39.1 CE','Los poderes públicos aseguran la protección social, económica y jurídica de la familia.',null),
-('aux-canarias:1-060ef796f4','aux-canarias',1,'Según el art. 50, los poderes públicos garantizarán a los ciudadanos durante la tercera edad:','["Una plaza en una residencia pública", "La gratuidad del transporte público", "Una pensión igual para todos, independientemente de lo cotizado", "Pensiones adecuadas y periódicamente actualizadas"]'::jsonb,3,'Art. 50 CE','Garantizarán, mediante pensiones adecuadas y periódicamente actualizadas, la suficiencia económica en la tercera edad.',null),
-('aux-canarias:1-64f848cf3a','aux-canarias',1,'El sistema tributario, según el art. 31.1, debe ser justo, inspirado en la igualdad y la progresividad, y:','["Proporcional a la renta en todo caso", "Igual para todos los contribuyentes, con independencia de su renta", "En ningún caso tendrá alcance confiscatorio", "Exclusivamente estatal"]'::jsonb,2,'Art. 31.1 CE','Se basa en la igualdad y la progresividad, y en ningún caso tendrá alcance confiscatorio.',null),
-('aux-canarias:1-5631c72632','aux-canarias',1,'Se reconoce a las personas físicas y jurídicas la libertad de:','["Expedir títulos oficiales sin necesidad de homologación", "Fijar libremente los planes de estudio oficiales", "Creación de centros docentes, dentro del respeto a los principios constitucionales", "Creación de centros docentes, que solo podrán impartir enseñanzas no regladas"]'::jsonb,2,'Art. 27.6 CE','Se reconoce la libertad de creación de centros docentes, dentro del respeto a los principios constitucionales.',null),
-('aux-canarias:1-79f5440d0a','aux-canarias',1,'Según el art. 9.2, corresponde a los poderes públicos:','["Promover las condiciones para que la libertad y la igualdad sean reales y efectivas, y remover los obstáculos que lo impidan", "Regular la vida privada de los ciudadanos", "Limitar la participación política", "Garantizar la igualdad de resultados económicos entre todos los ciudadanos y territorios, y suprimir las diferencias de renta que lo impidan"]'::jsonb,0,'Art. 9.2 CE','Deben promover esas condiciones, remover los obstáculos y facilitar la participación de todos los ciudadanos.',null),
-('aux-canarias:1-067ed9a473','aux-canarias',1,'¿Qué regula la ley según el art. 30.2?','["El servicio militar obligatorio, su duración y las causas de exención", "El ejército profesional exclusivamente", "La participación de España en organizaciones internacionales de defensa", "Las obligaciones militares de los españoles y la objeción de conciencia"]'::jsonb,3,'Art. 30.2 CE','La ley fijará las obligaciones militares de los españoles y regulará la objeción de conciencia.',null),
-('aux-canarias:1-87d37044f5','aux-canarias',1,'Según el art. 42, el Estado orientará su política hacia el retorno de:','["Los trabajadores españoles en el extranjero", "Los capitales invertidos fuera", "Los funcionarios destinados en el exterior", "Los estudiantes de Erasmus"]'::jsonb,0,'Art. 42 CE','El Estado velará por los derechos de los trabajadores españoles en el extranjero y orientará su política hacia su retorno.',null),
-('aux-canarias:1-4b9fddedff','aux-canarias',1,'El contenido del derecho de propiedad y de herencia lo delimita:','["Las ordenanzas fiscales de cada municipio", "La voluntad del propietario", "Su función social, de acuerdo con las leyes", "El Registro de la Propiedad"]'::jsonb,2,'Art. 33.2 CE','La función social de estos derechos delimitará su contenido, de acuerdo con las leyes.',null),
-('aux-canarias:1-8ce1365534','aux-canarias',1,'Según el art. 23.1, los ciudadanos participan en los asuntos públicos:','["Solo por medio de los partidos políticos con representación parlamentaria", "Directamente o por medio de representantes elegidos en elecciones periódicas por sufragio censitario", "Por medio de representantes designados por las Cortes Generales y por los Parlamentos autonómicos", "Directamente o por medio de representantes libremente elegidos en elecciones periódicas por sufragio universal"]'::jsonb,3,'Art. 23.1 CE','Participan directamente o por medio de representantes libremente elegidos en elecciones periódicas por sufragio universal.',null),
-('aux-canarias:1-5a2bb7111c','aux-canarias',1,'Las bases de la organización militar se regulan mediante:','["Un real decreto", "Una ley ordinaria", "Una ley orgánica", "Una orden del Ministerio de Defensa"]'::jsonb,2,'Art. 8.2 CE','Una ley orgánica regulará las bases de la organización militar.',null),
-('aux-canarias:1-da5b9d8c8e','aux-canarias',1,'Según el art. 51.1, los poderes públicos garantizarán la defensa de:','["Los consumidores y usuarios, protegiendo mediante procedimientos eficaces su seguridad, salud e intereses económicos", "Los comerciantes minoristas exclusivamente", "Las empresas frente a la competencia desleal y los productores frente a las importaciones de terceros países", "Los productores agrarios"]'::jsonb,0,'Art. 51.1 CE','Garantizarán la defensa de los consumidores y usuarios mediante procedimientos eficaces.',null),
-('aux-canarias:1-5ab4086072','aux-canarias',1,'En el control y la gestión de los centros sostenidos con fondos públicos intervienen:','["Solo la Administración educativa competente", "Los sindicatos más representativos y la Administración", "Solo el director del centro y el titular, en el caso de los centros concertados", "Los profesores, los padres y, en su caso, los alumnos"]'::jsonb,3,'Art. 27.7 CE','Intervienen los profesores, los padres y, en su caso, los alumnos, en los términos que la ley establezca.',null),
-('aux-canarias:1-10333058b2','aux-canarias',1,'Según el art. 19, los españoles tienen derecho a:','["Una vivienda pública en su lugar de residencia", "Cambiar de nacionalidad libremente y entrar y salir de España sin requisitos", "Viajar sin pasaporte a cualquier país y residir en el extranjero sin requisitos", "Elegir libremente su residencia y a circular por el territorio nacional"]'::jsonb,3,'Art. 19 CE','Tienen derecho a elegir libremente su residencia y a circular por el territorio nacional.',null),
-('aux-canarias:1-9a3e4d62bf','aux-canarias',1,'Según el art. 54 CE, el Defensor del Pueblo es:','["Alto comisionado del Gobierno, designado por el Consejo de Ministros para supervisar a la Administración", "Alto comisionado de las Cortes Generales, designado por estas para la defensa de los derechos del Título I", "Alto comisionado de las Cortes Generales, designado por el Rey a propuesta del Congreso", "Órgano del Poder Judicial encargado de la defensa de los derechos fundamentales"]'::jsonb,1,'Art. 54 CE','Puede supervisar la actividad de la Administración, dando cuenta a las Cortes Generales.',null),
-('aux-canarias:1-a0b1607df8','aux-canarias',1,'La reforma del artículo 49 de la Constitución aprobada en 2024 sustituyó la expresión «disminuidos físicos, sensoriales y psíquicos» por:','["Personas con discapacidad", "Personas dependientes", "Personas con capacidades diferentes", "Personas con diversidad funcional"]'::jsonb,0,'Art. 49 CE (reforma de 17 de febrero de 2024)','Fue la tercera reforma de la Constitución, tras las de 1992 (art. 13.2) y 2011 (art. 135).',null),
-('aux-canarias:2-5a79ffe05e','aux-canarias',2,'Según el art. 152.1 CE, el Tribunal Superior de Justicia:','["Culmina la organización judicial en el ámbito territorial de la Comunidad Autónoma, sin perjuicio de la jurisdicción del Tribunal Supremo", "Es el órgano jurisdiccional superior en todos los órdenes dentro de la Comunidad, sin que quepa recurso ante el Tribunal Supremo", "Es el órgano de gobierno de los jueces de la Comunidad Autónoma", "Depende del Gobierno autonómico, que nombra a su Presidente"]'::jsonb,0,'Art. 152.1 CE','Las sucesivas instancias procesales se agotan ante órganos radicados en el mismo territorio de la CA en que esté el órgano competente en primera instancia.',null),
-('aux-canarias:2-813217ed97','aux-canarias',2,'Según el artículo 137 de la Constitución, el Estado se organiza territorialmente en:','["Provincias, Comunidades Autónomas y Ciudades Autónomas", "Municipios, islas y Comunidades Autónomas", "Municipios, provincias y Comunidades Autónomas", "Municipios, comarcas, provincias y regiones"]'::jsonb,2,'Art. 137 CE','Todas estas entidades gozan de autonomía para la gestión de sus respectivos intereses.',null),
-('aux-canarias:2-975eb421e7','aux-canarias',2,'Según la Constitución, el gobierno y la administración de los municipios corresponde a:','["Las Diputaciones Provinciales, a través de sus delegaciones comarcales en cada municipio", "Los Delegados del Gobierno, con la colaboración de los Concejales elegidos por los vecinos", "Las asambleas vecinales abiertas, presididas por el Alcalde y el Secretario municipal", "Sus respectivos Ayuntamientos, integrados por los Alcaldes y los Concejales"]'::jsonb,3,'Art. 140 CE','Los Concejales son elegidos por los vecinos por sufragio universal, igual, libre, directo y secreto.',null),
-('aux-canarias:2-37c44953c6','aux-canarias',2,'Según el artículo 140 de la Constitución, los Alcaldes serán elegidos:','["Por el Delegado del Gobierno, a propuesta de los Concejales", "Por el Pleno de la Diputación Provincial", "Por los Concejales o por los vecinos", "Siempre por sufragio universal directo de los vecinos"]'::jsonb,2,'Art. 140 CE','La ley regula las condiciones en las que procede el régimen del concejo abierto.',null),
-('aux-canarias:2-187e04b18e','aux-canarias',2,'¿Qué tipo de ley es necesaria para alterar los límites provinciales?','["Una ley orgánica aprobada por las Cortes Generales", "Un real decreto del Consejo de Ministros", "Una ley ordinaria de las Cortes Generales, por mayoría absoluta", "Una ley de la Comunidad Autónoma afectada, previo informe estatal"]'::jsonb,0,'Art. 141.1 CE','La provincia es una entidad local con personalidad jurídica propia, agrupación de municipios y división territorial para el cumplimiento de las actividades del Estado.',null),
-('aux-canarias:2-b2fb0d1b6f','aux-canarias',2,'En los archipiélagos, las islas tendrán además su administración propia en forma de:','["Diputaciones forales", "Cabildos o Consejos", "Juntas Generales", "Mancomunidades insulares"]'::jsonb,1,'Art. 141.4 CE','Los Cabildos existen en Canarias y los Consejos Insulares en Baleares.',null),
-('aux-canarias:2-a76acbf024','aux-canarias',2,'Según el artículo 143.2 de la Constitución, la iniciativa del proceso autonómico corresponde a todas las Diputaciones interesadas o al órgano interinsular correspondiente y a:','["Los municipios que representen un tercio del censo electoral de la región histórica", "Las tres cuartas partes de los municipios que representen la mayoría absoluta de los electores", "La mitad de los municipios de cada provincia, sea cual sea su población", "Las dos terceras partes de los municipios cuya población represente, al menos, la mayoría del censo electoral de cada provincia o isla"]'::jsonb,3,'Art. 143.2 CE','Los requisitos deben cumplirse en el plazo de seis meses desde el primer acuerdo de una Corporación local.',null),
-('aux-canarias:2-abffe64371','aux-canarias',2,'¿En qué plazo deben cumplirse los requisitos de iniciativa autonómica del artículo 143.2 de la Constitución?','["Dos años desde que se constituya la asamblea de parlamentarios", "Seis meses desde el primer acuerdo adoptado por alguna de las Corporaciones locales interesadas", "Tres meses desde el acuerdo de la última de las Diputaciones interesadas", "Un año desde la publicación de la Constitución en el Boletín Oficial del Estado y en los diarios oficiales"]'::jsonb,1,'Art. 143.2 CE','Si la iniciativa no prospera, solo puede reiterarse pasados cinco años.',null),
-('aux-canarias:2-63ab67fd57','aux-canarias',2,'Si la iniciativa autonómica del artículo 143 no prospera:','["Podrá reiterarse pasados tres años", "Solo podrá reiterarse pasados cinco años", "Podrá reiterarse al año siguiente", "No podrá volver a plantearse nunca"]'::jsonb,1,'Art. 143.3 CE','Así lo dispone el artículo 143.3 de la Constitución.',null),
-('aux-canarias:2-7c55b31439','aux-canarias',2,'Según el artículo 144 de la Constitución, las Cortes Generales, mediante ley orgánica y por motivos de interés nacional, podrán:','["Integrar dos Comunidades Autónomas limítrofes en una sola, sin necesidad de referéndum", "Disolver una Comunidad Autónoma que incumpla de forma grave las obligaciones que le imponen la Constitución u otras leyes", "Suspender la autonomía de una Comunidad Autónoma por un plazo máximo de seis meses", "Autorizar la constitución de una Comunidad Autónoma cuyo ámbito territorial no supere el de una provincia y no reúna las condiciones del artículo 143.1"]'::jsonb,3,'Art. 144 a) CE','El artículo 155 no permite disolver Comunidades, sino adoptar medidas para obligarlas a cumplir.',null),
-('aux-canarias:2-87e0cabf95','aux-canarias',2,'¿Qué prohíbe el artículo 145 de la Constitución?','["Que una Comunidad Autónoma tenga varias provincias", "La federación de Comunidades Autónomas", "Los convenios entre Comunidades Autónomas", "Que las Comunidades Autónomas tengan himno propio"]'::jsonb,1,'Art. 145.1 CE','Sí se permiten convenios entre Comunidades para la gestión de servicios propios, que deben comunicarse a las Cortes Generales.',null),
-('aux-canarias:2-9fb0855561','aux-canarias',2,'Los acuerdos de cooperación entre Comunidades Autónomas, distintos de los convenios para gestión de servicios propios, requieren:','["El dictamen del Consejo de Estado", "La aprobación del Consejo de Ministros", "La autorización de las Cortes Generales", "Una simple comunicación a las Cortes Generales"]'::jsonb,2,'Art. 145.2 CE','Los convenios para la gestión y prestación de servicios propios solo deben comunicarse a las Cortes.',null),
-('aux-canarias:2-fb504bf285','aux-canarias',2,'Según el artículo 147 de la Constitución, el Estatuto de Autonomía es:','["Un tratado entre el Estado y la Comunidad Autónoma", "Un reglamento del Gobierno de la Nación para cada Comunidad", "La norma institucional básica de cada Comunidad Autónoma", "Una ley ordinaria aprobada por el Parlamento autonómico"]'::jsonb,2,'Art. 147.1 CE','El Estado lo reconoce y ampara como parte integrante de su ordenamiento jurídico.',null),
-('aux-canarias:2-46c64ca846','aux-canarias',2,'¿Cuál de los siguientes contenidos NO exige la Constitución que figure en los Estatutos de Autonomía?','["La delimitación de su territorio", "La denominación de la Comunidad", "La lengua cooficial de la Comunidad", "Las competencias asumidas"]'::jsonb,2,'Art. 147.2 CE','El art. 147.2 exige denominación, delimitación del territorio, denominación, organización y sede de las instituciones propias y competencias asumidas.',null),
-('aux-canarias:2-43b1bae131','aux-canarias',2,'La reforma de los Estatutos de Autonomía requiere, en todo caso:','["Un referéndum en todo el territorio nacional", "La aprobación por las Cortes Generales mediante ley orgánica", "El acuerdo del Senado por mayoría de tres quintos", "La aprobación por el Gobierno de la Nación mediante real decreto"]'::jsonb,1,'Art. 147.3 CE','El procedimiento lo fija cada Estatuto.',null),
-('aux-canarias:2-e329be8f4c','aux-canarias',2,'Según el artículo 148.2 de la Constitución, las Comunidades Autónomas podían ampliar sucesivamente sus competencias transcurridos:','["Diez años", "Dos años", "Tres años", "Cinco años"]'::jsonb,3,'Art. 148.2 CE','Mediante la reforma de sus Estatutos, dentro del marco del artículo 149.',null),
-('aux-canarias:2-bb43f6d555','aux-canarias',2,'Las materias no atribuidas expresamente al Estado por la Constitución podrán corresponder a las Comunidades Autónomas:','["Por acuerdo de la Conferencia de Presidentes", "Solo mediante ley de transferencia", "En virtud de sus respectivos Estatutos", "Siempre, de forma automática"]'::jsonb,2,'Art. 149.3 CE','Las no asumidas por los Estatutos corresponden al Estado, cuyo derecho es en todo caso supletorio del de las Comunidades Autónomas.',null),
-('aux-canarias:2-cef9843825','aux-canarias',2,'En caso de conflicto, las normas del Estado prevalecen sobre las de las Comunidades Autónomas:','["En todo lo que no esté atribuido a la exclusiva competencia de estas", "Solo en materia de relaciones internacionales", "Solo si la norma estatal es posterior", "En todo caso, sin excepción alguna"]'::jsonb,0,'Art. 149.3 CE','Es la cláusula de prevalencia del derecho estatal.',null),
-('aux-canarias:2-c6fa9f78b0','aux-canarias',2,'¿Qué leyes permiten a las Cortes atribuir a las Comunidades Autónomas la facultad de dictar normas legislativas en el marco de principios, bases y directrices fijados por una ley estatal?','["Las leyes de bases", "Las leyes marco", "Las leyes de armonización", "Las leyes orgánicas de transferencia"]'::jsonb,1,'Art. 150.1 CE','Las leyes de bases sirven para delegar en el Gobierno la elaboración de textos articulados.',null),
-('aux-canarias:2-1deadce544','aux-canarias',2,'La transferencia o delegación a las Comunidades Autónomas de facultades de titularidad estatal se hace mediante:','["Ley ordinaria", "Real decreto legislativo", "Ley orgánica", "Ley marco"]'::jsonb,2,'Art. 150.2 CE','Debe prever la correspondiente transferencia de medios financieros y las formas de control que se reserve el Estado.',null),
-('aux-canarias:2-a6decd5120','aux-canarias',2,'¿Quién aprecia la necesidad de dictar una ley de armonización?','["El Senado, por mayoría de dos tercios, a propuesta de la Comisión General de las CCAA", "El Tribunal Constitucional, a instancia del Gobierno o de cincuenta diputados", "Las Cortes Generales, por mayoría absoluta de cada Cámara", "El Gobierno de la Nación, previo dictamen favorable del Consejo de Estado"]'::jsonb,2,'Art. 150.3 CE','Lo exige el interés general, aunque se trate de materias atribuidas a la competencia de las Comunidades Autónomas.',null),
-('aux-canarias:2-e466557fff','aux-canarias',2,'En la vía del artículo 151 de la Constitución, la iniciativa autonómica debía ratificarse mediante referéndum por:','["La mayoría absoluta de los votos válidos emitidos en el conjunto de toda España", "El voto afirmativo de la mayoría absoluta de los electores de cada provincia", "La mayoría simple de los votos emitidos en el conjunto del territorio de la futura Comunidad", "Dos tercios de los votantes de cada provincia"]'::jsonb,1,'Art. 151.1 CE','Además, la iniciativa debía acordarse por las Diputaciones y por las tres cuartas partes de los municipios de cada provincia.',null),
-('aux-canarias:2-fa15375259','aux-canarias',2,'Según el artículo 152 de la Constitución, el Presidente de la Comunidad Autónoma es:','["Elegido por el Senado entre los senadores de la Comunidad", "Elegido directamente por los ciudadanos de la Comunidad en las elecciones autonómicas y nombrado por el Rey", "Nombrado por el Presidente del Gobierno, a propuesta de la Asamblea", "Elegido por la Asamblea Legislativa de entre sus miembros y nombrado por el Rey"]'::jsonb,3,'Art. 152.1 CE','Dirige el Consejo de Gobierno y ostenta la suprema representación de la Comunidad y la ordinaria del Estado en ella.',null),
-('aux-canarias:2-4eb286cc34','aux-canarias',2,'El control económico y presupuestario de los órganos de las Comunidades Autónomas corresponde, según el artículo 153 de la Constitución, a:','["La jurisdicción contencioso-administrativa", "El Tribunal de Cuentas", "El Ministerio de Hacienda", "El Tribunal Constitucional"]'::jsonb,1,'Art. 153 d) CE','El TC controla las disposiciones con fuerza de ley y la jurisdicción contencioso-administrativa, la administración autónoma y sus reglamentos.',null),
-('aux-canarias:2-1f8f06a0d8','aux-canarias',2,'¿Quién controla las funciones delegadas a las Comunidades Autónomas conforme al artículo 150.2 de la Constitución?','["El Tribunal de Cuentas, previo informe de la Intervención General", "El Tribunal Constitucional, previo recurso del Senado", "Los Tribunales Superiores de Justicia", "El Gobierno, previo dictamen del Consejo de Estado"]'::jsonb,3,'Art. 153 b) CE','Es una de las cuatro vías de control de la actividad autonómica que enumera el artículo 153.',null),
-('aux-canarias:2-1c5c97f9de','aux-canarias',2,'Para aplicar las medidas del artículo 155 de la Constitución, el Gobierno necesita:','["Requerir previamente al Presidente de la Comunidad Autónoma y la aprobación de la mayoría absoluta del Senado", "La aprobación del Consejo de Estado y del Congreso", "La autorización del Congreso de los Diputados por mayoría de tres quintos", "Un dictamen favorable del Tribunal Constitucional"]'::jsonb,0,'Art. 155.1 CE','Se aplica si una Comunidad no cumple las obligaciones de la Constitución o las leyes o actúa contra el interés general de España.',null),
-('aux-canarias:2-0f99be4b76','aux-canarias',2,'¿Qué fondo prevé el artículo 158.2 de la Constitución para corregir desequilibrios económicos interterritoriales?','["El Fondo de Suficiencia Global", "El Fondo de Compensación", "El Fondo de Garantía de Servicios Públicos Fundamentales", "El Fondo de Cohesión Territorial"]'::jsonb,1,'Art. 158.2 CE','Sus recursos se distribuyen por las Cortes Generales entre las Comunidades Autónomas y provincias.',null),
-('aux-canarias:3-cb29a8fb89','aux-canarias',3,'¿Qué clases de competencias ejerce la Comunidad Autónoma de Canarias según su Estatuto?','["Exclusivas, de desarrollo legislativo y de ejecución, y ejecutivas", "Plenas, compartidas y residuales, según la cláusula de cierre del Estatuto", "Exclusivas, concurrentes y delegadas", "Exclusivas, compartidas con los cabildos, de ejecución y residuales asumidas por cláusula general"]'::jsonb,0,'Art. 94.1 EACan','La Comunidad Autónoma ejerce competencias exclusivas, de desarrollo legislativo y de ejecución y ejecutivas.',null),
-('aux-canarias:3-006f6a5106','aux-canarias',3,'En el ámbito de sus competencias exclusivas, ¿qué potestades ejerce la Comunidad Autónoma de Canarias?','["La legislativa, la reglamentaria y la función ejecutiva, de forma íntegra", "Solo la reglamentaria y la ejecutiva, quedando la legislativa reservada al Estado", "La legislativa, en el marco de las bases estatales", "Solo la ejecutiva, salvo que una ley estatal le atribuya potestad reglamentaria"]'::jsonb,0,'Art. 95.1 EACan','En sus competencias exclusivas ejerce de forma íntegra la potestad legislativa, la reglamentaria y la función ejecutiva.',null),
-('aux-canarias:3-2f53e683f5','aux-canarias',3,'En las competencias de desarrollo legislativo y de ejecución, ¿en qué marco actúa la Comunidad Autónoma de Canarias?','["Sin sujeción a ninguna norma estatal", "En el marco de las bases que fije el Estado", "En el marco de los acuerdos de la Comisión Bilateral de Cooperación con el Estado", "En el marco de los convenios con los cabildos"]'::jsonb,1,'Art. 96.1 EACan','Le corresponden la potestad legislativa, reglamentaria y ejecutiva en el marco de las bases que fije el Estado.',null),
-('aux-canarias:3-ff2f4999c8','aux-canarias',3,'En el ámbito de las competencias ejecutivas, ¿qué potestad reglamentaria corresponde a Canarias?','["La aprobación de reglamentos ejecutivos de leyes estatales", "Ninguna potestad reglamentaria, que corresponde en exclusiva al Gobierno de Canarias", "Ninguna, porque la potestad reglamentaria se reserva al Estado en las competencias ejecutivas", "La aprobación de reglamentos internos de organización de los servicios"]'::jsonb,3,'Art. 97 b) EACan','En las competencias ejecutivas, la potestad reglamentaria comprende la aprobación de reglamentos internos de organización de los servicios.',null),
-('aux-canarias:3-48aa80502b','aux-canarias',3,'¿Qué establece el principio de prevalencia del Estatuto de Autonomía de Canarias?','["Que el derecho propio en competencias exclusivas se aplica con preferencia a cualquier otro", "Que el derecho estatal prevalece siempre sobre el canario", "Que las ordenanzas insulares prevalecen sobre las leyes autonómicas", "Que la ley estatal posterior prevalece sobre la ley autonómica anterior"]'::jsonb,0,'Art. 98 EACan','El derecho propio de Canarias en materia de competencia exclusiva es aplicable en su territorio con preferencia a cualquier otro.',null),
-('aux-canarias:3-b48af8858c','aux-canarias',3,'¿Cómo ejerce Canarias las competencias no contempladas expresamente en su Estatuto?','["Asumiéndolas automáticamente por cláusula residual", "En las materias que le sean transferidas o delegadas por el Estado", "Por acuerdo del Gobierno de Canarias, que las asume de forma provisional hasta su transferencia", "Mediante ley del Parlamento de Canarias aprobada por mayoría absoluta de la Cámara"]'::jsonb,1,'Art. 100.1 EACan','La Comunidad ejercerá las competencias no contempladas en el Estatuto en las materias que le sean transferidas o delegadas por el Estado.',null),
-('aux-canarias:3-fa8de271d5','aux-canarias',3,'¿Qué debe tener en cuenta la normativa estatal según el artículo 101 del Estatuto de Canarias?','["La opinión vinculante del Parlamento de Canarias", "La previa conformidad del Gobierno de Canarias", "El informe previo de los cabildos insulares", "Las singularidades derivadas del carácter ultraperiférico de Canarias"]'::jsonb,3,'Art. 101 EACan','La normativa del Estado tendrá en cuenta las singularidades derivadas del carácter ultraperiférico de Canarias reconocidas por la Unión Europea.',null),
-('aux-canarias:3-175e47c2c1','aux-canarias',3,'¿Qué carácter tiene la competencia de Canarias para establecer la organización y el régimen de funcionamiento de su Administración?','["Ejecutiva", "Exclusiva, sin perjuicio del artículo 149.1.18 de la Constitución", "Compartida con el Estado", "De desarrollo legislativo de las bases estatales"]'::jsonb,1,'Art. 104 EACan','Es competencia exclusiva, sin perjuicio del art. 149.1.18 CE, e incluye crear, modificar y suprimir órganos, unidades y entidades.',null),
-('aux-canarias:3-4d71ef22ed','aux-canarias',3,'¿Qué circunstancias de Canarias deben tener en cuenta los poderes públicos al adaptar sus políticas, según el artículo 3 del Estatuto?','["La lejanía, la insularidad y la condición ultraperiférica", "La lengua, la cultura y la historia propias", "La densidad de población, el turismo y la escasez de recursos hídricos", "La riqueza de sus recursos naturales y la vocación atlántica de su economía"]'::jsonb,0,'Art. 3 EACan','Los poderes públicos tendrán en cuenta la lejanía, la insularidad y la condición ultraperiférica al adaptar sus políticas y decisiones.',null),
-('aux-canarias:3-c8571c1448','aux-canarias',3,'¿Qué califica el Estatuto de Autonomía como norma institucional básica de Canarias?','["La Ley de Cabildos Insulares", "La Ley de Municipios de Canarias", "La Ley del Gobierno de Canarias", "El propio Estatuto de Autonomía"]'::jsonb,3,'Art. 2.1 EACan','Los poderes de la Comunidad emanan de la Constitución y del pueblo canario, en los términos del Estatuto, que es su norma institucional básica.',null),
-('aux-canarias:3-e62f315e89','aux-canarias',3,'¿Qué órgano controla la constitucionalidad de las leyes del Parlamento de Canarias?','["La Audiencia de Cuentas de Canarias", "El Tribunal Superior de Justicia de Canarias", "El Tribunal Constitucional", "El Consejo Consultivo de Canarias"]'::jsonb,2,'Art. 47.2 EACan','El control de constitucionalidad de las leyes y normas con fuerza de ley de Canarias corresponde al Tribunal Constitucional.',null),
-('aux-canarias:3-a408780120','aux-canarias',3,'¿Dónde deben publicarse las leyes del Parlamento de Canarias y en qué plazo?','["Solo en el BOE, en el plazo de un mes, sin necesidad de publicarla en el BOC", "En el BOC en 30 días, sin publicación en el BOE", "En el BOC en 15 días desde su promulgación, sin necesidad de publicarlas en el BOE", "En el BOC en 15 días desde su aprobación, y en el BOE"]'::jsonb,3,'Art. 47.1 EACan','Se publican en el BOC en 15 días desde su aprobación y en el BOE; la entrada en vigor se rige por la fecha del BOC.',null)
+('admin-navarra:28-2d6eac6d37','admin-navarra',28,'Al lanzar un dado normal de seis caras, ¿qué probabilidad hay de sacar un número par?','["3/5", "1/2", "1/6", "2/3"]'::jsonb,1,'Psicotécnicos','Hay 3 casos favorables (2, 4 y 6) de 6 posibles: 3/6 = 1/2.',null)
 on conflict (id) do update set oposicion=excluded.oposicion,tema=excluded.tema,pregunta=excluded.pregunta,opciones=excluded.opciones,correcta=excluded.correcta,articulo=excluded.articulo,explicacion=excluded.explicacion,examen=excluded.examen;

@@ -1627,7 +1627,15 @@ const LEXNAV="https://www.lexnavarra.navarra.es/detalle.asp?r="; // LexNavarra, 
 const SEDE_MAD="https://sede.madrid.es/eli/es-md-01860896/"; // normas municipales de Madrid (Cibelex), sin anclas por artículo
 const BOC="https://www.gobiernodecanarias.org/boc/"; // normas de Canarias solo publicadas en el BOC, sin anclas por artículo
 const BOJA="https://www.juntadeandalucia.es/boja/"; // normas de Andalucía solo publicadas en el BOJA, sin anclas por artículo
+const DOGV="https://dogv.gva.es/es/eli/es-vc/"; // normas valencianas solo publicadas en el DOGV, sin anclas por artículo
 const NORMAS=[
+  // Auxiliar Administrativo de la Generalitat Valenciana (aux-gva): las normas valencianas llevan «Comunitat Valenciana» en la referencia
+  [/\bEACV\b/,"https://www.boe.es/buscar/act.php?id=BOE-A-1982-17235"],
+  [/\bLey 5\/1983 Comunitat Valenciana\b/,"https://www.boe.es/buscar/act.php?id=BOE-A-1984-3460"],[/\bLey 4\/2021 Comunitat Valenciana\b/,"https://www.boe.es/buscar/act.php?id=BOE-A-2021-8880"],
+  [/\bLey 1\/2015 Comunitat Valenciana\b/,"https://www.boe.es/buscar/act.php?id=BOE-A-2015-1952"],[/\bLey 9\/2003 Comunitat Valenciana\b/,"https://www.boe.es/buscar/act.php?id=BOE-A-2003-9334"],
+  [/\bDecreto 42\/2019 Comunitat Valenciana\b/,DOGV+"d/2019/03/22/42/"],[/\bDecreto 54\/2025 Comunitat Valenciana\b/,DOGV+"d/2025/04/15/54/"],
+  [/\bDecreto 30\/2025 Comunitat Valenciana\b/,DOGV+"d/2025/02/25/30/"],[/\bOrden 19\/2013 Comunitat Valenciana\b/,DOGV+"o/2013/12/03/19/"],
+  [/\bLey 31\/1995\b/,BOE_ELI+"l/1995/11/08/31/con"],
   // Auxiliar Administrativo de la Junta de Andalucía (aux-junta-and): las normas andaluzas llevan «Andalucía» en la referencia
   [/\bEAAnd\b/,"https://www.boe.es/buscar/act.php?id=BOE-A-2007-5825"],
   [/\bLey 6\/2006 Andalucía\b/,"https://www.boe.es/buscar/act.php?id=BOE-A-2006-20848"],[/\bLey 9\/2007 Andalucía\b/,"https://www.boe.es/buscar/act.php?id=BOE-A-2007-19819"],
@@ -1693,6 +1701,7 @@ function fuente(ref){
     if(url.startsWith(SEDE_MAD))return{url,txt:"Ver la norma en la sede del Ayuntamiento"};
     if(url.startsWith(BOC))return{url,txt:"Ver la norma en el BOC"};
     if(url.startsWith(BOJA))return{url,txt:"Ver la norma en el BOJA"};
+    if(url.startsWith(DOGV))return{url,txt:"Ver la norma en el DOGV"};
     if(url.startsWith(LEXNAV))return{url,txt:"Ver la norma en LexNavarra"};
     const m=ref.match(/^Arts?\.\s*(\d+)(\s*bis)?/);
     return{url:url+(m?"#a"+m[1]+(m[2]?"bis":""):""),txt:m?"Ver el artículo en el BOE":"Ver la norma en el BOE"};

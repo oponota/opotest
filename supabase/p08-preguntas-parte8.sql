@@ -1,5 +1,531 @@
--- Banco de preguntas, parte 8 de 24. Ejecútalo en Supabase → SQL Editor DESPUÉS de 1-configuracion.sql y 8-oposiciones.sql.
+-- Banco de preguntas, parte 8 de 27. Ejecútalo en Supabase → SQL Editor DESPUÉS de 1-configuracion.sql y 8-oposiciones.sql.
 insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,articulo,explicacion,examen) values
+('aux-age:29-dadb76b261','aux-age',29,'¿Qué palabra NO pertenece al grupo? Lunes, miércoles, enero, viernes, domingo','["Viernes", "Lunes", "Domingo", "Enero"]'::jsonb,3,'Psicotécnicos','Todas son días de la semana salvo enero, que es un mes.',null),
+('aux-age:29-ed7e90001d','aux-age',29,'¿Qué palabra NO pertenece al grupo? Congreso, Senado, Tribunal Supremo, Cortes Generales','["Tribunal Supremo", "Congreso", "Cortes Generales", "Senado"]'::jsonb,0,'Psicotécnicos','Congreso y Senado forman las Cortes Generales (poder legislativo); el Tribunal Supremo es un órgano judicial.',null),
+('aux-age:29-c8e783781c','aux-age',29,'¿Qué palabra NO pertenece al grupo? Word, Excel, PowerPoint, Windows, Outlook','["Excel", "PowerPoint", "Windows", "Outlook"]'::jsonb,2,'Psicotécnicos','Todas son aplicaciones de Microsoft 365 salvo Windows, que es el sistema operativo.',null),
+('aux-age:29-97d710dadb','aux-age',29,'¿Qué palabra NO pertenece al grupo? Cuadrado, triángulo, rombo, cubo, pentágono','["Cubo", "Pentágono", "Rombo", "Triángulo"]'::jsonb,0,'Psicotécnicos','Todas son figuras planas salvo el cubo, que es un cuerpo geométrico.',null),
+('aux-age:29-676e44bdbb','aux-age',29,'¿Qué palabra NO pertenece al grupo? Alcalde, concejal, pleno, senador, junta de gobierno local','["Senador", "Concejal", "Alcalde", "Pleno"]'::jsonb,0,'Psicotécnicos','Todos son órganos o cargos municipales salvo el senador.',null),
+('aux-age:29-1037bae854','aux-age',29,'¿Qué palabra NO pertenece al grupo? Kilogramo, metro, litro, segundo, euro','["Litro", "Euro", "Segundo", "Metro"]'::jsonb,1,'Psicotécnicos','Todas son unidades de medida salvo el euro, que es una moneda.',null),
+('aux-age:29-5d961d6ef2','aux-age',29,'¿Qué palabra está bien escrita?','["Cónyugue", "Cónyujue", "Conyuge", "Cónyuge"]'::jsonb,3,'Psicotécnicos','Se escribe cónyuge: con g y sin u, y con tilde por ser esdrújula.',null),
+('aux-age:29-263c23b7be','aux-age',29,'Indica la forma correcta:','["Espontánio", "Espontáneo", "Expontáneo", "Espontaneo"]'::jsonb,1,'Psicotécnicos','Espontáneo se escribe con s y lleva tilde (esdrújula).',null),
+('aux-age:29-0f8a533521','aux-age',29,'¿Qué forma verbal es correcta en «Hay que ___ los posibles retrasos»?','["Proveer", "Preber", "Prever", "Preveer"]'::jsonb,2,'Psicotécnicos','El verbo es prever (ver con anticipación), que se conjuga como ver. «Preveer» no existe; proveer significa suministrar.',null),
+('aux-age:29-b9a140d6ad','aux-age',29,'Completa correctamente: «Espero que no ___ problemas con la solicitud»','["haya", "allá", "halla", "aya"]'::jsonb,0,'Psicotécnicos','Haya es el subjuntivo de haber. Halla es del verbo hallar (encontrar), aya es una cuidadora y allá un adverbio de lugar.',null),
+('aux-age:29-2dabb344e3','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Tributos | 1 | A | de la 2 a la 7
+Licencias | 2 | A | de la 5 a la 13
+Sanciones | 2 | B | de la 7 a la 13
+Subvenciones | 2 | C | de la 4 a la 12
+Becas | 3 | A | de la 4 a la 19
+Nóminas | 3 | B | de la 1 a la 12
+¿Qué código corresponde a un expediente de Licencias guardado en su estantería n.º 8?','["3-B-08", "A-2-08", "2-A-08", "2-B-08"]'::jsonb,2,'Psicotécnicos','Licencias está en la planta 2, pasillo A: 2-A-08.',null),
+('aux-age:29-ec59789927','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Tributos | 1 | A | de la 2 a la 7
+Licencias | 2 | A | de la 5 a la 13
+Sanciones | 2 | B | de la 7 a la 13
+Subvenciones | 2 | C | de la 4 a la 12
+Becas | 3 | A | de la 4 a la 19
+Nóminas | 3 | B | de la 1 a la 12
+¿De qué materia es el expediente con código 3-A-16?','["Licencias", "Tributos", "Sanciones", "Becas"]'::jsonb,3,'Psicotécnicos','La planta 3, pasillo A, corresponde a Becas, que ocupa de la estantería 4 a la 19.',null),
+('aux-age:29-d07e9f4c03','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Tributos | 1 | A | de la 2 a la 7
+Licencias | 2 | A | de la 5 a la 13
+Sanciones | 2 | B | de la 7 a la 13
+Subvenciones | 2 | C | de la 4 a la 12
+Becas | 3 | A | de la 4 a la 19
+Nóminas | 3 | B | de la 1 a la 12
+¿Cuántas estanterías ocupa Tributos?','["7", "5", "6", "8"]'::jsonb,2,'Psicotécnicos','De la 2 a la 7, ambas incluidas: 7 − 2 + 1 = 6.',null),
+('aux-age:29-a82ae2b832','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Tributos | 1 | A | de la 2 a la 7
+Licencias | 2 | A | de la 5 a la 13
+Sanciones | 2 | B | de la 7 a la 13
+Subvenciones | 2 | C | de la 4 a la 12
+Becas | 3 | A | de la 4 a la 19
+Nóminas | 3 | B | de la 1 a la 12
+¿Qué materia ocupa más estanterías?','["Becas", "Tributos", "Licencias", "Nóminas"]'::jsonb,0,'Psicotécnicos','Estanterías por materia: Tributos 6, Licencias 9, Sanciones 7, Subvenciones 9, Becas 16, Nóminas 12.',null),
+('aux-age:29-b42513debf','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Tributos | 1 | A | de la 2 a la 7
+Licencias | 2 | A | de la 5 a la 13
+Sanciones | 2 | B | de la 7 a la 13
+Subvenciones | 2 | C | de la 4 a la 12
+Becas | 3 | A | de la 4 a la 19
+Nóminas | 3 | B | de la 1 a la 12
+¿Cuántas estanterías hay en total en la planta 2?','["24", "25", "26", "35"]'::jsonb,1,'Psicotécnicos','Se suman las estanterías de las materias de la planta 2: 9 + 7 + 9 = 25.',null),
+('aux-age:29-3261d6645b','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Tributos | 1 | A | de la 2 a la 7
+Licencias | 2 | A | de la 5 a la 13
+Sanciones | 2 | B | de la 7 a la 13
+Subvenciones | 2 | C | de la 4 a la 12
+Becas | 3 | A | de la 4 a la 19
+Nóminas | 3 | B | de la 1 a la 12
+¿Cuál de estos códigos NO puede existir en el archivo?','["2-B-13", "2-A-08", "3-A-22", "3-B-04"]'::jsonb,2,'Psicotécnicos','En la planta 3, pasillo A (Becas), las estanterías solo llegan a la 19; los demás códigos están dentro de los tramos de la tabla.',null),
+('aux-age:29-c2adde86f5','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Urbanismo | 1 | A | de la 7 a la 27
+Nóminas | 1 | B | de la 2 a la 16
+Licencias | 1 | C | de la 6 a la 17
+Contratos | 2 | B | de la 9 a la 17
+Becas | 3 | B | de la 9 a la 20
+Tributos | 3 | C | de la 6 a la 23
+¿Qué código corresponde a un expediente de Urbanismo guardado en su estantería n.º 12?','["1-A-12", "1-B-12", "A-1-12", "2-B-12"]'::jsonb,0,'Psicotécnicos','Urbanismo está en la planta 1, pasillo A: 1-A-12.',null),
+('aux-age:29-b8483f4de3','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Urbanismo | 1 | A | de la 7 a la 27
+Nóminas | 1 | B | de la 2 a la 16
+Licencias | 1 | C | de la 6 a la 17
+Contratos | 2 | B | de la 9 a la 17
+Becas | 3 | B | de la 9 a la 20
+Tributos | 3 | C | de la 6 a la 23
+¿De qué materia es el expediente con código 1-C-11?','["Licencias", "Becas", "Nóminas", "Tributos"]'::jsonb,0,'Psicotécnicos','La planta 1, pasillo C, corresponde a Licencias, que ocupa de la estantería 6 a la 17.',null),
+('aux-age:29-4ad2e9594b','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Urbanismo | 1 | A | de la 7 a la 27
+Nóminas | 1 | B | de la 2 a la 16
+Licencias | 1 | C | de la 6 a la 17
+Contratos | 2 | B | de la 9 a la 17
+Becas | 3 | B | de la 9 a la 20
+Tributos | 3 | C | de la 6 a la 23
+¿Cuántas estanterías ocupa Licencias?','["14", "13", "12", "11"]'::jsonb,2,'Psicotécnicos','De la 6 a la 17, ambas incluidas: 17 − 6 + 1 = 12.',null),
+('aux-age:29-6a2905a2d4','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Urbanismo | 1 | A | de la 7 a la 27
+Nóminas | 1 | B | de la 2 a la 16
+Licencias | 1 | C | de la 6 a la 17
+Contratos | 2 | B | de la 9 a la 17
+Becas | 3 | B | de la 9 a la 20
+Tributos | 3 | C | de la 6 a la 23
+¿Qué materia ocupa más estanterías?','["Urbanismo", "Becas", "Licencias", "Nóminas"]'::jsonb,0,'Psicotécnicos','Estanterías por materia: Urbanismo 21, Nóminas 15, Licencias 12, Contratos 9, Becas 12, Tributos 18.',null),
+('aux-age:29-e3ae6a2051','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Urbanismo | 1 | A | de la 7 a la 27
+Nóminas | 1 | B | de la 2 a la 16
+Licencias | 1 | C | de la 6 a la 17
+Contratos | 2 | B | de la 9 a la 17
+Becas | 3 | B | de la 9 a la 20
+Tributos | 3 | C | de la 6 a la 23
+¿Cuántas estanterías hay en total en la planta 1?','["58", "49", "47", "48"]'::jsonb,3,'Psicotécnicos','Se suman las estanterías de las materias de la planta 1: 21 + 15 + 12 = 48.',null),
+('aux-age:29-3a2e9217d3','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Urbanismo | 1 | A | de la 7 a la 27
+Nóminas | 1 | B | de la 2 a la 16
+Licencias | 1 | C | de la 6 a la 17
+Contratos | 2 | B | de la 9 a la 17
+Becas | 3 | B | de la 9 a la 20
+Tributos | 3 | C | de la 6 a la 23
+¿Cuál de estos códigos NO puede existir en el archivo?','["3-C-25", "2-B-16", "3-C-07", "3-B-12"]'::jsonb,0,'Psicotécnicos','En la planta 3, pasillo C (Tributos), las estanterías solo llegan a la 23; los demás códigos están dentro de los tramos de la tabla.',null),
+('aux-age:29-cdbaaec1a4','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Nóminas | 1 | B | de la 3 a la 9
+Subvenciones | 2 | A | de la 9 a la 21
+Patrimonio | 2 | B | de la 8 a la 23
+Becas | 2 | C | de la 5 a la 16
+Urbanismo | 3 | A | de la 6 a la 12
+Tributos | 3 | B | de la 1 a la 10
+¿Qué código corresponde a un expediente de Patrimonio guardado en su estantería n.º 19?','["2-B-19", "B-2-19", "2-C-19", "1-B-19"]'::jsonb,0,'Psicotécnicos','Patrimonio está en la planta 2, pasillo B: 2-B-19.',null),
+('aux-age:29-caf67e7be8','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Nóminas | 1 | B | de la 3 a la 9
+Subvenciones | 2 | A | de la 9 a la 21
+Patrimonio | 2 | B | de la 8 a la 23
+Becas | 2 | C | de la 5 a la 16
+Urbanismo | 3 | A | de la 6 a la 12
+Tributos | 3 | B | de la 1 a la 10
+¿De qué materia es el expediente con código 2-C-10?','["Patrimonio", "Becas", "Nóminas", "Urbanismo"]'::jsonb,1,'Psicotécnicos','La planta 2, pasillo C, corresponde a Becas, que ocupa de la estantería 5 a la 16.',null),
+('aux-age:29-49bc0232d6','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Nóminas | 1 | B | de la 3 a la 9
+Subvenciones | 2 | A | de la 9 a la 21
+Patrimonio | 2 | B | de la 8 a la 23
+Becas | 2 | C | de la 5 a la 16
+Urbanismo | 3 | A | de la 6 a la 12
+Tributos | 3 | B | de la 1 a la 10
+¿Cuántas estanterías ocupa Becas?','["12", "13", "11", "14"]'::jsonb,0,'Psicotécnicos','De la 5 a la 16, ambas incluidas: 16 − 5 + 1 = 12.',null),
+('aux-age:29-a7cf03eac5','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Nóminas | 1 | B | de la 3 a la 9
+Subvenciones | 2 | A | de la 9 a la 21
+Patrimonio | 2 | B | de la 8 a la 23
+Becas | 2 | C | de la 5 a la 16
+Urbanismo | 3 | A | de la 6 a la 12
+Tributos | 3 | B | de la 1 a la 10
+¿Qué materia ocupa más estanterías?','["Subvenciones", "Tributos", "Nóminas", "Patrimonio"]'::jsonb,3,'Psicotécnicos','Estanterías por materia: Nóminas 7, Subvenciones 13, Patrimonio 16, Becas 12, Urbanismo 7, Tributos 10.',null),
+('aux-age:29-678a8018b4','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Nóminas | 1 | B | de la 3 a la 9
+Subvenciones | 2 | A | de la 9 a la 21
+Patrimonio | 2 | B | de la 8 a la 23
+Becas | 2 | C | de la 5 a la 16
+Urbanismo | 3 | A | de la 6 a la 12
+Tributos | 3 | B | de la 1 a la 10
+¿Cuántas estanterías hay en total en la planta 3?','["27", "16", "17", "18"]'::jsonb,2,'Psicotécnicos','Se suman las estanterías de las materias de la planta 3: 7 + 10 = 17.',null),
+('aux-age:29-2df9fd1e3c','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Nóminas | 1 | B | de la 3 a la 9
+Subvenciones | 2 | A | de la 9 a la 21
+Patrimonio | 2 | B | de la 8 a la 23
+Becas | 2 | C | de la 5 a la 16
+Urbanismo | 3 | A | de la 6 a la 12
+Tributos | 3 | B | de la 1 a la 10
+¿Cuál de estos códigos NO puede existir en el archivo?','["2-C-13", "2-B-15", "3-B-09", "3-B-11"]'::jsonb,3,'Psicotécnicos','En la planta 3, pasillo B (Tributos), las estanterías solo llegan a la 10; los demás códigos están dentro de los tramos de la tabla.',null),
+('aux-age:29-8c1deae35d','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Urbanismo | 1 | A | de la 8 a la 21
+Sanciones | 1 | C | de la 3 a la 13
+Licencias | 2 | C | de la 4 a la 9
+Contratos | 3 | A | de la 6 a la 15
+Becas | 3 | B | de la 9 a la 18
+Patrimonio | 3 | C | de la 4 a la 18
+¿Qué código corresponde a un expediente de Patrimonio guardado en su estantería n.º 12?','["1-C-12", "3-A-12", "C-3-12", "3-C-12"]'::jsonb,3,'Psicotécnicos','Patrimonio está en la planta 3, pasillo C: 3-C-12.',null),
+('aux-age:29-0ecba7e6fa','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Urbanismo | 1 | A | de la 8 a la 21
+Sanciones | 1 | C | de la 3 a la 13
+Licencias | 2 | C | de la 4 a la 9
+Contratos | 3 | A | de la 6 a la 15
+Becas | 3 | B | de la 9 a la 18
+Patrimonio | 3 | C | de la 4 a la 18
+¿De qué materia es el expediente con código 1-C-06?','["Urbanismo", "Licencias", "Sanciones", "Contratos"]'::jsonb,2,'Psicotécnicos','La planta 1, pasillo C, corresponde a Sanciones, que ocupa de la estantería 3 a la 13.',null),
+('aux-age:29-2d819ff439','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Urbanismo | 1 | A | de la 8 a la 21
+Sanciones | 1 | C | de la 3 a la 13
+Licencias | 2 | C | de la 4 a la 9
+Contratos | 3 | A | de la 6 a la 15
+Becas | 3 | B | de la 9 a la 18
+Patrimonio | 3 | C | de la 4 a la 18
+¿Cuántas estanterías ocupa Patrimonio?','["17", "14", "15", "16"]'::jsonb,2,'Psicotécnicos','De la 4 a la 18, ambas incluidas: 18 − 4 + 1 = 15.',null),
+('aux-age:29-c0a8319ffc','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Urbanismo | 1 | A | de la 8 a la 21
+Sanciones | 1 | C | de la 3 a la 13
+Licencias | 2 | C | de la 4 a la 9
+Contratos | 3 | A | de la 6 a la 15
+Becas | 3 | B | de la 9 a la 18
+Patrimonio | 3 | C | de la 4 a la 18
+¿Qué materia ocupa más estanterías?','["Becas", "Patrimonio", "Licencias", "Contratos"]'::jsonb,1,'Psicotécnicos','Estanterías por materia: Urbanismo 14, Sanciones 11, Licencias 6, Contratos 10, Becas 10, Patrimonio 15.',null),
+('aux-age:29-3d367bf69b','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Urbanismo | 1 | A | de la 8 a la 21
+Sanciones | 1 | C | de la 3 a la 13
+Licencias | 2 | C | de la 4 a la 9
+Contratos | 3 | A | de la 6 a la 15
+Becas | 3 | B | de la 9 a la 18
+Patrimonio | 3 | C | de la 4 a la 18
+¿Cuántas estanterías hay en total en la planta 1?','["25", "35", "26", "24"]'::jsonb,0,'Psicotécnicos','Se suman las estanterías de las materias de la planta 1: 14 + 11 = 25.',null),
+('aux-age:29-36a88352b3','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Urbanismo | 1 | A | de la 8 a la 21
+Sanciones | 1 | C | de la 3 a la 13
+Licencias | 2 | C | de la 4 a la 9
+Contratos | 3 | A | de la 6 a la 15
+Becas | 3 | B | de la 9 a la 18
+Patrimonio | 3 | C | de la 4 a la 18
+¿Cuál de estos códigos NO puede existir en el archivo?','["3-A-11", "2-C-04", "3-B-21", "1-A-16"]'::jsonb,2,'Psicotécnicos','En la planta 3, pasillo B (Becas), las estanterías solo llegan a la 18; los demás códigos están dentro de los tramos de la tabla.',null),
+('aux-age:29-4ceefcb285','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Subvenciones | 1 | A | de la 5 a la 11
+Sanciones | 1 | B | de la 8 a la 20
+Nóminas | 1 | C | de la 7 a la 12
+Tributos | 2 | A | de la 4 a la 18
+Becas | 3 | A | de la 2 a la 7
+Personal | 3 | C | de la 4 a la 20
+¿Qué código corresponde a un expediente de Subvenciones guardado en su estantería n.º 10?','["1-B-10", "A-1-10", "1-A-10", "3-C-10"]'::jsonb,2,'Psicotécnicos','Subvenciones está en la planta 1, pasillo A: 1-A-10.',null),
+('aux-age:29-87eded9549','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Subvenciones | 1 | A | de la 5 a la 11
+Sanciones | 1 | B | de la 8 a la 20
+Nóminas | 1 | C | de la 7 a la 12
+Tributos | 2 | A | de la 4 a la 18
+Becas | 3 | A | de la 2 a la 7
+Personal | 3 | C | de la 4 a la 20
+¿De qué materia es el expediente con código 1-C-07?','["Subvenciones", "Nóminas", "Sanciones", "Tributos"]'::jsonb,1,'Psicotécnicos','La planta 1, pasillo C, corresponde a Nóminas, que ocupa de la estantería 7 a la 12.',null),
+('aux-age:29-71df3b3195','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Subvenciones | 1 | A | de la 5 a la 11
+Sanciones | 1 | B | de la 8 a la 20
+Nóminas | 1 | C | de la 7 a la 12
+Tributos | 2 | A | de la 4 a la 18
+Becas | 3 | A | de la 2 a la 7
+Personal | 3 | C | de la 4 a la 20
+¿Cuántas estanterías ocupa Sanciones?','["14", "13", "15", "12"]'::jsonb,1,'Psicotécnicos','De la 8 a la 20, ambas incluidas: 20 − 8 + 1 = 13.',null),
+('aux-age:29-541328d3d9','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Subvenciones | 1 | A | de la 5 a la 11
+Sanciones | 1 | B | de la 8 a la 20
+Nóminas | 1 | C | de la 7 a la 12
+Tributos | 2 | A | de la 4 a la 18
+Becas | 3 | A | de la 2 a la 7
+Personal | 3 | C | de la 4 a la 20
+¿Qué materia ocupa más estanterías?','["Sanciones", "Personal", "Tributos", "Nóminas"]'::jsonb,1,'Psicotécnicos','Estanterías por materia: Subvenciones 7, Sanciones 13, Nóminas 6, Tributos 15, Becas 6, Personal 17.',null),
+('aux-age:29-636e47fd3d','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Subvenciones | 1 | A | de la 5 a la 11
+Sanciones | 1 | B | de la 8 a la 20
+Nóminas | 1 | C | de la 7 a la 12
+Tributos | 2 | A | de la 4 a la 18
+Becas | 3 | A | de la 2 a la 7
+Personal | 3 | C | de la 4 a la 20
+¿Cuántas estanterías hay en total en la planta 1?','["26", "36", "25", "27"]'::jsonb,0,'Psicotécnicos','Se suman las estanterías de las materias de la planta 1: 7 + 13 + 6 = 26.',null),
+('aux-age:29-6d818fc67d','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Subvenciones | 1 | A | de la 5 a la 11
+Sanciones | 1 | B | de la 8 a la 20
+Nóminas | 1 | C | de la 7 a la 12
+Tributos | 2 | A | de la 4 a la 18
+Becas | 3 | A | de la 2 a la 7
+Personal | 3 | C | de la 4 a la 20
+¿Cuál de estos códigos NO puede existir en el archivo?','["2-A-06", "1-B-21", "3-A-04", "1-A-09"]'::jsonb,1,'Psicotécnicos','En la planta 1, pasillo B (Sanciones), las estanterías solo llegan a la 20; los demás códigos están dentro de los tramos de la tabla.',null),
+('aux-age:29-8853caf71f','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Subvenciones | 1 | A | de la 5 a la 14
+Personal | 1 | B | de la 1 a la 9
+Becas | 1 | C | de la 4 a la 12
+Nóminas | 2 | B | de la 8 a la 17
+Tributos | 2 | C | de la 5 a la 15
+Urbanismo | 3 | B | de la 5 a la 14
+¿Qué código corresponde a un expediente de Personal guardado en su estantería n.º 8?','["B-1-08", "1-A-08", "1-B-08", "1-C-08"]'::jsonb,2,'Psicotécnicos','Personal está en la planta 1, pasillo B: 1-B-08.',null),
+('aux-age:29-6a61db02af','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Subvenciones | 1 | A | de la 5 a la 14
+Personal | 1 | B | de la 1 a la 9
+Becas | 1 | C | de la 4 a la 12
+Nóminas | 2 | B | de la 8 a la 17
+Tributos | 2 | C | de la 5 a la 15
+Urbanismo | 3 | B | de la 5 a la 14
+¿De qué materia es el expediente con código 2-B-13?','["Subvenciones", "Becas", "Nóminas", "Personal"]'::jsonb,2,'Psicotécnicos','La planta 2, pasillo B, corresponde a Nóminas, que ocupa de la estantería 8 a la 17.',null),
+('aux-age:29-0fb3996f36','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Subvenciones | 1 | A | de la 5 a la 14
+Personal | 1 | B | de la 1 a la 9
+Becas | 1 | C | de la 4 a la 12
+Nóminas | 2 | B | de la 8 a la 17
+Tributos | 2 | C | de la 5 a la 15
+Urbanismo | 3 | B | de la 5 a la 14
+¿Cuántas estanterías ocupa Tributos?','["13", "10", "12", "11"]'::jsonb,3,'Psicotécnicos','De la 5 a la 15, ambas incluidas: 15 − 5 + 1 = 11.',null),
+('aux-age:29-6bf52c2bea','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Subvenciones | 1 | A | de la 5 a la 14
+Personal | 1 | B | de la 1 a la 9
+Becas | 1 | C | de la 4 a la 12
+Nóminas | 2 | B | de la 8 a la 17
+Tributos | 2 | C | de la 5 a la 15
+Urbanismo | 3 | B | de la 5 a la 14
+¿Qué materia ocupa más estanterías?','["Tributos", "Becas", "Urbanismo", "Nóminas"]'::jsonb,0,'Psicotécnicos','Estanterías por materia: Subvenciones 10, Personal 9, Becas 9, Nóminas 10, Tributos 11, Urbanismo 10.',null),
+('aux-age:29-64ad0a2311','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Subvenciones | 1 | A | de la 5 a la 14
+Personal | 1 | B | de la 1 a la 9
+Becas | 1 | C | de la 4 a la 12
+Nóminas | 2 | B | de la 8 a la 17
+Tributos | 2 | C | de la 5 a la 15
+Urbanismo | 3 | B | de la 5 a la 14
+¿Cuántas estanterías hay en total en la planta 3?','["20", "10", "9", "11"]'::jsonb,1,'Psicotécnicos','En la planta 3 solo hay una materia, con 10 estanterías.',null),
+('aux-age:29-6f3f373594','aux-age',29,'Un archivo guarda los expedientes por materias. Cada expediente se localiza con el código planta-pasillo-estantería (por ejemplo, 2-B-07 es la planta 2, pasillo B, estantería 7).
+Materia | Planta | Pasillo | Estanterías
+Subvenciones | 1 | A | de la 5 a la 14
+Personal | 1 | B | de la 1 a la 9
+Becas | 1 | C | de la 4 a la 12
+Nóminas | 2 | B | de la 8 a la 17
+Tributos | 2 | C | de la 5 a la 15
+Urbanismo | 3 | B | de la 5 a la 14
+¿Cuál de estos códigos NO puede existir en el archivo?','["3-B-17", "3-B-11", "2-B-17", "1-B-01"]'::jsonb,0,'Psicotécnicos','En la planta 3, pasillo B (Urbanismo), las estanterías solo llegan a la 14; los demás códigos están dentro de los tramos de la tabla.',null),
+('aux-age:29-2c4e0f58a3','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Excel avanzado | 48 | 32 | 8 | 10
+Igualdad | 40 | 32 | 24 | 40
+Inglés | 20 | 12 | 6 | 15
+Atención al público | 28 | 24 | 18 | 30
+Administración electrónica | 20 | 20 | 5 | 10
+¿Qué porcentaje de los inscritos aprobó Igualdad?','["75 %", "50 %", "60 %", "100 %"]'::jsonb,0,'Psicotécnicos','24 / 32 × 100 = 75 %.',null),
+('aux-age:29-e37b6a9331','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Excel avanzado | 48 | 32 | 8 | 10
+Igualdad | 40 | 32 | 24 | 40
+Inglés | 20 | 12 | 6 | 15
+Atención al público | 28 | 24 | 18 | 30
+Administración electrónica | 20 | 20 | 5 | 10
+¿Cuál es la media de inscritos por curso?','["22", "26", "24", "29"]'::jsonb,2,'Psicotécnicos','(32 + 32 + 12 + 24 + 20) / 5 = 120 / 5 = 24.',null),
+('aux-age:29-a957f59c27','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Excel avanzado | 48 | 32 | 8 | 10
+Igualdad | 40 | 32 | 24 | 40
+Inglés | 20 | 12 | 6 | 15
+Atención al público | 28 | 24 | 18 | 30
+Administración electrónica | 20 | 20 | 5 | 10
+¿Cuántas plazas quedaron libres en total?','["36", "46", "31", "41"]'::jsonb,0,'Psicotécnicos','Plazas menos inscritos en cada curso: 16 + 8 + 8 + 4 + 0 = 36.',null),
+('aux-age:29-5c6cd8a9c2','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Excel avanzado | 48 | 32 | 8 | 10
+Igualdad | 40 | 32 | 24 | 40
+Inglés | 20 | 12 | 6 | 15
+Atención al público | 28 | 24 | 18 | 30
+Administración electrónica | 20 | 20 | 5 | 10
+¿Qué curso tiene el mayor porcentaje de plazas ocupadas?','["Atención al público", "Inglés", "Administración electrónica", "Igualdad"]'::jsonb,2,'Psicotécnicos','Inscritos / plazas: Excel avanzado, 67 %; Igualdad, 80 %; Inglés, 60 %; Atención al público, 86 %; Administración electrónica, 100 %.',null),
+('aux-age:29-7b0738d733','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Excel avanzado | 48 | 32 | 8 | 10
+Igualdad | 40 | 32 | 24 | 40
+Inglés | 20 | 12 | 6 | 15
+Atención al público | 28 | 24 | 18 | 30
+Administración electrónica | 20 | 20 | 5 | 10
+Si cada aprobado de Inglés recibe un certificado con las horas del curso, ¿cuántas horas de formación certifica ese curso en total?','["90", "105", "180", "75"]'::jsonb,0,'Psicotécnicos','6 aprobados × 15 horas = 90 horas.',null),
+('aux-age:29-2a6a35a2d2','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Excel avanzado | 48 | 32 | 8 | 10
+Igualdad | 40 | 32 | 24 | 40
+Inglés | 20 | 12 | 6 | 15
+Atención al público | 28 | 24 | 18 | 30
+Administración electrónica | 20 | 20 | 5 | 10
+¿En qué curso hubo más inscritos sin aprobar?','["Inglés", "Igualdad", "Excel avanzado", "Administración electrónica"]'::jsonb,2,'Psicotécnicos','Inscritos menos aprobados: Excel avanzado, 24; Igualdad, 8; Inglés, 6; Atención al público, 6; Administración electrónica, 15.',null),
+('aux-age:29-9a33fd72c0','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Excel avanzado | 24 | 16 | 4 | 20
+Contratación pública | 48 | 44 | 11 | 30
+Atención al público | 36 | 36 | 9 | 40
+Protección de datos | 20 | 12 | 6 | 25
+Inglés | 24 | 12 | 3 | 15
+¿Qué porcentaje de los inscritos aprobó Protección de datos?','["50 %", "75 %", "30 %", "25 %"]'::jsonb,0,'Psicotécnicos','6 / 12 × 100 = 50 %.',null),
+('aux-age:29-88db15ec89','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Excel avanzado | 24 | 16 | 4 | 20
+Contratación pública | 48 | 44 | 11 | 30
+Atención al público | 36 | 36 | 9 | 40
+Protección de datos | 20 | 12 | 6 | 25
+Inglés | 24 | 12 | 3 | 15
+¿Cuál es la media de inscritos por curso?','["26", "22", "24", "29"]'::jsonb,2,'Psicotécnicos','(16 + 44 + 36 + 12 + 12) / 5 = 120 / 5 = 24.',null),
+('aux-age:29-487b8930e2','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Excel avanzado | 24 | 16 | 4 | 20
+Contratación pública | 48 | 44 | 11 | 30
+Atención al público | 36 | 36 | 9 | 40
+Protección de datos | 20 | 12 | 6 | 25
+Inglés | 24 | 12 | 3 | 15
+¿Cuántas plazas quedaron libres en total?','["27", "42", "32", "37"]'::jsonb,2,'Psicotécnicos','Plazas menos inscritos en cada curso: 8 + 4 + 0 + 8 + 12 = 32.',null),
+('aux-age:29-6c2bfa9055','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Excel avanzado | 24 | 16 | 4 | 20
+Contratación pública | 48 | 44 | 11 | 30
+Atención al público | 36 | 36 | 9 | 40
+Protección de datos | 20 | 12 | 6 | 25
+Inglés | 24 | 12 | 3 | 15
+¿Qué curso tiene el mayor porcentaje de plazas ocupadas?','["Atención al público", "Protección de datos", "Excel avanzado", "Contratación pública"]'::jsonb,0,'Psicotécnicos','Inscritos / plazas: Excel avanzado, 67 %; Contratación pública, 92 %; Atención al público, 100 %; Protección de datos, 60 %; Inglés, 50 %.',null),
+('aux-age:29-2e288cd414','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Excel avanzado | 24 | 16 | 4 | 20
+Contratación pública | 48 | 44 | 11 | 30
+Atención al público | 36 | 36 | 9 | 40
+Protección de datos | 20 | 12 | 6 | 25
+Inglés | 24 | 12 | 3 | 15
+Si cada aprobado de Contratación pública recibe un certificado con las horas del curso, ¿cuántas horas de formación certifica ese curso en total?','["300", "1.320", "360", "330"]'::jsonb,3,'Psicotécnicos','11 aprobados × 30 horas = 330 horas.',null),
+('aux-age:29-a6147c1b4c','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Excel avanzado | 24 | 16 | 4 | 20
+Contratación pública | 48 | 44 | 11 | 30
+Atención al público | 36 | 36 | 9 | 40
+Protección de datos | 20 | 12 | 6 | 25
+Inglés | 24 | 12 | 3 | 15
+¿En qué curso hubo más inscritos sin aprobar?','["Excel avanzado", "Protección de datos", "Contratación pública", "Atención al público"]'::jsonb,2,'Psicotécnicos','Inscritos menos aprobados: Excel avanzado, 12; Contratación pública, 33; Atención al público, 27; Protección de datos, 6; Inglés, 9.',null),
+('aux-age:29-f94ccad95a','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Prevención de riesgos | 28 | 16 | 4 | 40
+Contratación pública | 36 | 32 | 24 | 30
+Protección de datos | 32 | 24 | 6 | 25
+Inglés | 32 | 16 | 8 | 40
+Administración electrónica | 48 | 32 | 24 | 10
+¿Qué porcentaje de los inscritos aprobó Inglés?','["25 %", "40 %", "75 %", "50 %"]'::jsonb,3,'Psicotécnicos','8 / 16 × 100 = 50 %.',null),
+('aux-age:29-62e72b1563','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Prevención de riesgos | 28 | 16 | 4 | 40
+Contratación pública | 36 | 32 | 24 | 30
+Protección de datos | 32 | 24 | 6 | 25
+Inglés | 32 | 16 | 8 | 40
+Administración electrónica | 48 | 32 | 24 | 10
+¿Cuál es la media de inscritos por curso?','["29", "22", "26", "24"]'::jsonb,3,'Psicotécnicos','(16 + 32 + 24 + 16 + 32) / 5 = 120 / 5 = 24.',null),
+('aux-age:29-56fe3b1499','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Prevención de riesgos | 28 | 16 | 4 | 40
+Contratación pública | 36 | 32 | 24 | 30
+Protección de datos | 32 | 24 | 6 | 25
+Inglés | 32 | 16 | 8 | 40
+Administración electrónica | 48 | 32 | 24 | 10
+¿Cuántas plazas quedaron libres en total?','["66", "61", "56", "51"]'::jsonb,2,'Psicotécnicos','Plazas menos inscritos en cada curso: 12 + 4 + 8 + 16 + 16 = 56.',null),
+('aux-age:29-99e5d7d027','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Prevención de riesgos | 28 | 16 | 4 | 40
+Contratación pública | 36 | 32 | 24 | 30
+Protección de datos | 32 | 24 | 6 | 25
+Inglés | 32 | 16 | 8 | 40
+Administración electrónica | 48 | 32 | 24 | 10
+¿Qué curso tiene el mayor porcentaje de plazas ocupadas?','["Prevención de riesgos", "Contratación pública", "Administración electrónica", "Protección de datos"]'::jsonb,1,'Psicotécnicos','Inscritos / plazas: Prevención de riesgos, 57 %; Contratación pública, 89 %; Protección de datos, 75 %; Inglés, 50 %; Administración electrónica, 67 %.',null),
+('aux-age:29-d1622b5f32','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Prevención de riesgos | 28 | 16 | 4 | 40
+Contratación pública | 36 | 32 | 24 | 30
+Protección de datos | 32 | 24 | 6 | 25
+Inglés | 32 | 16 | 8 | 40
+Administración electrónica | 48 | 32 | 24 | 10
+Si cada aprobado de Administración electrónica recibe un certificado con las horas del curso, ¿cuántas horas de formación certifica ese curso en total?','["240", "320", "230", "250"]'::jsonb,0,'Psicotécnicos','24 aprobados × 10 horas = 240 horas.',null),
+('aux-age:29-845dd55764','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Prevención de riesgos | 28 | 16 | 4 | 40
+Contratación pública | 36 | 32 | 24 | 30
+Protección de datos | 32 | 24 | 6 | 25
+Inglés | 32 | 16 | 8 | 40
+Administración electrónica | 48 | 32 | 24 | 10
+¿En qué curso hubo más inscritos sin aprobar?','["Administración electrónica", "Protección de datos", "Inglés", "Prevención de riesgos"]'::jsonb,1,'Psicotécnicos','Inscritos menos aprobados: Prevención de riesgos, 12; Contratación pública, 8; Protección de datos, 18; Inglés, 8; Administración electrónica, 8.',null),
+('aux-age:29-c636a122d4','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Contratación pública | 20 | 12 | 6 | 15
+Administración electrónica | 36 | 24 | 18 | 25
+Protección de datos | 28 | 16 | 8 | 30
+Prevención de riesgos | 36 | 20 | 10 | 25
+Atención al público | 36 | 28 | 21 | 30
+¿Qué porcentaje de los inscritos aprobó Administración electrónica?','["100 %", "75 %", "50 %", "65 %"]'::jsonb,1,'Psicotécnicos','18 / 24 × 100 = 75 %.',null),
+('aux-age:29-a3a5d418c5','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Contratación pública | 20 | 12 | 6 | 15
+Administración electrónica | 36 | 24 | 18 | 25
+Protección de datos | 28 | 16 | 8 | 30
+Prevención de riesgos | 36 | 20 | 10 | 25
+Atención al público | 36 | 28 | 21 | 30
+¿Cuál es la media de inscritos por curso?','["20", "25", "18", "22"]'::jsonb,0,'Psicotécnicos','(12 + 24 + 16 + 20 + 28) / 5 = 100 / 5 = 20.',null),
+('aux-age:29-f1e8fb10c7','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Contratación pública | 20 | 12 | 6 | 15
+Administración electrónica | 36 | 24 | 18 | 25
+Protección de datos | 28 | 16 | 8 | 30
+Prevención de riesgos | 36 | 20 | 10 | 25
+Atención al público | 36 | 28 | 21 | 30
+¿Cuántas plazas quedaron libres en total?','["51", "61", "56", "66"]'::jsonb,2,'Psicotécnicos','Plazas menos inscritos en cada curso: 8 + 12 + 12 + 16 + 8 = 56.',null),
+('aux-age:29-61417e8c81','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Contratación pública | 20 | 12 | 6 | 15
+Administración electrónica | 36 | 24 | 18 | 25
+Protección de datos | 28 | 16 | 8 | 30
+Prevención de riesgos | 36 | 20 | 10 | 25
+Atención al público | 36 | 28 | 21 | 30
+¿Qué curso tiene el mayor porcentaje de plazas ocupadas?','["Protección de datos", "Atención al público", "Administración electrónica", "Contratación pública"]'::jsonb,1,'Psicotécnicos','Inscritos / plazas: Contratación pública, 60 %; Administración electrónica, 67 %; Protección de datos, 57 %; Prevención de riesgos, 56 %; Atención al público, 78 %.',null),
+('aux-age:29-bbc4792357','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Contratación pública | 20 | 12 | 6 | 15
+Administración electrónica | 36 | 24 | 18 | 25
+Protección de datos | 28 | 16 | 8 | 30
+Prevención de riesgos | 36 | 20 | 10 | 25
+Atención al público | 36 | 28 | 21 | 30
+Si cada aprobado de Administración electrónica recibe un certificado con las horas del curso, ¿cuántas horas de formación certifica ese curso en total?','["450", "600", "425", "475"]'::jsonb,0,'Psicotécnicos','18 aprobados × 25 horas = 450 horas.',null),
+('aux-age:29-45140ff3ba','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
+Curso | Plazas | Inscritos | Aprobados | Horas
+Contratación pública | 20 | 12 | 6 | 15
+Administración electrónica | 36 | 24 | 18 | 25
+Protección de datos | 28 | 16 | 8 | 30
+Prevención de riesgos | 36 | 20 | 10 | 25
+Atención al público | 36 | 28 | 21 | 30
+¿En qué curso hubo más inscritos sin aprobar?','["Contratación pública", "Prevención de riesgos", "Administración electrónica", "Protección de datos"]'::jsonb,1,'Psicotécnicos','Inscritos menos aprobados: Contratación pública, 6; Administración electrónica, 6; Protección de datos, 8; Prevención de riesgos, 10; Atención al público, 7.',null),
 ('aux-age:29-3f6321aa0d','aux-age',29,'La tabla recoge los cursos de formación de una consejería:
 Curso | Plazas | Inscritos | Aprobados | Horas
 Atención al público | 36 | 20 | 15 | 25
@@ -541,7 +1067,9 @@ Sanidad | 3
 ('aux-age:29-6fdb04429f','aux-age',29,'Calcula: (−3) × 9 − (−4) ÷ 2','["−25", "−29", "25", "−23"]'::jsonb,0,'Psicotécnicos','Primero multiplicaciones y divisiones: (−3) × 9 = −27; (−4) ÷ 2 = −2. Después: −27 − (−2) = −25.',null),
 ('aux-age:29-2a23024d94','aux-age',29,'En una caja hay 2 bolas rojas, 5 azules y 2 verdes. Si se saca una al azar, ¿qué probabilidad hay de que sea roja?','["1/3", "7/9", "2/7", "2/9"]'::jsonb,3,'Psicotécnicos','Casos favorables / casos posibles = 2 / 9.',null),
 ('aux-age:29-e10b6ec809','aux-age',29,'En una caja hay 5 bolas rojas, 3 azules y 6 verdes. Si se saca una al azar, ¿qué probabilidad hay de que sea verde?','["3/7", "3/4", "4/7", "1/2"]'::jsonb,0,'Psicotécnicos','Casos favorables / casos posibles = 6 / 14 = 3/7.',null),
-('aux-age:29-ef869546de','aux-age',29,'En una caja hay 1 bola roja, 8 azules y 3 verdes. Si se saca una al azar, ¿qué probabilidad hay de que sea azul?','["3/4", "2/3", "1/3", "7/12"]'::jsonb,1,'Psicotécnicos','Casos favorables / casos posibles = 8 / 12 = 2/3.',null),
+('aux-age:29-ef869546de','aux-age',29,'En una caja hay 1 bola roja, 8 azules y 3 verdes. Si se saca una al azar, ¿qué probabilidad hay de que sea azul?','["3/4", "2/3", "1/3", "7/12"]'::jsonb,1,'Psicotécnicos','Casos favorables / casos posibles = 8 / 12 = 2/3.',null)
+on conflict (id) do update set oposicion=excluded.oposicion,tema=excluded.tema,pregunta=excluded.pregunta,opciones=excluded.opciones,correcta=excluded.correcta,articulo=excluded.articulo,explicacion=excluded.explicacion,examen=excluded.examen;
+insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,articulo,explicacion,examen) values
 ('aux-age:29-23d3c4a45e','aux-age',29,'En una caja hay 7 bolas rojas, 4 azules y 6 verdes. Si se saca una al azar, ¿qué probabilidad hay de que sea azul?','["13/17", "4/13", "4/17", "5/17"]'::jsonb,2,'Psicotécnicos','Casos favorables / casos posibles = 4 / 17.',null),
 ('aux-age:29-1c16a74d1d','aux-age',29,'En una caja hay 1 bola roja, 2 azules y 5 verdes. Si se saca una al azar, ¿qué probabilidad hay de que sea azul?','["3/8", "1/4", "3/4", "1/3"]'::jsonb,1,'Psicotécnicos','Casos favorables / casos posibles = 2 / 8 = 1/4.',null),
 ('aux-age:29-50c85989c6','aux-age',29,'En una caja hay 8 bolas rojas, 7 azules y 4 verdes. Si se saca una al azar, ¿qué probabilidad hay de que sea azul?','["8/19", "7/12", "7/19", "12/19"]'::jsonb,2,'Psicotécnicos','Casos favorables / casos posibles = 7 / 19.',null),
@@ -647,9 +1175,7 @@ Según la clave, ¿qué cadena corresponde a las letras LSLL?','["0010 1011 0010
 ('adm-cm:1-00c1237ea5','adm-cm',1,'Según el art. 15 de la Constitución, la pena de muerte:','["Queda abolida, salvo lo que dispongan las leyes penales militares para tiempos de guerra", "Queda abolida, salvo para los delitos de terrorismo que determine una ley orgánica", "Queda abolida en todo caso, sin ninguna excepción en el texto constitucional", "Queda abolida, salvo lo que dispongan las leyes penales militares en estado de sitio"]'::jsonb,0,'Art. 15 CE','Queda abolida la pena de muerte, salvo lo que puedan disponer las leyes penales militares para tiempos de guerra.',null),
 ('adm-cm:1-8cb4301aa3','adm-cm',1,'¿Cuánto puede durar como máximo la detención preventiva antes de poner al detenido en libertad o a disposición judicial?','["24 horas", "72 horas", "48 horas", "5 días"]'::jsonb,1,'Art. 17.2 CE','La detención preventiva no puede durar más de lo estrictamente necesario y, como máximo, 72 horas.',null),
 ('adm-cm:1-57a3c8ce85','adm-cm',1,'¿Qué procedimiento regula la ley para la inmediata puesta a disposición judicial de toda persona detenida ilegalmente?','["El recurso de amparo", "El recurso de inconstitucionalidad", "El habeas corpus", "La cuestión prejudicial"]'::jsonb,2,'Art. 17.4 CE','La ley regula el procedimiento de habeas corpus.',null),
-('adm-cm:1-d958c4d2e9','adm-cm',1,'¿En qué casos se puede entrar en un domicilio según la Constitución?','["Con consentimiento del titular, resolución judicial o autorización de la autoridad gubernativa", "Solo con resolución judicial o en caso de flagrante delito", "Con consentimiento del titular o resolución judicial, pero nunca sin ellos", "Con consentimiento del titular, resolución judicial o en caso de flagrante delito"]'::jsonb,3,'Art. 18.2 CE','Ninguna entrada o registro sin consentimiento del titular o resolución judicial, salvo flagrante delito.',null)
-on conflict (id) do update set oposicion=excluded.oposicion,tema=excluded.tema,pregunta=excluded.pregunta,opciones=excluded.opciones,correcta=excluded.correcta,articulo=excluded.articulo,explicacion=excluded.explicacion,examen=excluded.examen;
-insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,articulo,explicacion,examen) values
+('adm-cm:1-d958c4d2e9','adm-cm',1,'¿En qué casos se puede entrar en un domicilio según la Constitución?','["Con consentimiento del titular, resolución judicial o autorización de la autoridad gubernativa", "Solo con resolución judicial o en caso de flagrante delito", "Con consentimiento del titular o resolución judicial, pero nunca sin ellos", "Con consentimiento del titular, resolución judicial o en caso de flagrante delito"]'::jsonb,3,'Art. 18.2 CE','Ninguna entrada o registro sin consentimiento del titular o resolución judicial, salvo flagrante delito.',null),
 ('adm-cm:1-028c2e8135','adm-cm',1,'El secuestro de publicaciones y otros medios de información solo puede acordarse:','["En virtud de resolución judicial", "Por orden del Ministerio del Interior", "Por acuerdo del Consejo de Ministros", "Por la autoridad gubernativa en casos urgentes"]'::jsonb,0,'Art. 20.5 CE','Solo podrá acordarse el secuestro en virtud de resolución judicial.',null),
 ('adm-cm:1-411d51fe2b','adm-cm',1,'Para reuniones en lugares de tránsito público y manifestaciones se exige:','["Autorización previa de la autoridad", "Comunicación previa a la autoridad", "Autorización judicial", "Nada: son totalmente libres"]'::jsonb,1,'Art. 21.2 CE','Se da comunicación previa a la autoridad, que solo puede prohibirlas por razones fundadas de alteración del orden público.',null),
 ('adm-cm:1-842e043691','adm-cm',1,'¿Qué asociaciones prohíbe expresamente la Constitución?','["Las secretas y las que persigan fines políticos", "Las no inscritas en el registro y las de carácter paramilitar", "Las secretas y las de carácter paramilitar", "Las de carácter paramilitar y las formadas solo por extranjeros"]'::jsonb,2,'Art. 22.5 CE','Se prohíben las asociaciones secretas y las de carácter paramilitar.',null),
@@ -729,7 +1255,9 @@ insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,artic
 ('adm-cm:1-ee01cef447','adm-cm',1,'El sistema tributario, según el art. 31.1, debe ser justo, inspirado en la igualdad y la progresividad, y:','["Proporcional a la renta en todo caso", "Igual para todos los contribuyentes, con independencia de su renta", "En ningún caso tendrá alcance confiscatorio", "Exclusivamente estatal"]'::jsonb,2,'Art. 31.1 CE','Se basa en la igualdad y la progresividad, y en ningún caso tendrá alcance confiscatorio.',null),
 ('adm-cm:1-b3c96b69f0','adm-cm',1,'Se reconoce a las personas físicas y jurídicas la libertad de:','["Expedir títulos oficiales sin necesidad de homologación", "Fijar libremente los planes de estudio oficiales", "Creación de centros docentes, dentro del respeto a los principios constitucionales", "Creación de centros docentes, que solo podrán impartir enseñanzas no regladas"]'::jsonb,2,'Art. 27.6 CE','Se reconoce la libertad de creación de centros docentes, dentro del respeto a los principios constitucionales.',null),
 ('adm-cm:1-a9970a4239','adm-cm',1,'Según el art. 9.2, corresponde a los poderes públicos:','["Promover las condiciones para que la libertad y la igualdad sean reales y efectivas, y remover los obstáculos que lo impidan", "Regular la vida privada de los ciudadanos", "Limitar la participación política", "Garantizar la igualdad de resultados económicos entre todos los ciudadanos y territorios, y suprimir las diferencias de renta que lo impidan"]'::jsonb,0,'Art. 9.2 CE','Deben promover esas condiciones, remover los obstáculos y facilitar la participación de todos los ciudadanos.',null),
-('adm-cm:1-b588f93b64','adm-cm',1,'¿Qué regula la ley según el art. 30.2?','["El servicio militar obligatorio, su duración y las causas de exención", "El ejército profesional exclusivamente", "La participación de España en organizaciones internacionales de defensa", "Las obligaciones militares de los españoles y la objeción de conciencia"]'::jsonb,3,'Art. 30.2 CE','La ley fijará las obligaciones militares de los españoles y regulará la objeción de conciencia.',null),
+('adm-cm:1-b588f93b64','adm-cm',1,'¿Qué regula la ley según el art. 30.2?','["El servicio militar obligatorio, su duración y las causas de exención", "El ejército profesional exclusivamente", "La participación de España en organizaciones internacionales de defensa", "Las obligaciones militares de los españoles y la objeción de conciencia"]'::jsonb,3,'Art. 30.2 CE','La ley fijará las obligaciones militares de los españoles y regulará la objeción de conciencia.',null)
+on conflict (id) do update set oposicion=excluded.oposicion,tema=excluded.tema,pregunta=excluded.pregunta,opciones=excluded.opciones,correcta=excluded.correcta,articulo=excluded.articulo,explicacion=excluded.explicacion,examen=excluded.examen;
+insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,articulo,explicacion,examen) values
 ('adm-cm:1-6012ae0e11','adm-cm',1,'Según el art. 42, el Estado orientará su política hacia el retorno de:','["Los trabajadores españoles en el extranjero", "Los capitales invertidos fuera", "Los funcionarios destinados en el exterior", "Los estudiantes de Erasmus"]'::jsonb,0,'Art. 42 CE','El Estado velará por los derechos de los trabajadores españoles en el extranjero y orientará su política hacia su retorno.',null),
 ('adm-cm:1-5d92cfccc8','adm-cm',1,'El contenido del derecho de propiedad y de herencia lo delimita:','["Las ordenanzas fiscales de cada municipio", "La voluntad del propietario", "Su función social, de acuerdo con las leyes", "El Registro de la Propiedad"]'::jsonb,2,'Art. 33.2 CE','La función social de estos derechos delimitará su contenido, de acuerdo con las leyes.',null),
 ('adm-cm:1-d32bc6e911','adm-cm',1,'Según el art. 23.1, los ciudadanos participan en los asuntos públicos:','["Solo por medio de los partidos políticos con representación parlamentaria", "Directamente o por medio de representantes elegidos en elecciones periódicas por sufragio censitario", "Por medio de representantes designados por las Cortes Generales y por los Parlamentos autonómicos", "Directamente o por medio de representantes libremente elegidos en elecciones periódicas por sufragio universal"]'::jsonb,3,'Art. 23.1 CE','Participan directamente o por medio de representantes libremente elegidos en elecciones periódicas por sufragio universal.',null),
@@ -799,9 +1327,7 @@ insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,artic
 ('adm-cm:2-42f7afcbef','adm-cm',2,'Para adoptar acuerdos, las Cámaras deben estar reunidas reglamentariamente y con asistencia de:','["La mayoría de sus miembros", "Cualquier número de miembros", "Dos tercios de sus miembros", "Un tercio de sus miembros"]'::jsonb,0,'Art. 79.1 CE','Los acuerdos se aprueban, en general, por mayoría de los miembros presentes (art. 79.2).',null),
 ('adm-cm:2-ac6d05454d','adm-cm',2,'Según el art. 79.3 CE, el voto de Senadores y Diputados:','["Es personal, pero puede delegarse en otro miembro del mismo grupo", "Es personal, pero el portavoz puede emitirlo por todo el grupo", "Es indelegable, salvo enfermedad acreditada ante la Mesa", "Es personal e indelegable"]'::jsonb,3,'Art. 79.3 CE','Así lo dispone el art. 79.3 CE.',null),
 ('adm-cm:2-2649ce91d5','adm-cm',2,'Las sesiones plenarias de las Cámaras serán públicas:','["Salvo acuerdo en contrario de cada Cámara por mayoría absoluta o con arreglo al Reglamento", "Salvo acuerdo en contrario de la Mesa de cada Cámara", "En todo caso, sin excepción", "Salvo que lo solicite el Gobierno por razones de seguridad nacional, aunque no lo acuerde la Cámara"]'::jsonb,0,'Art. 80 CE','Así lo dispone el art. 80 CE.',null),
-('adm-cm:2-a899c2ae85','adm-cm',2,'¿Quién tiene la iniciativa legislativa según el art. 87.1 CE?','["El Gobierno y el Congreso, pero no el Senado", "El Gobierno, el Congreso, el Senado y el Consejo General del Poder Judicial", "El Congreso y el Senado, y el Gobierno solo en materia presupuestaria", "El Gobierno, el Congreso y el Senado"]'::jsonb,3,'Art. 87.1 CE','Las Asambleas de las CCAA pueden solicitar al Gobierno la adopción de un proyecto o remitir a la Mesa del Congreso una proposición (art. 87.2), y existe la iniciativa popular (art. 87.3).',null)
-on conflict (id) do update set oposicion=excluded.oposicion,tema=excluded.tema,pregunta=excluded.pregunta,opciones=excluded.opciones,correcta=excluded.correcta,articulo=excluded.articulo,explicacion=excluded.explicacion,examen=excluded.examen;
-insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,articulo,explicacion,examen) values
+('adm-cm:2-a899c2ae85','adm-cm',2,'¿Quién tiene la iniciativa legislativa según el art. 87.1 CE?','["El Gobierno y el Congreso, pero no el Senado", "El Gobierno, el Congreso, el Senado y el Consejo General del Poder Judicial", "El Congreso y el Senado, y el Gobierno solo en materia presupuestaria", "El Gobierno, el Congreso y el Senado"]'::jsonb,3,'Art. 87.1 CE','Las Asambleas de las CCAA pueden solicitar al Gobierno la adopción de un proyecto o remitir a la Mesa del Congreso una proposición (art. 87.2), y existe la iniciativa popular (art. 87.3).',null),
 ('adm-cm:2-5815a98c03','adm-cm',2,'¿Cuántas firmas acreditadas exige como mínimo la iniciativa legislativa popular?','["100.000", "1.000.000", "250.000", "500.000"]'::jsonb,3,'Art. 87.3 CE','No procede en materias propias de ley orgánica, tributarias, de carácter internacional ni en lo relativo a la prerrogativa de gracia.',null),
 ('adm-cm:2-1bafb22362','adm-cm',2,'Una Asamblea de Comunidad Autónoma que remite una proposición de ley a la Mesa del Congreso puede delegar su defensa ante esta Cámara en:','["Un máximo de tres miembros de la Asamblea", "Los Senadores designados por la Comunidad", "Un máximo de cinco miembros de la Asamblea", "El Presidente de la Comunidad Autónoma"]'::jsonb,0,'Art. 87.2 CE','Así lo dispone el art. 87.2 CE.',null),
 ('adm-cm:2-cdbfecbbb1','adm-cm',2,'¿En qué plazo puede el Senado oponer su veto o introducir enmiendas a un proyecto aprobado por el Congreso?','["Dos meses desde la aprobación en el Congreso, o un mes si el proyecto se declara urgente", "Dos meses desde el día de la recepción del texto, o veinte días naturales si el proyecto se declara urgente", "Un mes desde la recepción del texto, o diez días naturales si el proyecto se declara urgente", "Tres meses desde la recepción del texto, sin reducción por urgencia"]'::jsonb,1,'Art. 90.2 y 90.3 CE','El veto debe aprobarse por mayoría absoluta del Senado.',null),
@@ -866,85 +1392,5 @@ insert into public.preguntas (id,oposicion,tema,pregunta,opciones,correcta,artic
 ('adm-cm:4-36e4e4e8e6','adm-cm',4,'Los demás miembros del Gobierno son nombrados y separados:','["Por el Rey, previa autorización del Congreso", "Por el Consejo de Ministros", "Por el Presidente del Gobierno, dando cuenta al Congreso", "Por el Rey, a propuesta de su Presidente"]'::jsonb,3,'Art. 100 CE','Así lo dispone el art. 100 CE.',null),
 ('adm-cm:4-27c9fda8e2','adm-cm',4,'¿En cuál de estos casos NO cesa el Gobierno según el art. 101 CE?','["Por pérdida de la confianza parlamentaria", "Tras la celebración de elecciones generales", "Por fallecimiento de su Presidente", "Cuando dimite un Vicepresidente"]'::jsonb,3,'Art. 101.1 CE','Cesa tras las elecciones generales, por pérdida de la confianza parlamentaria y por dimisión o fallecimiento de su Presidente.',null),
 ('adm-cm:4-7148a94551','adm-cm',4,'El Gobierno cesante:','["Es sustituido por la Comisión General de Secretarios de Estado y Subsecretarios", "Continúa en funciones durante un máximo de dos meses", "Continúa en funciones hasta la toma de posesión del nuevo Gobierno", "Cesa inmediatamente y le sustituye el Presidente del Congreso hasta el nuevo nombramiento"]'::jsonb,2,'Art. 101.2 CE','Así lo dispone el art. 101.2 CE.',null),
-('adm-cm:4-6977326aba','adm-cm',4,'¿Qué órgano es competente para exigir la responsabilidad criminal del Presidente y los demás miembros del Gobierno?','["El Congreso de los Diputados", "La Sala de lo Penal de la Audiencia Nacional", "La Sala de lo Penal del Tribunal Supremo", "El Tribunal Constitucional"]'::jsonb,2,'Art. 102.1 CE','Así lo dispone el art. 102.1 CE.',null),
-('adm-cm:4-fc0e56dee0','adm-cm',4,'Si la acusación contra miembros del Gobierno fuera por traición o por cualquier delito contra la seguridad del Estado en el ejercicio de sus funciones, solo podrá plantearse:','["Por iniciativa de la décima parte de los miembros del Congreso y con la aprobación de la mayoría simple de la Cámara en votación pública", "Por iniciativa de la cuarta parte de los miembros del Congreso y con la aprobación de la mayoría absoluta del mismo", "Por iniciativa del Ministerio Fiscal y con la autorización del Senado", "Por iniciativa de la quinta parte de cada Cámara y con aprobación por tres quintos"]'::jsonb,1,'Art. 102.2 CE','La prerrogativa real de gracia no es aplicable a estos supuestos (art. 102.3).',null),
-('adm-cm:4-49db1fdf3a','adm-cm',4,'Según el art. 103.1 CE, la Administración Pública sirve con objetividad los intereses generales y actúa de acuerdo con los principios de:','["Eficacia, jerarquía, centralización, concentración y coordinación", "Eficiencia, autonomía, descentralización, desconcentración y cooperación", "Eficacia, jerarquía, descentralización, oportunidad y coordinación", "Eficacia, jerarquía, descentralización, desconcentración y coordinación"]'::jsonb,3,'Art. 103.1 CE','Con sometimiento pleno a la ley y al Derecho.',null),
-('adm-cm:4-33fc0e64b9','adm-cm',4,'El supremo órgano consultivo del Gobierno es:','["El Consejo de Ministros", "El Consejo Económico y Social", "La Abogacía General del Estado", "El Consejo de Estado"]'::jsonb,3,'Art. 107 CE','Una ley orgánica regula su composición y competencia (LO 3/1980).',null),
-('adm-cm:4-1213abb59e','adm-cm',4,'Según el art. 106.1 CE, ¿quién controla la potestad reglamentaria y la legalidad de la actuación administrativa?','["El Consejo de Estado", "El Defensor del Pueblo", "Los Tribunales", "El Tribunal de Cuentas"]'::jsonb,2,'Art. 106.1 CE','También el sometimiento de la actuación administrativa a los fines que la justifican.',null),
-('adm-cm:4-8d68d95186','adm-cm',4,'Según la Ley 50/1997, los miembros del Gobierno se reúnen en:','["Consejo de Ministros y en la Comisión General de Secretarios de Estado y Subsecretarios", "Consejo de Ministros solamente", "Consejo de Ministros y en Comisiones Delegadas del Gobierno", "Consejo de Ministros, en Comisiones Delegadas y en Conferencias Sectoriales"]'::jsonb,2,'Art. 1.3 Ley 50/1997','La Comisión General de Secretarios de Estado y Subsecretarios es un órgano de apoyo, no de reunión de los miembros del Gobierno.',null),
-('adm-cm:4-a4eb242e8f','adm-cm',4,'¿Cuál de estas competencias corresponde al Presidente del Gobierno según la Ley 50/1997?','["Aprobar los reales decretos-leyes y los reales decretos legislativos", "Declarar el estado de alarma y el de excepción", "Aprobar los reglamentos para el desarrollo y la ejecución de las leyes, previo dictamen del Consejo de Estado, y acordar la negociación de los tratados", "Crear, modificar y suprimir, por real decreto, los Departamentos ministeriales y las Secretarías de Estado"]'::jsonb,3,'Art. 2.2 j) Ley 50/1997','Las otras tres son competencias del Consejo de Ministros (art. 5).',null),
-('adm-cm:4-a64dde596f','adm-cm',4,'¿A quién corresponde aprobar los reales decretos-leyes y los reales decretos legislativos?','["Al Ministro competente por razón de la materia, con el visto bueno del Presidente", "Al Presidente del Gobierno", "A las Comisiones Delegadas del Gobierno", "Al Consejo de Ministros"]'::jsonb,3,'Art. 5.1 c) Ley 50/1997','Así lo dispone la Ley del Gobierno.',null),
-('adm-cm:4-3c18eee06e','adm-cm',4,'¿Quién ejerce la secretaría del Consejo de Ministros?','["El Ministro de la Presidencia", "El Secretario General Técnico de la Presidencia", "El Subsecretario de la Presidencia", "El Vicepresidente primero del Gobierno"]'::jsonb,0,'Art. 5.3 Ley 50/1997','Las deliberaciones del Consejo de Ministros son secretas.',null),
-('adm-cm:4-ab1780656d','adm-cm',4,'Según la Ley 50/1997, las deliberaciones del Consejo de Ministros:','["Son públicas, salvo que el Consejo acuerde lo contrario", "Se recogen en acta, que puede consultar cualquier ciudadano", "Son secretas", "Se publican en el BOE en extracto"]'::jsonb,2,'Art. 5.3 Ley 50/1997','Los documentos que se presenten tienen carácter reservado hasta que se hagan públicos.',null),
-('adm-cm:4-8b5a8d9863','adm-cm',4,'Las Comisiones Delegadas del Gobierno se crean, modifican y suprimen:','["Por ley de las Cortes Generales", "Por orden del Ministro de la Presidencia", "Por real decreto del Consejo de Ministros, a propuesta del Presidente del Gobierno", "Por acuerdo de la Comisión General de Secretarios de Estado y Subsecretarios, a propuesta del Ministro competente"]'::jsonb,2,'Art. 6.1 Ley 50/1997','El real decreto de creación indica, entre otras cosas, el miembro del Gobierno que asume la presidencia y sus funciones.',null),
-('adm-cm:4-cfb646515f','adm-cm',4,'¿Quién preside la Comisión General de Secretarios de Estado y Subsecretarios?','["Un Vicepresidente del Gobierno o, en su defecto, el Ministro de la Presidencia", "El Subsecretario de la Presidencia", "El Secretario de Estado de Relaciones con las Cortes y con la Comisión General de Codificación", "El Presidente del Gobierno"]'::jsonb,0,'Art. 8.3 Ley 50/1997','El Secretario de la Comisión es el Subsecretario de la Presidencia.',null),
-('adm-cm:4-edb79300e1','adm-cm',4,'Para ser miembro del Gobierno se requiere, según la Ley 50/1997:','["Ser español de origen, mayor de 25 años y tener la condición de Diputado o Senador", "Ser español, mayor de edad, disfrutar de los derechos de sufragio activo y pasivo y no estar inhabilitado para ejercer empleo o cargo público por sentencia judicial firme", "Ser español, mayor de edad y tener una titulación universitaria", "Ser español o nacional de un Estado de la UE, mayor de edad y no estar inhabilitado"]'::jsonb,1,'Art. 11 Ley 50/1997','No se exige ser parlamentario.',null),
-('adm-cm:4-e835b9fb99','adm-cm',4,'En caso de vacante, ausencia o enfermedad, las funciones del Presidente del Gobierno son asumidas:','["Por el Ministro de mayor edad, como en las Mesas de edad", "Por los Vicepresidentes, de acuerdo con el correspondiente orden de prelación, y en defecto de ellos por los Ministros, según el orden de precedencia de los Departamentos", "Por el Ministro de la Presidencia en todo caso", "Por el Presidente del Congreso hasta la elección de un nuevo Presidente del Gobierno"]'::jsonb,1,'Art. 13.1 Ley 50/1997','Así lo establece la Ley del Gobierno.',null),
-('adm-cm:4-8b29813ca8','adm-cm',4,'El Gobierno en funciones NO podrá:','["Aprobar el Proyecto de Ley de Presupuestos Generales del Estado", "Despachar los asuntos públicos ordinarios", "Adoptar medidas en casos de urgencia debidamente acreditados o por razones de interés general", "Aprobar reales decretos de desarrollo de leyes"]'::jsonb,0,'Art. 21.5 Ley 50/1997','Tampoco puede presentar proyectos de ley al Congreso o, en su caso, al Senado. Limita su gestión al despacho ordinario, salvo urgencia o interés general acreditados.',null),
-('adm-cm:4-bfca3af0ac','adm-cm',4,'El Presidente del Gobierno en funciones NO puede:','["Presidir el Consejo de Ministros ni refrendar los actos del Rey", "Nombrar Ministros para cubrir vacantes en el Gobierno", "Representar al Gobierno ante las Cortes ni ante otros Estados", "Proponer al Rey la disolución de las Cámaras, plantear la cuestión de confianza ni proponer la convocatoria de un referéndum consultivo"]'::jsonb,3,'Art. 21.4 Ley 50/1997','Además, las delegaciones legislativas otorgadas por las Cortes quedan en suspenso durante todo el tiempo en que el Gobierno esté en funciones (art. 21.6).',null),
-('adm-cm:4-a456a8d428','adm-cm',4,'¿Qué forma adoptan las decisiones del Presidente del Gobierno, según el art. 24 de la Ley 50/1997?','["Real Decreto del Presidente del Gobierno", "Real Decreto-ley", "Acuerdo del Consejo de Ministros a propuesta del Presidente", "Orden Ministerial"]'::jsonb,0,'Art. 24.1 b) Ley 50/1997','Las normas de rango reglamentario del Consejo de Ministros adoptan la forma de Real Decreto acordado en Consejo de Ministros.',null),
-('adm-cm:4-58275841d1','adm-cm',4,'Según el art. 24 de la Ley 50/1997, ¿qué forma adoptan las disposiciones y resoluciones de los Ministros?','["Real Decreto ministerial", "Instrucción", "Resolución ministerial", "Orden Ministerial"]'::jsonb,3,'Art. 24.1 f) Ley 50/1997','Cuando afectan a varios Departamentos, revisten la forma de orden del Ministro de la Presidencia, a propuesta de los Ministros interesados.',null),
-('adm-cm:4-f1cdb1eae7','adm-cm',4,'Según la Ley 50/1997, los reglamentos se ordenan según la siguiente jerarquía:','["Primero los reales decretos del Consejo de Ministros; después los del Presidente; y, por último, las órdenes", "Primero las disposiciones aprobadas por real decreto del Presidente o del Consejo de Ministros; después las aprobadas por orden ministerial", "Todas tienen el mismo rango, y prevalece la más reciente", "Primero las órdenes ministeriales; después los reales decretos del Presidente"]'::jsonb,1,'Art. 24.2 Ley 50/1997','Ningún reglamento puede vulnerar preceptos de otro de jerarquía superior.',null),
-('adm-cm:4-661f26c320','adm-cm',4,'Los Ministros, según la Ley 50/1997:','["Son nombrados por el Presidente del Gobierno sin intervención del Rey y responden individualmente ante el Congreso de los Diputados por su gestión al frente del Departamento", "Son los titulares de los Departamentos en que se divide la Administración General del Estado, aunque puede haber Ministros sin cartera", "Son siempre titulares de un Departamento ministerial, sin excepción", "Dependen jerárquicamente del Vicepresidente primero"]'::jsonb,1,'Art. 4 Ley 50/1997','Los Ministros sin cartera tienen atribuida la responsabilidad de determinadas funciones gubernamentales.',null),
-('adm-cm:4-c8ec19b68a','adm-cm',4,'Los Secretarios de Estado, según la Ley 50/1997:','["Son órganos de apoyo del Presidente sin funciones ejecutivas", "Son órganos superiores de la AGE directamente responsables de la ejecución de la acción del Gobierno en un sector de actividad específica", "Son órganos directivos que dependen de los Subsecretarios", "Son miembros del Gobierno y asisten con voz y voto al Consejo de Ministros"]'::jsonb,1,'Art. 7 Ley 50/1997','Pueden asistir a las reuniones del Consejo de Ministros cuando sean convocados, pero no son miembros del Gobierno.',null),
-('adm-cm:4-ec51289d03','adm-cm',4,'Según el art. 105 CE, la ley regulará:','["La responsabilidad penal de los funcionarios públicos", "La audiencia de los ciudadanos en la elaboración de las disposiciones administrativas, el acceso a los archivos y registros administrativos y el procedimiento de producción de los actos administrativos", "El régimen de los partidos políticos y de los sindicatos", "El estatuto de los miembros del Gobierno"]'::jsonb,1,'Art. 105 CE','Garantizando, cuando proceda, la audiencia del interesado.',null),
-('adm-cm:4-a59ece1cfb','adm-cm',4,'Según el art. 106.2 CE, los particulares tienen derecho a ser indemnizados por toda lesión que sufran en sus bienes y derechos:','["Solo si la lesión se debe a un funcionamiento anormal de los servicios públicos, y siempre que no concurra fuerza mayor", "Salvo que la lesión se produzca en estado de alarma, excepción o sitio", "Siempre que la lesión se deba a dolo o culpa grave de un funcionario", "Siempre que sea consecuencia del funcionamiento de los servicios públicos, salvo fuerza mayor"]'::jsonb,3,'Art. 106.2 CE','En los términos establecidos por la ley.',null),
-('adm-cm:4-112801c71f','adm-cm',4,'¿Qué ley regula el Gobierno?','["La Ley 6/1997, de 14 de abril", "La Ley 40/2015, de 1 de octubre, de Régimen Jurídico", "La Ley 50/1997, de 27 de noviembre", "La Ley 30/1992, de 26 de noviembre"]'::jsonb,2,'Ley 50/1997','La Ley 40/2015 regula el Régimen Jurídico del Sector Público, y la antigua Ley 6/1997 (LOFAGE) fue derogada por ella.',null),
-('adm-cm:4-540d38ebbd','adm-cm',4,'Según la Ley 40/2015, son órganos superiores de la Administración General del Estado:','["Los Ministros y los Subsecretarios", "Los Secretarios de Estado y los Secretarios generales", "Los Ministros, los Secretarios de Estado y los Directores generales", "Los Ministros y los Secretarios de Estado"]'::jsonb,3,'Art. 55.3 Ley 40/2015','Los demás órganos de la organización central son órganos directivos.',null),
-('adm-cm:4-75e61fe37b','adm-cm',4,'¿Cuál de los siguientes es un órgano directivo de la organización central de la AGE?','["El Subdirector general", "El Ministro", "El Secretario de Estado", "El Delegado del Gobierno en la Comunidad Autónoma"]'::jsonb,0,'Art. 55.3 Ley 40/2015','Son órganos directivos los Subsecretarios y Secretarios generales, los Secretarios generales técnicos y Directores generales, y los Subdirectores generales. Los Delegados del Gobierno son órganos directivos, pero de la organización territorial.',null),
-('adm-cm:4-4f6c8d2a7d','adm-cm',4,'En la organización territorial de la AGE, son órganos directivos:','["Los Delegados del Gobierno, los Presidentes de las Diputaciones y los Subdelegados", "Los Delegados del Gobierno en las Comunidades Autónomas y los Subdelegados del Gobierno en las provincias", "Los Delegados del Gobierno y los Directores generales de los servicios periféricos", "Los Subdelegados del Gobierno y los Alcaldes de los municipios de más de 50.000 habitantes"]'::jsonb,1,'Art. 55.4 Ley 40/2015','Los Delegados tienen rango de Subsecretario y los Subdelegados nivel de Subdirector general.',null),
-('adm-cm:4-eaa665d592','adm-cm',4,'En la Administración General del Estado en el exterior son órganos directivos:','["Los Embajadores y los Representantes permanentes ante organizaciones internacionales", "Los Cónsules generales y los Agregados sectoriales de los distintos Ministerios en el exterior", "Los Embajadores y los Cónsules honorarios", "Los Consejeros de Embajada y los Encargados de negocios"]'::jsonb,0,'Art. 55.5 Ley 40/2015','Así lo establece la Ley 40/2015 para la Administración General del Estado en el exterior.',null),
-('adm-cm:4-48a7f69d6b','adm-cm',4,'¿Qué rango tienen los Delegados del Gobierno en las Comunidades Autónomas?','["Rango de Secretario de Estado", "Nivel de Subdirector general", "Rango de Director general", "Rango de Subsecretario"]'::jsonb,3,'Arts. 55.4 y 72.3 Ley 40/2015','Los Subdelegados del Gobierno en las provincias tienen nivel de Subdirector general.',null),
-('adm-cm:4-13d1e2577d','adm-cm',4,'Los Subdelegados del Gobierno en las provincias tienen:','["Rango de Secretario general técnico", "Nivel de Subdirector general", "Rango de Director general", "Rango de Subsecretario"]'::jsonb,1,'Arts. 55.4 y 74 Ley 40/2015','Los Delegados del Gobierno, en cambio, tienen rango de Subsecretario.',null),
-('adm-cm:4-059d70fda0','adm-cm',4,'Los Secretarios generales técnicos tienen categoría de:','["Subdirector general", "Subsecretario", "Director general", "Secretario de Estado"]'::jsonb,2,'Art. 65.1 Ley 40/2015','Los Secretarios generales, en cambio, tienen categoría de Subsecretario.',null),
-('adm-cm:4-47320f3762','adm-cm',4,'Los Secretarios generales de los Ministerios tienen categoría de:','["Director general", "Subdirector general", "Subsecretario", "Secretario de Estado"]'::jsonb,2,'Art. 64.1 Ley 40/2015','Los Secretarios generales técnicos tienen categoría de Director general.',null),
-('adm-cm:4-4292a61fc4','adm-cm',4,'¿Cómo se nombran los Subsecretarios?','["Por real decreto del Consejo de Ministros, a propuesta del titular del Ministerio", "Por real decreto del Presidente del Gobierno, a propuesta del Ministro de Hacienda", "Por orden del Ministro del departamento, entre funcionarios del subgrupo A1", "Por acuerdo de la Comisión General de Secretarios de Estado y Subsecretarios"]'::jsonb,0,'Art. 63.3 Ley 40/2015','Se eligen entre funcionarios de carrera del Estado, de las CCAA o de las Entidades Locales del subgrupo A1.',null),
-('adm-cm:4-261cc9ddb1','adm-cm',4,'Los Subdirectores generales son nombrados y cesados:','["Por real decreto del Consejo de Ministros, a propuesta del Ministro del departamento", "Por el Ministro, el Secretario de Estado o el Subsecretario del que dependan", "Por el Director general del que dependan, entre personal laboral fijo", "Por el Delegado del Gobierno, a propuesta del Director general del que dependan"]'::jsonb,1,'Art. 67.2 Ley 40/2015','Se nombran atendiendo a los principios de igualdad, mérito y capacidad, entre funcionarios de carrera del subgrupo A1.',null),
-('adm-cm:4-7b5d800251','adm-cm',4,'¿Entre quiénes se nombra con carácter general a los Directores generales?','["Solo entre funcionarios de carrera de la Administración General del Estado del subgrupo A2", "Entre cualquier persona mayor de edad con nacionalidad española, sin otros requisitos", "Entre funcionarios de carrera del subgrupo A1, salvo excepción motivada en el real decreto de estructura", "Entre altos cargos que hayan sido antes Subdirectores generales durante dos años"]'::jsonb,2,'Art. 66.2 Ley 40/2015','Se nombran y cesan por real decreto del Consejo de Ministros. El real decreto de estructura puede permitir, motivadamente, que el titular no sea funcionario.',null),
-('adm-cm:4-f3544412ab','adm-cm',4,'A diferencia de los Subsecretarios, los Secretarios generales:','["Tienen categoría de Secretario de Estado", "Son nombrados por el Ministro mediante orden ministerial", "Pueden nombrarse entre personas con cualificación y experiencia, sin ser necesariamente funcionarios", "Deben ser siempre funcionarios de carrera del subgrupo A1 con diez años de servicio"]'::jsonb,2,'Art. 64 Ley 40/2015','Se nombran por real decreto del Consejo de Ministros a propuesta del Ministro, atendiendo a criterios de competencia profesional y experiencia.',null),
-('adm-cm:4-19b9de40af','adm-cm',4,'¿A quién corresponde la representación ordinaria del Ministerio?','["Al Ministro", "Al Subsecretario", "Al Secretario general técnico", "Al Secretario de Estado"]'::jsonb,1,'Art. 63.1 a) Ley 40/2015','El Subsecretario ostenta la representación ordinaria del Ministerio y dirige sus servicios comunes.',null),
-('adm-cm:4-04a6aebb0e','adm-cm',4,'La Secretaría General Técnica depende, dentro de cada Ministerio:','["De la Subsecretaría", "Directamente del Ministro", "De la Secretaría de Estado", "De la Dirección General de Servicios"]'::jsonb,0,'Art. 58 Ley 40/2015','En todo Ministerio existe una Subsecretaría y, dependiendo de ella, una Secretaría General Técnica.',null),
-('adm-cm:4-36828e213a','adm-cm',4,'¿Cómo se crean, modifican y suprimen los Ministerios?','["Por ley de las Cortes Generales", "Por real decreto del Consejo de Ministros, a propuesta del Ministro de Hacienda", "Por real decreto del Presidente del Gobierno", "Por orden del Ministro de la Presidencia"]'::jsonb,2,'Art. 2.2 j) Ley 50/1997','Corresponde al Presidente del Gobierno crear, modificar y suprimir por real decreto los Departamentos ministeriales y las Secretarías de Estado.',null),
-('adm-cm:4-d873201294','adm-cm',4,'La estructura orgánica básica de cada Ministerio se establece:','["Por resolución del Subsecretario del Ministerio", "Por orden del Ministro del departamento", "Por real decreto del Consejo de Ministros", "Por real decreto del Presidente del Gobierno"]'::jsonb,2,'Art. 59.1 Ley 40/2015','Se aprueba a iniciativa del Ministro interesado y a propuesta del Ministro competente en materia de organización administrativa.',null),
-('adm-cm:4-5545b38597','adm-cm',4,'Los órganos de nivel inferior a Subdirección General se crean, modifican y suprimen:','["Por real decreto del Presidente del Gobierno, previo informe del Consejo de Estado", "Por resolución del Subsecretario, sin necesidad de aprobación previa", "Por real decreto del Consejo de Ministros, a propuesta del Ministro respectivo", "Por orden del Ministro respectivo, previa aprobación del Ministro competente en materia de organización"]'::jsonb,3,'Art. 59.2 Ley 40/2015','Las Subdirecciones Generales y órganos superiores se crean por real decreto.',null),
-('adm-cm:4-73ccf4b33e','adm-cm',4,'¿Cómo se nombran los Delegados del Gobierno en las Comunidades Autónomas?','["Por orden del Ministro del Interior, oído el Gobierno autonómico", "Por real decreto del Consejo de Ministros, a propuesta del Presidente del Gobierno", "Por elección de la Asamblea Legislativa de la Comunidad Autónoma", "Por real decreto del Consejo de Ministros, a propuesta del Presidente de la Comunidad Autónoma"]'::jsonb,1,'Art. 72.4 Ley 40/2015','Dependen orgánicamente de la Presidencia del Gobierno y tienen rango de Subsecretario.',null),
-('adm-cm:4-1c891d8b0f','adm-cm',4,'¿Quién nombra a los Subdelegados del Gobierno en las provincias?','["El Presidente de la Diputación Provincial, oído previamente el Delegado del Gobierno", "El Consejo de Ministros, por real decreto, a propuesta del Ministro del Interior", "El Ministro competente en política territorial, por concurso de méritos entre funcionarios", "El Delegado del Gobierno, por libre designación entre funcionarios de carrera"]'::jsonb,3,'Art. 74 Ley 40/2015','Se nombran entre funcionarios de carrera del Estado, de las CCAA o de las Entidades Locales del subgrupo A1.',null),
-('adm-cm:4-6def0aac7b','adm-cm',4,'En las Comunidades Autónomas uniprovinciales:','["Existe un Subdelegado del Gobierno con rango de Subsecretario, nombrado por el Consejo de Ministros", "No existe Subdelegado del Gobierno y el Delegado asume sus competencias", "El Subdelegado asume las funciones del Delegado del Gobierno", "Hay siempre un Subdelegado y un Director insular"]'::jsonb,1,'Art. 74 Ley 40/2015','En las Comunidades Autónomas uniprovinciales el Delegado del Gobierno asume las competencias de los Subdelegados.',null),
-('adm-cm:4-68d7c5ca93','adm-cm',4,'¿En qué ámbito se nombran Directores Insulares de la Administración General del Estado?','["En las ciudades de Ceuta y Melilla, por el Ministro de Hacienda, oído el Delegado del Gobierno", "En cada isla, por elección del Cabildo o Consejo insular entre sus propios miembros", "En todas las islas de Baleares y Canarias, por el Consejo de Ministros a propuesta del Delegado", "En las islas que lo determine la normativa, por el Delegado del Gobierno"]'::jsonb,3,'Art. 70 Ley 40/2015','Se nombran por el Delegado del Gobierno por libre designación entre funcionarios de carrera.',null),
-('adm-cm:4-078c07e087','adm-cm',4,'¿Qué órgano colegiado asiste al Delegado del Gobierno en cada Comunidad Autónoma?','["La Comisión General de Secretarios de Estado y Subsecretarios del Gobierno", "La Comisión Bilateral de Cooperación entre el Estado y la Comunidad Autónoma", "La Conferencia de Presidentes", "La Comisión territorial de asistencia al Delegado del Gobierno"]'::jsonb,3,'Art. 79 Ley 40/2015','En las Comunidades pluriprovinciales la preside el Delegado del Gobierno y la integran los Subdelegados.',null),
-('adm-cm:4-5020b95296','adm-cm',4,'Corresponde a los Delegados del Gobierno, entre otras funciones:','["Proteger el libre ejercicio de los derechos y libertades y garantizar la seguridad ciudadana", "Nombrar a los Alcaldes de los municipios de su Comunidad Autónoma", "Dictar reglamentos ejecutivos de las leyes estatales en su territorio", "Aprobar los presupuestos de los servicios periféricos de todos los Ministerios"]'::jsonb,0,'Art. 73.3 Ley 40/2015','Lo hacen a través de los Subdelegados y de las Fuerzas y Cuerpos de Seguridad del Estado, cuya jefatura les corresponde.',null),
-('adm-cm:4-d62a920afc','adm-cm',4,'¿Qué es un Ministerio, según la Ley 40/2015?','["Una entidad de derecho privado adscrita a la Presidencia del Gobierno", "Un Departamento que comprende uno o varios sectores funcionalmente homogéneos de actividad administrativa", "Un órgano colegiado del Gobierno integrado por los Secretarios de Estado", "Un organismo público con personalidad jurídica propia y autonomía de gestión"]'::jsonb,1,'Art. 57.1 Ley 40/2015','La Administración General del Estado se organiza en Presidencia del Gobierno y en Ministerios.',null),
-('adm-cm:4-af75380bda','adm-cm',4,'Los Secretarios de Estado son directamente responsables, bajo la dirección del Ministro:','["De la representación ordinaria del Ministerio y de la jefatura de su personal", "De la ejecución de la acción del Gobierno en un sector de actividad específica del Departamento", "De la asistencia jurídica y de las publicaciones del Ministerio", "De la gestión de una Subdirección General concreta"]'::jsonb,1,'Art. 62.1 Ley 40/2015','La representación ordinaria corresponde al Subsecretario y la asistencia jurídica y publicaciones a la Secretaría General Técnica.',null),
-('adm-cm:4-4a9555ede5','adm-cm',4,'La producción normativa, la asistencia jurídica y las publicaciones de un Ministerio corresponden a:','["La Subsecretaría", "La Secretaría de Estado", "La Abogacía General del Estado", "La Secretaría General Técnica"]'::jsonb,3,'Art. 65.1 Ley 40/2015','El Secretario general técnico tiene categoría de Director general.',null),
-('adm-cm:4-1500e87685','adm-cm',4,'¿Quién tiene la condición de alto cargo según la Ley 40/2015?','["Los órganos superiores y directivos, salvo los Subdirectores generales y asimilados", "Todos los funcionarios de carrera del subgrupo A1 que presten servicio en la Administración General del Estado", "Solo los Ministros y los Secretarios de Estado, como órganos superiores de la Administración", "Todos los órganos directivos, incluidos los Subdirectores generales y los asimilados a ellos"]'::jsonb,0,'Art. 55.6 Ley 40/2015','Los Subdirectores generales y asimilados no tienen la consideración de alto cargo.',null),
-('adm-cm:5-0b9a738ade','adm-cm',5,'Según el art. 152.1 CE, el Tribunal Superior de Justicia:','["Culmina la organización judicial en el ámbito territorial de la Comunidad Autónoma, sin perjuicio de la jurisdicción del Tribunal Supremo", "Es el órgano jurisdiccional superior en todos los órdenes dentro de la Comunidad, sin que quepa recurso ante el Tribunal Supremo", "Es el órgano de gobierno de los jueces de la Comunidad Autónoma", "Depende del Gobierno autonómico, que nombra a su Presidente"]'::jsonb,0,'Art. 152.1 CE','Las sucesivas instancias procesales se agotan ante órganos radicados en el mismo territorio de la CA en que esté el órgano competente en primera instancia.',null),
-('adm-cm:5-7e22676430','adm-cm',5,'Según el artículo 137 de la Constitución, el Estado se organiza territorialmente en:','["Provincias, Comunidades Autónomas y Ciudades Autónomas", "Municipios, islas y Comunidades Autónomas", "Municipios, provincias y Comunidades Autónomas", "Municipios, comarcas, provincias y regiones"]'::jsonb,2,'Art. 137 CE','Todas estas entidades gozan de autonomía para la gestión de sus respectivos intereses.',null),
-('adm-cm:5-9d2d673bab','adm-cm',5,'Según la Constitución, el gobierno y la administración de los municipios corresponde a:','["Las Diputaciones Provinciales, a través de sus delegaciones comarcales en cada municipio", "Los Delegados del Gobierno, con la colaboración de los Concejales elegidos por los vecinos", "Las asambleas vecinales abiertas, presididas por el Alcalde y el Secretario municipal", "Sus respectivos Ayuntamientos, integrados por los Alcaldes y los Concejales"]'::jsonb,3,'Art. 140 CE','Los Concejales son elegidos por los vecinos por sufragio universal, igual, libre, directo y secreto.',null),
-('adm-cm:5-0e1d41d6d7','adm-cm',5,'Según el artículo 140 de la Constitución, los Alcaldes serán elegidos:','["Por el Delegado del Gobierno, a propuesta de los Concejales", "Por el Pleno de la Diputación Provincial", "Por los Concejales o por los vecinos", "Siempre por sufragio universal directo de los vecinos"]'::jsonb,2,'Art. 140 CE','La ley regula las condiciones en las que procede el régimen del concejo abierto.',null),
-('adm-cm:5-ce41f43327','adm-cm',5,'¿Qué tipo de ley es necesaria para alterar los límites provinciales?','["Una ley orgánica aprobada por las Cortes Generales", "Un real decreto del Consejo de Ministros", "Una ley ordinaria de las Cortes Generales, por mayoría absoluta", "Una ley de la Comunidad Autónoma afectada, previo informe estatal"]'::jsonb,0,'Art. 141.1 CE','La provincia es una entidad local con personalidad jurídica propia, agrupación de municipios y división territorial para el cumplimiento de las actividades del Estado.',null),
-('adm-cm:5-31f41b6046','adm-cm',5,'En los archipiélagos, las islas tendrán además su administración propia en forma de:','["Diputaciones forales", "Cabildos o Consejos", "Juntas Generales", "Mancomunidades insulares"]'::jsonb,1,'Art. 141.4 CE','Los Cabildos existen en Canarias y los Consejos Insulares en Baleares.',null),
-('adm-cm:5-22a7698b7a','adm-cm',5,'Según el artículo 143.2 de la Constitución, la iniciativa del proceso autonómico corresponde a todas las Diputaciones interesadas o al órgano interinsular correspondiente y a:','["Los municipios que representen un tercio del censo electoral de la región histórica", "Las tres cuartas partes de los municipios que representen la mayoría absoluta de los electores", "La mitad de los municipios de cada provincia, sea cual sea su población", "Las dos terceras partes de los municipios cuya población represente, al menos, la mayoría del censo electoral de cada provincia o isla"]'::jsonb,3,'Art. 143.2 CE','Los requisitos deben cumplirse en el plazo de seis meses desde el primer acuerdo de una Corporación local.',null),
-('adm-cm:5-58be9bc3d5','adm-cm',5,'¿En qué plazo deben cumplirse los requisitos de iniciativa autonómica del artículo 143.2 de la Constitución?','["Dos años desde que se constituya la asamblea de parlamentarios", "Seis meses desde el primer acuerdo adoptado por alguna de las Corporaciones locales interesadas", "Tres meses desde el acuerdo de la última de las Diputaciones interesadas", "Un año desde la publicación de la Constitución en el Boletín Oficial del Estado y en los diarios oficiales"]'::jsonb,1,'Art. 143.2 CE','Si la iniciativa no prospera, solo puede reiterarse pasados cinco años.',null),
-('adm-cm:5-42387ccc1e','adm-cm',5,'Si la iniciativa autonómica del artículo 143 no prospera:','["Podrá reiterarse pasados tres años", "Solo podrá reiterarse pasados cinco años", "Podrá reiterarse al año siguiente", "No podrá volver a plantearse nunca"]'::jsonb,1,'Art. 143.3 CE','Así lo dispone el artículo 143.3 de la Constitución.',null),
-('adm-cm:5-2ded04ceed','adm-cm',5,'Según el artículo 144 de la Constitución, las Cortes Generales, mediante ley orgánica y por motivos de interés nacional, podrán:','["Integrar dos Comunidades Autónomas limítrofes en una sola, sin necesidad de referéndum", "Disolver una Comunidad Autónoma que incumpla de forma grave las obligaciones que le imponen la Constitución u otras leyes", "Suspender la autonomía de una Comunidad Autónoma por un plazo máximo de seis meses", "Autorizar la constitución de una Comunidad Autónoma cuyo ámbito territorial no supere el de una provincia y no reúna las condiciones del artículo 143.1"]'::jsonb,3,'Art. 144 a) CE','El artículo 155 no permite disolver Comunidades, sino adoptar medidas para obligarlas a cumplir.',null),
-('adm-cm:5-bd3b6cb572','adm-cm',5,'¿Qué prohíbe el artículo 145 de la Constitución?','["Que una Comunidad Autónoma tenga varias provincias", "La federación de Comunidades Autónomas", "Los convenios entre Comunidades Autónomas", "Que las Comunidades Autónomas tengan himno propio"]'::jsonb,1,'Art. 145.1 CE','Sí se permiten convenios entre Comunidades para la gestión de servicios propios, que deben comunicarse a las Cortes Generales.',null),
-('adm-cm:5-b7c080270f','adm-cm',5,'Los acuerdos de cooperación entre Comunidades Autónomas, distintos de los convenios para gestión de servicios propios, requieren:','["El dictamen del Consejo de Estado", "La aprobación del Consejo de Ministros", "La autorización de las Cortes Generales", "Una simple comunicación a las Cortes Generales"]'::jsonb,2,'Art. 145.2 CE','Los convenios para la gestión y prestación de servicios propios solo deben comunicarse a las Cortes.',null),
-('adm-cm:5-14285c79c8','adm-cm',5,'Según el artículo 147 de la Constitución, el Estatuto de Autonomía es:','["Un tratado entre el Estado y la Comunidad Autónoma", "Un reglamento del Gobierno de la Nación para cada Comunidad", "La norma institucional básica de cada Comunidad Autónoma", "Una ley ordinaria aprobada por el Parlamento autonómico"]'::jsonb,2,'Art. 147.1 CE','El Estado lo reconoce y ampara como parte integrante de su ordenamiento jurídico.',null),
-('adm-cm:5-ba3204f517','adm-cm',5,'¿Cuál de los siguientes contenidos NO exige la Constitución que figure en los Estatutos de Autonomía?','["La delimitación de su territorio", "La denominación de la Comunidad", "La lengua cooficial de la Comunidad", "Las competencias asumidas"]'::jsonb,2,'Art. 147.2 CE','El art. 147.2 exige denominación, delimitación del territorio, denominación, organización y sede de las instituciones propias y competencias asumidas.',null),
-('adm-cm:5-8fbee0d64e','adm-cm',5,'La reforma de los Estatutos de Autonomía requiere, en todo caso:','["Un referéndum en todo el territorio nacional", "La aprobación por las Cortes Generales mediante ley orgánica", "El acuerdo del Senado por mayoría de tres quintos", "La aprobación por el Gobierno de la Nación mediante real decreto"]'::jsonb,1,'Art. 147.3 CE','El procedimiento lo fija cada Estatuto.',null),
-('adm-cm:5-0518b2a82a','adm-cm',5,'Según el artículo 148.2 de la Constitución, las Comunidades Autónomas podían ampliar sucesivamente sus competencias transcurridos:','["Diez años", "Dos años", "Tres años", "Cinco años"]'::jsonb,3,'Art. 148.2 CE','Mediante la reforma de sus Estatutos, dentro del marco del artículo 149.',null),
-('adm-cm:5-422431515a','adm-cm',5,'Las materias no atribuidas expresamente al Estado por la Constitución podrán corresponder a las Comunidades Autónomas:','["Por acuerdo de la Conferencia de Presidentes", "Solo mediante ley de transferencia", "En virtud de sus respectivos Estatutos", "Siempre, de forma automática"]'::jsonb,2,'Art. 149.3 CE','Las no asumidas por los Estatutos corresponden al Estado, cuyo derecho es en todo caso supletorio del de las Comunidades Autónomas.',null),
-('adm-cm:5-2a692ef88b','adm-cm',5,'En caso de conflicto, las normas del Estado prevalecen sobre las de las Comunidades Autónomas:','["En todo lo que no esté atribuido a la exclusiva competencia de estas", "Solo en materia de relaciones internacionales", "Solo si la norma estatal es posterior", "En todo caso, sin excepción alguna"]'::jsonb,0,'Art. 149.3 CE','Es la cláusula de prevalencia del derecho estatal.',null),
-('adm-cm:5-ff9c7c773d','adm-cm',5,'¿Qué leyes permiten a las Cortes atribuir a las Comunidades Autónomas la facultad de dictar normas legislativas en el marco de principios, bases y directrices fijados por una ley estatal?','["Las leyes de bases", "Las leyes marco", "Las leyes de armonización", "Las leyes orgánicas de transferencia"]'::jsonb,1,'Art. 150.1 CE','Las leyes de bases sirven para delegar en el Gobierno la elaboración de textos articulados.',null),
-('adm-cm:5-376420ac4f','adm-cm',5,'La transferencia o delegación a las Comunidades Autónomas de facultades de titularidad estatal se hace mediante:','["Ley ordinaria", "Real decreto legislativo", "Ley orgánica", "Ley marco"]'::jsonb,2,'Art. 150.2 CE','Debe prever la correspondiente transferencia de medios financieros y las formas de control que se reserve el Estado.',null),
-('adm-cm:5-98a8a56b8f','adm-cm',5,'¿Quién aprecia la necesidad de dictar una ley de armonización?','["El Senado, por mayoría de dos tercios, a propuesta de la Comisión General de las CCAA", "El Tribunal Constitucional, a instancia del Gobierno o de cincuenta diputados", "Las Cortes Generales, por mayoría absoluta de cada Cámara", "El Gobierno de la Nación, previo dictamen favorable del Consejo de Estado"]'::jsonb,2,'Art. 150.3 CE','Lo exige el interés general, aunque se trate de materias atribuidas a la competencia de las Comunidades Autónomas.',null),
-('adm-cm:5-76cec20a27','adm-cm',5,'En la vía del artículo 151 de la Constitución, la iniciativa autonómica debía ratificarse mediante referéndum por:','["La mayoría absoluta de los votos válidos emitidos en el conjunto de toda España", "El voto afirmativo de la mayoría absoluta de los electores de cada provincia", "La mayoría simple de los votos emitidos en el conjunto del territorio de la futura Comunidad", "Dos tercios de los votantes de cada provincia"]'::jsonb,1,'Art. 151.1 CE','Además, la iniciativa debía acordarse por las Diputaciones y por las tres cuartas partes de los municipios de cada provincia.',null),
-('adm-cm:5-e538c0d657','adm-cm',5,'Según el artículo 152 de la Constitución, el Presidente de la Comunidad Autónoma es:','["Elegido por el Senado entre los senadores de la Comunidad", "Elegido directamente por los ciudadanos de la Comunidad en las elecciones autonómicas y nombrado por el Rey", "Nombrado por el Presidente del Gobierno, a propuesta de la Asamblea", "Elegido por la Asamblea Legislativa de entre sus miembros y nombrado por el Rey"]'::jsonb,3,'Art. 152.1 CE','Dirige el Consejo de Gobierno y ostenta la suprema representación de la Comunidad y la ordinaria del Estado en ella.',null),
-('adm-cm:5-71fa8ffe17','adm-cm',5,'El control económico y presupuestario de los órganos de las Comunidades Autónomas corresponde, según el artículo 153 de la Constitución, a:','["La jurisdicción contencioso-administrativa", "El Tribunal de Cuentas", "El Ministerio de Hacienda", "El Tribunal Constitucional"]'::jsonb,1,'Art. 153 d) CE','El TC controla las disposiciones con fuerza de ley y la jurisdicción contencioso-administrativa, la administración autónoma y sus reglamentos.',null),
-('adm-cm:5-dd9cf963b1','adm-cm',5,'¿Quién controla las funciones delegadas a las Comunidades Autónomas conforme al artículo 150.2 de la Constitución?','["El Tribunal de Cuentas, previo informe de la Intervención General", "El Tribunal Constitucional, previo recurso del Senado", "Los Tribunales Superiores de Justicia", "El Gobierno, previo dictamen del Consejo de Estado"]'::jsonb,3,'Art. 153 b) CE','Es una de las cuatro vías de control de la actividad autonómica que enumera el artículo 153.',null),
-('adm-cm:5-440db796b1','adm-cm',5,'Para aplicar las medidas del artículo 155 de la Constitución, el Gobierno necesita:','["Requerir previamente al Presidente de la Comunidad Autónoma y la aprobación de la mayoría absoluta del Senado", "La aprobación del Consejo de Estado y del Congreso", "La autorización del Congreso de los Diputados por mayoría de tres quintos", "Un dictamen favorable del Tribunal Constitucional"]'::jsonb,0,'Art. 155.1 CE','Se aplica si una Comunidad no cumple las obligaciones de la Constitución o las leyes o actúa contra el interés general de España.',null),
-('adm-cm:5-92a43ec271','adm-cm',5,'¿Qué fondo prevé el artículo 158.2 de la Constitución para corregir desequilibrios económicos interterritoriales?','["El Fondo de Suficiencia Global", "El Fondo de Compensación", "El Fondo de Garantía de Servicios Públicos Fundamentales", "El Fondo de Cohesión Territorial"]'::jsonb,1,'Art. 158.2 CE','Sus recursos se distribuyen por las Cortes Generales entre las Comunidades Autónomas y provincias.',null),
-('adm-cm:5-ccacac6acf','adm-cm',5,'Según la Ley 7/1985, son elementos del municipio:','["El territorio, la población y la organización", "El término municipal, el padrón y el presupuesto", "El territorio, los vecinos y el Alcalde", "La población, el patrimonio y el Pleno"]'::jsonb,0,'Art. 11.2 LBRL','El municipio es la entidad local básica de la organización territorial del Estado.',null),
-('adm-cm:5-808399455a','adm-cm',5,'La Junta de Gobierno Local existe:','["En los municipios de más de 5.000 habitantes y en los de menos si lo disponen su reglamento orgánico o el Pleno", "Solo en los municipios de más de 20.000 habitantes", "En todos los municipios, sea cual sea su población, como órgano de asistencia permanente al Alcalde en sus funciones", "Solo en los municipios de gran población, regulados en el título X de la Ley 7/1985, reguladora de las Bases del Régimen Local"]'::jsonb,0,'Art. 20.1 b) LBRL','El Alcalde, los Tenientes de Alcalde y el Pleno existen en todos los Ayuntamientos.',null),
-('adm-cm:5-2ed8abf22a','adm-cm',5,'¿Qué servicio deben prestar los municipios de más de 50.000 habitantes, además de los exigidos a los más pequeños?','["Transporte colectivo urbano de viajeros", "Biblioteca pública", "Instalaciones deportivas de uso público", "Alumbrado público"]'::jsonb,0,'Art. 26.1 d) LBRL','La biblioteca es obligatoria desde 5.000 habitantes, las instalaciones deportivas desde 20.000 y el alumbrado en todos.',null)
+('adm-cm:4-6977326aba','adm-cm',4,'¿Qué órgano es competente para exigir la responsabilidad criminal del Presidente y los demás miembros del Gobierno?','["El Congreso de los Diputados", "La Sala de lo Penal de la Audiencia Nacional", "La Sala de lo Penal del Tribunal Supremo", "El Tribunal Constitucional"]'::jsonb,2,'Art. 102.1 CE','Así lo dispone el art. 102.1 CE.',null)
 on conflict (id) do update set oposicion=excluded.oposicion,tema=excluded.tema,pregunta=excluded.pregunta,opciones=excluded.opciones,correcta=excluded.correcta,articulo=excluded.articulo,explicacion=excluded.explicacion,examen=excluded.examen;

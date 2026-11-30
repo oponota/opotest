@@ -51,12 +51,13 @@ grant execute on function public.mi_acceso() to authenticated;
 --   adm-cm: legislacion = temas 1-39 · completo = + informática y ofimática (todo)
 --   admin-navarra: legislacion = temas 1-23 · completo = + informática (hasta el 27) · premium = + aptitudes (todo)
 --   aux-junta-and: legislacion = temas 1-19 · completo = + informática y ofimática (todo)
+--   aux-gva: legislacion = temas 1-20 · completo = + informática (todo)
 create or replace function public.tema_maximo_op(op text)
 returns integer language sql stable security definer set search_path = '' as $$
   select case (public.mi_acceso_op(op)->>'plan')
     when 'prueba' then 999 when 'beta' then 999 when 'premium' then 999
     when 'completo' then case op when 'aux-age' then 28 when 'admin-navarra' then 27 else 999 end
-    when 'legislacion' then case op when 'aux-cm' then 15 when 'aux-age' then 20 when 'aux-ayto-mad' then 20 when 'aux-canarias' then 20 when 'adm-cm' then 39 when 'admin-navarra' then 23 when 'aux-junta-and' then 19 else 0 end
+    when 'legislacion' then case op when 'aux-cm' then 15 when 'aux-age' then 20 when 'aux-ayto-mad' then 20 when 'aux-canarias' then 20 when 'adm-cm' then 39 when 'admin-navarra' then 23 when 'aux-junta-and' then 19 when 'aux-gva' then 20 else 0 end
     else 0 end;
 $$;
 revoke execute on function public.tema_maximo_op(text) from public, anon;
@@ -80,6 +81,7 @@ create policy "Ver preguntas de mi plan" on public.preguntas
       when 'aux-canarias' then (select public.tema_maximo_op('aux-canarias'))
       when 'admin-navarra' then (select public.tema_maximo_op('admin-navarra'))
       when 'aux-junta-and' then (select public.tema_maximo_op('aux-junta-and'))
+      when 'aux-gva'      then (select public.tema_maximo_op('aux-gva'))
       else 0 end);
 
 -- Panel: dar acceso a mano a una oposición concreta
@@ -88,7 +90,7 @@ returns void language plpgsql security definer set search_path = '' as $$
 begin
   if not public.es_admin() then raise exception 'Solo administradores'; end if;
   if p not in ('legislacion','completo','premium') then raise exception 'Plan no válido'; end if;
-  if o not in ('aux-cm','aux-age','adm-cm','aux-ayto-mad','aux-canarias','admin-navarra','aux-junta-and') then raise exception 'Oposición no válida'; end if;
+  if o not in ('aux-cm','aux-age','adm-cm','aux-ayto-mad','aux-canarias','admin-navarra','aux-junta-and','aux-gva') then raise exception 'Oposición no válida'; end if;
   insert into public.compras (user_id, email_norm, plan, importe_cent, moneda, stripe_session, hasta, oposicion)
   values (public.usuario_por_email(e), public.normalizar_email(e), p, 0, 'eur', 'manual-' || gen_random_uuid(), h, o);
 end $$;

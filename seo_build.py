@@ -16,6 +16,7 @@ SLUGS = {
     'adm-cm': 'test-administrativo-comunidad-de-madrid',
     'admin-navarra': 'test-administrativo-gobierno-de-navarra',
     'aux-junta-and': 'test-auxiliar-administrativo-junta-de-andalucia',
+    'aux-gva': 'test-auxiliar-administrativo-generalitat-valenciana',
 }
 
 ESTILO = """
