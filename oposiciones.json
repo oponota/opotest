@@ -1844,5 +1844,233 @@
       }
     ],
     "enlacesTxt": "Bases y programa de la última convocatoria (245 plazas de turno libre, examen del 28 de noviembre de 2026). La siguiente aún no se ha publicado."
+  },
+  "aux-jcyl": {
+    "nombre": "Auxiliar Administrativo de la Junta de Castilla y León",
+    "corto": "Auxiliar · Junta de Castilla y León",
+    "grupo": "C2",
+    "ambito": "Castilla y León",
+    "eyebrow": "Cuerpo Auxiliar · Junta de Castilla y León",
+    "titulo": "Test de los 28 temas para la próxima convocatoria",
+    "sub": "Preguntas tipo examen de todo el programa, con cuatro opciones y cada una con su explicación y el artículo exacto, comprobada con los textos consolidados del BOE.",
+    "plazas": 362,
+    "plazasNota": "OEP 2024 y 2025, turno libre",
+    "examen": "",
+    "examenOficial": false,
+    "examenTxt": "Por convocar (OEP 2026)",
+    "examenLbl": "Examen",
+    "programa": "Resolución de 7 de enero de 2026 (BOCYL n.º 7, de 13/01/2026), anexo",
+    "temario": [
+      [
+        1,
+        "La Constitución Española"
+      ],
+      [
+        2,
+        "La Administración General del Estado: regulación y estructura"
+      ],
+      [
+        3,
+        "La Administración local y la organización territorial de Castilla y León"
+      ],
+      [
+        4,
+        "La Unión Europea y sus instituciones"
+      ],
+      [
+        5,
+        "El Estatuto de Autonomía de Castilla y León"
+      ],
+      [
+        6,
+        "Las Cortes de Castilla y León"
+      ],
+      [
+        7,
+        "Procurador del Común, Consejo Consultivo, Consejo de Cuentas y Consejo Económico y Social"
+      ],
+      [
+        8,
+        "El Gobierno de la Comunidad: Presidente, Junta y Consejeros"
+      ],
+      [
+        9,
+        "La Administración de la Comunidad de Castilla y León"
+      ],
+      [
+        10,
+        "El sector público de la Comunidad: Administración institucional y empresas públicas"
+      ],
+      [
+        11,
+        "Las fuentes del derecho administrativo"
+      ],
+      [
+        12,
+        "El acto administrativo, su revisión y los recursos administrativos"
+      ],
+      [
+        13,
+        "El procedimiento administrativo común"
+      ],
+      [
+        14,
+        "Los órganos administrativos y la atribución de competencias"
+      ],
+      [
+        15,
+        "El Estatuto Básico del Empleado Público"
+      ],
+      [
+        16,
+        "La Ley de la Función Pública de Castilla y León"
+      ],
+      [
+        17,
+        "Derecho de sindicación y de huelga e incompatibilidades"
+      ],
+      [
+        18,
+        "El presupuesto de la Comunidad de Castilla y León"
+      ],
+      [
+        19,
+        "Igualdad, violencia de género, discapacidad y dependencia"
+      ],
+      [
+        20,
+        "Derechos de las personas ante las Administraciones y atención al público"
+      ],
+      [
+        21,
+        "Las oficinas de asistencia en materia de registros de la Junta"
+      ],
+      [
+        22,
+        "Administración electrónica, información y atención al ciudadano (012 y portal web)"
+      ],
+      [
+        23,
+        "Transparencia, protección de datos y seguridad de la información"
+      ],
+      [
+        24,
+        "Documento, expediente y archivo"
+      ],
+      [
+        25,
+        "Informática básica y Windows 11"
+      ],
+      [
+        26,
+        "Word y Excel para Microsoft 365"
+      ],
+      [
+        27,
+        "Correo electrónico e Internet"
+      ],
+      [
+        28,
+        "Seguridad y salud en el puesto de trabajo"
+      ]
+    ],
+    "bloques": [
+      {
+        "nombre": "Legislación",
+        "desde": 1,
+        "hasta": 24
+      },
+      {
+        "nombre": "Informática",
+        "desde": 25,
+        "hasta": 27
+      },
+      {
+        "nombre": "Seguridad y salud",
+        "desde": 28,
+        "hasta": 28
+      }
+    ],
+    "sims": [
+      {
+        "id": "cyl-ej",
+        "nombre": "Ejercicio único",
+        "desc": "80 preguntas en 100 minutos: 60 de todo el programa y 20 de Word y Excel (tema 26); un error resta un cuarto de acierto. En el examen se puntúa de 0 a 100 y hay que sacar al menos 50.",
+        "n": 80,
+        "min": 100,
+        "ex": 1,
+        "desde": 1,
+        "hasta": 28,
+        "elegirTemas": false,
+        "equilibrar": true,
+        "pen": 4,
+        "escala": 100,
+        "cupos": [
+          {
+            "desde": 1,
+            "hasta": 25,
+            "n": 53
+          },
+          {
+            "desde": 26,
+            "hasta": 26,
+            "n": 22
+          },
+          {
+            "desde": 27,
+            "hasta": 28,
+            "n": 5
+          }
+        ]
+      },
+      {
+        "id": "cyl-teoria",
+        "nombre": "Legislación",
+        "desc": "60 preguntas de los temas 1 a 24 en 75 minutos; un error resta un cuarto de acierto.",
+        "n": 60,
+        "min": 75,
+        "ex": 2,
+        "desde": 1,
+        "hasta": 24,
+        "elegirTemas": true,
+        "equilibrar": true,
+        "pen": 4
+      }
+    ],
+    "faqExamen": "Ejercicio único tipo test de 80 preguntas con cuatro opciones en 100 minutos: 60 sobre el programa y 20 sobre supuestos de Word y Excel de Microsoft 365. Cada error resta un cuarto de acierto. Se puntúa de 0 a 100 y hay que sacar al menos 50. En la web la nota sale sobre 50 y también en la escala oficial.",
+    "planes": [
+      {
+        "id": "legislacion",
+        "nombre": "Legislación",
+        "temas": 24,
+        "desc": [
+          "Temas 1 a 24 (organización, derecho administrativo, función pública y atención al ciudadano)",
+          "Simulacro de legislación, con penalización",
+          "Modo práctica, repaso de fallos y gráfica de notas",
+          "Progreso guardado en tu cuenta"
+        ],
+        "precio": "11,99"
+      },
+      {
+        "id": "completo",
+        "nombre": "Completo",
+        "temas": 28,
+        "dest": true,
+        "desc": [
+          "Todo lo de Legislación",
+          "Informática: Windows 11, Word, Excel, correo e Internet (temas 25 a 27)",
+          "Seguridad y salud en el puesto de trabajo (tema 28)",
+          "Simulacro del ejercicio único completo"
+        ],
+        "precio": "14,99"
+      }
+    ],
+    "enlaces": [
+      {
+        "t": "Convocatoria y programa (Resolución de 7/01/2026, BOCYL n.º 7, de 13/01/2026)",
+        "u": "https://bocyl.jcyl.es/html/2026/01/13/html/BOCYL-D-13012026-7-5.do"
+      }
+    ],
+    "enlacesTxt": "Bases y programa de la última convocatoria (362 plazas de turno libre por las OEP de 2024 y 2025). La siguiente aún no se ha publicado."
   }
 }

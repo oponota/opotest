@@ -1629,6 +1629,14 @@ const BOC="https://www.gobiernodecanarias.org/boc/"; // normas de Canarias solo 
 const BOJA="https://www.juntadeandalucia.es/boja/"; // normas de Andalucía solo publicadas en el BOJA, sin anclas por artículo
 const DOGV="https://dogv.gva.es/es/eli/es-vc/"; // normas valencianas solo publicadas en el DOGV, sin anclas por artículo
 const NORMAS=[
+  // Auxiliar Administrativo de la Junta de Castilla y León (aux-jcyl): las normas de Castilla y León llevan «CyL» en la referencia
+  [/\bEACyL\b/,BOE_ELI+"lo/2007/11/30/14/con"],
+  [/\bLey 3\/2001 CyL\b/,"https://www.boe.es/eli/es-cl/l/2001/07/03/3/con"],[/\bLey 7\/2005 CyL\b/,"https://www.boe.es/eli/es-cl/l/2005/05/24/7/con"],
+  [/\bLey 2\/2006 CyL\b/,"https://www.boe.es/eli/es-cl/l/2006/05/03/2/con"],[/\bLey 2\/1994 CyL\b/,"https://www.boe.es/eli/es-cl/l/1994/03/09/2/con"],
+  [/\bLey 1\/2002 CyL\b/,"https://www.boe.es/eli/es-cl/l/2002/04/09/1/con"],[/\bLey 2\/2002 CyL\b/,"https://www.boe.es/eli/es-cl/l/2002/04/09/2/con"],
+  [/\bLey 13\/1990 CyL\b/,"https://www.boe.es/eli/es-cl/l/1990/11/28/13/con"],[/\bLey 2\/2010 CyL\b/,"https://www.boe.es/eli/es-cl/l/2010/03/11/2/con"],
+  [/\bLey 3\/2015 CyL\b/,"https://www.boe.es/eli/es-cl/l/2015/03/04/3/con"],[/\bLey 13\/2010 CyL\b/,"https://www.boe.es/eli/es-cl/l/2010/12/09/13/con"],
+  [/\bLO 11\/1985\b/,BOE_ELI+"lo/1985/08/02/11/con"],[/\bRDL 17\/1977\b/,BOE_ELI+"rdl/1977/03/04/17/con"],
   // Auxiliar Administrativo de la Generalitat Valenciana (aux-gva): las normas valencianas llevan «Comunitat Valenciana» en la referencia
   [/\bEACV\b/,"https://www.boe.es/buscar/act.php?id=BOE-A-1982-17235"],
   [/\bLey 5\/1983 Comunitat Valenciana\b/,"https://www.boe.es/buscar/act.php?id=BOE-A-1984-3460"],[/\bLey 4\/2021 Comunitat Valenciana\b/,"https://www.boe.es/buscar/act.php?id=BOE-A-2021-8880"],

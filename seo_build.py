@@ -17,6 +17,7 @@ SLUGS = {
     'admin-navarra': 'test-administrativo-gobierno-de-navarra',
     'aux-junta-and': 'test-auxiliar-administrativo-junta-de-andalucia',
     'aux-gva': 'test-auxiliar-administrativo-generalitat-valenciana',
+    'aux-jcyl': 'test-auxiliar-administrativo-junta-castilla-y-leon',
 }
 
 ESTILO = """
