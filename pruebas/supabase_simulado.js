@@ -33,6 +33,11 @@ window.supabase={createClient(){return{
     if(n==='registrar_error'){window.__errs=(window.__errs||[]);window.__errs.push(args);return Promise.resolve({error:null})}
     if(n==='admin_errores')return Promise.resolve({data:(window.__errs||[]).map(e=>({creado:new Date().toISOString(),email:'pepe@gmail.com',mensaje:e.m,contexto:e.c,agente:e.a})),error:null});
     if(+localStorage.getItem('mock-down'))return Promise.resolve({data:null,error:{message:'TypeError: Failed to fetch'}});
+    if(n==='registrar_dispositivo'){const L=s.disps=s.disps||[];const x=L.find(z=>z.disp===args.d);if(x){x.ultimo=new Date().toISOString();W(s);return Promise.resolve({data:{ok:true},error:null})}
+      if(L.length<3){L.push({disp:args.d,nombre:args.n,ultimo:new Date().toISOString()});W(s);return Promise.resolve({data:{ok:true},error:null})}
+      return Promise.resolve({data:{ok:false,maximo:3,dispositivos:L},error:null})}
+    if(n==='mis_dispositivos')return Promise.resolve({data:s.disps||[],error:null});
+    if(n==='quitar_dispositivo'){s.disps=(s.disps||[]).filter(z=>z.disp!==args.d);W(s);return Promise.resolve({data:null,error:null})}
     if(n==='percentil_aciertos')return Promise.resolve({data:[{percentil:62,usuarios:8}],error:null});
     if(n==='estado_web')return Promise.resolve({data:{beta:!!s.beta},error:null});
     if(n==='mi_acceso'||n==='mi_acceso_op'){let a=s.acc||{plan:null};if(s.beta&&!a.plan&&s.user)a={plan:'beta'};return Promise.resolve({data:a,error:null})}

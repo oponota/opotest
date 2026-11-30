@@ -513,6 +513,11 @@ label.chk input{margin-top:3px;width:18px;height:18px;accent-color:var(--ink)}
 .kpis.dos{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media (max-width:900px){.kpis.dos{grid-template-columns:1fr}}
 .hoy-extra{margin-top:18px}
+.disp-lista{display:flex;flex-direction:column;gap:10px}
+.disp-item{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px}
+.disp-item b{display:block}.disp-item .meta{font-size:13px}
+.disp-item .este{color:var(--teal);font-weight:600;font-size:13px;white-space:nowrap}
+#dlg-disp .dlg{display:flex;flex-direction:column;gap:14px}
 .aviso-semana{background:var(--surface);border-left:5px solid var(--teal);border-radius:var(--r);padding:16px 20px;margin-bottom:18px;display:flex;gap:12px 18px;align-items:center;justify-content:space-between;flex-wrap:wrap}
 .aviso-semana p{margin:0}
 .pf-semana{display:flex;flex-direction:column;gap:16px}
@@ -996,6 +1001,13 @@ html[data-tema="oscuro"] #op-form textarea{background:#fff;color:#052f2e}
             <p class="meta" style="margin:0">Para eliminar tu cuenta y todo tu progreso, pulsa «Cambiar contraseña» y abre «Eliminar mi cuenta».</p>
           </section>
         </div>
+        <div class="bloque">
+          <h2>Mis dispositivos</h2>
+          <section class="card">
+            <div id="pf-disp" class="disp-lista"></div>
+            <p class="meta" style="margin:12px 0 0">Tu cuenta se puede usar en 3 dispositivos como máximo. Si cambias de móvil u ordenador, quita aquí el que ya no uses.</p>
+          </section>
+        </div>
       </div>
     </div>
   </section>
@@ -1071,6 +1083,15 @@ html[data-tema="oscuro"] #op-form textarea{background:#fff;color:#052f2e}
   </form>
 </dialog>
 
+<dialog id="dlg-disp" aria-labelledby="disp-h">
+  <div class="dlg">
+    <h2 id="disp-h">Ya usas tu cuenta en 3 dispositivos</h2>
+    <p class="meta" style="margin:0">Cada cuenta es personal y se puede usar como mucho en 3 dispositivos. Para entrar desde este, cierra la sesión en uno de los otros (los que no uses en 30 días se liberan solos).</p>
+    <div id="disp-lista" class="disp-lista"></div>
+    <div id="disp-msg" class="msg hidden" role="status"></div>
+    <button type="button" class="ghost" id="disp-salir">Salir de esta cuenta</button>
+  </div>
+</dialog>
 <dialog id="dlg-wait" aria-labelledby="wait-h">
   <form class="dlg" id="f-wait" novalidate>
     <div class="row"><h2 id="wait-h">Avísame cuando esté lista</h2><button type="button" class="ghost small" id="wait-close" aria-label="Cerrar">Cerrar</button></div>
@@ -1960,7 +1981,7 @@ function setUser(u){
   if(u){$("who").textContent=u.email;$("ini").textContent=(u.email||"?").charAt(0).toUpperCase();$("acc-email").textContent=u.email;if(changed){
       // El progreso guardado en este navegador solo se mezcla si es de esta misma cuenta
       if(getLS(OWNER)!==u.id){DB=dbVacia();try{localStorage.setItem(KEY,"{}")}catch(e){}}
-      setLS(OWNER,u.id);pullAndMerge();refreshAccess().then(()=>{
+      setLS(OWNER,u.id);pullAndMerge();comprobarDispositivo();refreshAccess().then(()=>{
         if(/[?&]pago=ok/.test(location.search)){history.replaceState(null,"",location.pathname+location.hash);esperarPago()}
         else if(/[?&]pago=cancelado/.test(location.search)){history.replaceState(null,"",location.pathname+location.hash);showPlans("Has cancelado el pago. No se te ha cobrado nada.")}})}}
   else{setSync("");if(changed||ACC.plan){ACC={plan:null};Q=[];BYID={};borrarCopias();
@@ -2635,6 +2656,7 @@ async function renderPerfil(){
     return `<div class="pf-op"><h3>${esc(OPOS[op].corto||OPOS[op].nombre)}</h3><span class="estado${acc&&acc.plan?"":" sin"}">${esc(est)}</span><span class="meta">${nn?`${plural(nn,"respuesta","respuestas")} · ${Math.round(aa/nn*100)} % de aciertos`:"Aún sin practicar"}</span>${pfFecha(op)}<div class="pf-acc"><a class="primary small btn" href="#/o/${op}">${nn?"Seguir practicando":"Empezar"}</a>${acc&&!acc.plan&&!BETA?` <a class="ghost small btn" href="#/o/${op}" data-pf-planes="${op}">Ver planes</a>`:""}</div></div>`};
   renderSemana();
   $("pf-ops").innerHTML=ops.map(op=>tarjeta(op,undefined)).join("");
+  cargarMisDispositivos();
   $("pf-compras").innerHTML=`<p class="meta" style="margin:0">Cargando…</p>`;
   if(Date.now()-PF_T<1500)return;PF_T=Date.now();
   // acceso a cada oposición y compras, desde Supabase
@@ -2765,6 +2787,42 @@ $("compartir").addEventListener("click",async()=>{
     else{const u=URL.createObjectURL(blob),a=document.createElement("a");a.href=u;a.download=file.name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),2000)}
   }finally{b.disabled=false;b.textContent=t}
 });
+
+// ===== Límite de 3 dispositivos por cuenta (30/11/2026; supabase/17-dispositivos.sql) =====
+var DISP_KEY="oponota-disp";
+function miDisp(){let d="";try{d=localStorage.getItem(DISP_KEY)||""}catch(e){}
+  if(!d){d=(crypto.randomUUID?crypto.randomUUID():Date.now().toString(36)+Math.random().toString(36).slice(2,12));try{localStorage.setItem(DISP_KEY,d)}catch(e){}}return d}
+function nombreDisp(){const u=navigator.userAgent;
+  const nav=/Edg\//.test(u)?"Edge":/SamsungBrowser/.test(u)?"Samsung Internet":/OPR\//.test(u)?"Opera":/Firefox\//.test(u)?"Firefox":/CriOS|Chrome\//.test(u)?"Chrome":/Safari\//.test(u)?"Safari":"Navegador";
+  const so=/iPhone/.test(u)?"iPhone":/iPad/.test(u)?"iPad":/Android/.test(u)?"Android":/Windows/.test(u)?"Windows":/Mac OS X/.test(u)?"Mac":/Linux/.test(u)?"Linux":"";
+  return so?nav+" · "+so:nav}
+function cuandoDisp(t){const d=Math.round((Date.now()-new Date(t))/864e5);return d<=0?"hoy":d===1?"ayer":"hace "+d+" días"}
+async function comprobarDispositivo(){
+  if(!user||!sb)return;
+  let r;try{r=await sb.rpc("registrar_dispositivo",{d:miDisp(),n:nombreDisp()})}catch(e){return}
+  if(r.error||!r.data||r.data.ok!==false){if($("dlg-disp").open)$("dlg-disp").close();return}
+  pintarDispositivos($("disp-lista"),r.data.dispositivos||[],true);
+  if(!$("dlg-disp").open)$("dlg-disp").showModal();
+}
+function pintarDispositivos(el,lista,bloqueo){
+  const yo=miDisp();
+  el.innerHTML=lista.map(x=>`<div class="disp-item"><span><b>${esc(x.nombre||"Dispositivo")}</b><span class="meta">Último uso: ${cuandoDisp(x.ultimo)}</span></span>${x.disp===yo?'<span class="este">Este dispositivo</span>':`<button type="button" class="ghost small" data-quitar-disp="${esc(x.disp)}">${bloqueo?"Cerrar sesión ahí":"Quitar"}</button>`}</div>`).join("")||'<p class="meta" style="margin:0">Todavía no hay dispositivos registrados.</p>';
+}
+document.addEventListener("click",async e=>{
+  const b=e.target.closest("[data-quitar-disp]");if(!b||!sb)return;
+  b.disabled=true;
+  const r=await sb.rpc("quitar_dispositivo",{d:b.dataset.quitarDisp});
+  if(r.error){b.disabled=false;return}
+  if($("dlg-disp").open)comprobarDispositivo();else cargarMisDispositivos();
+});
+$("dlg-disp").addEventListener("cancel",e=>e.preventDefault());
+$("disp-salir").addEventListener("click",async()=>{$("dlg-disp").close();await sb.auth.signOut()});
+async function cargarMisDispositivos(){
+  const el=$("pf-disp");if(!el||!user||!sb)return;
+  let r;try{r=await sb.rpc("mis_dispositivos")}catch(e){return}
+  if(r.error){el.innerHTML='<p class="meta" style="margin:0">No se han podido cargar tus dispositivos.</p>';return}
+  pintarDispositivos(el,r.data||[],false);
+}
 function labOffline(){
   if(labOffline.hecho||!("serviceWorker" in navigator)||location.protocol!=="https:")return;labOffline.hecho=true;
   navigator.serviceWorker.register("sw.js").catch(()=>{});

@@ -207,6 +207,23 @@ async def main():
             await foto(pg, f'{disp}-perfil')
             comprobar(not err, f'perfil ({disp}): sin errores de JavaScript ({err[:1]})')
             await pg.close()
+        print('\n== Límite de 3 dispositivos ==')
+        otros = [{'disp': f'otro-disp-{i}xx', 'nombre': n, 'ultimo': '2026-11-29T10:00:00Z'} for i, n in enumerate(['Chrome · Windows', 'Safari · iPhone', 'Chrome · Android'])]
+        pg, err = await abrir(390, 844, {'beta': True, 'user': usuario, 'acc': {'plan': 'beta'}, 'disps': otros})
+        await pg.wait_for_timeout(900)
+        comprobar(await pg.evaluate("$('dlg-disp').open"), 'con 3 dispositivos ya usados, el 4.º no puede entrar')
+        comprobar(await pg.evaluate("document.querySelectorAll('#disp-lista [data-quitar-disp]').length") == 3, 'se puede cerrar la sesión en cualquiera de los otros 3')
+        await foto(pg, 'movil-limite-dispositivos', False)
+        await pg.click('#disp-lista [data-quitar-disp]')
+        await pg.wait_for_timeout(500)
+        comprobar(not await pg.evaluate("$('dlg-disp').open"), 'al quitar uno, entra con este dispositivo')
+        await pg.evaluate("location.hash='#/perfil'")
+        await pg.wait_for_timeout(700)
+        txt = await pg.inner_text('#pf-disp')
+        comprobar('este dispositivo' in txt.lower() and txt.lower().count('quitar') == 2, f'perfil: lista de mis dispositivos ({txt[:60]!r})')
+        comprobar(not err, f'dispositivos: sin errores de JavaScript ({err[:1]})')
+        await pg.close()
+
         print('\n== Planes tras pagar ==')
         for plan, visible, txt in [('prueba', True, 'en la prueba gratis se ven los planes'), ('legislacion', False, 'con un plan pagado no se ven los planes en Inicio'), ('completo', False, 'con el plan Completo no se ven los planes')]:
             pg, err = await abrir(1366, 900, {'beta': False, 'user': usuario, 'acc': {'plan': plan, 'hasta': '2027-12-31T22:59:59Z'},
