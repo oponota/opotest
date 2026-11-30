@@ -154,6 +154,8 @@ Estrategia: priorizar oposiciones con muchos aspirantes que OpositaTest no cubre
 
 Quién está trabajando ahora en qué. Apúntate antes de empezar algo grande (sobre todo si toca `template.html` o la base de datos) y bórrate al terminar.
 
+- 30/11/2026 · Edu (Claude) · Tres oposiciones nuevas, en este orden: Auxiliar Administrativo de la Junta de Andalucía (`aux-junta-and`, carpeta `andalucia/`), Auxiliar de la Generalitat Valenciana y Administrativo del Estado C1. Tocará `oposiciones.json`, `NORMAS` de `template.html`, `supabase/8-oposiciones.sql` y la tabla `preguntas`. Alex: avisa si vas a añadir alguna de estas.
+
 
 ## Registro de cambios
 
