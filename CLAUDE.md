@@ -179,6 +179,7 @@ Quién está trabajando ahora en qué. Apúntate antes de empezar algo grande (s
 
 Una línea por cambio importante, la más reciente arriba: fecha · quién · qué.
 
+- 06/12/2026 · Edu · Redes: vídeo «Así funciona OpoNota» (29 s) con capturas reales de la web y progreso de ejemplo (`redes/demo_capturas.py` + `redes/hacer_demo.py`), publicado en Instagram el 6/12 a las 22:00 y para fijar en el perfil.
 - 30/11/2026 · Alex · Publicada la oposición **Auxiliar Administrativo de la Junta de Castilla y León** (`aux-jcyl`): 1.467 preguntas (312 nuevas comprobadas en el BOE, `cyl/`), entrada en `oposiciones.json` con tres bloques, dos simulacros y dos planes, normas de CyL, LO 11/1985 y RDL 17/1977 en `NORMAS`, página para Google, `tema_maximo_op` (legislación hasta el 24) y política RLS, preguntas y precios en Supabase y pruebas en `probar_web.py`.
 - 30/11/2026 · Alex · Navarra: +75 preguntas en los temas 1, 4, 5, 15, 19 y 24 (LF 12/2019, LF 9/2026 de Archivos, LF 14/2004, Leyes 39 y 40/2015, LF 11/1992, LF 5/2018 y Windows 10), normas nuevas en `NORMAS` y RD 208/1996 (tipos de información) al tema 1. Total 1.960.
 - 30/11/2026 · Edu · Publicada la oposición **Auxiliar Administrativo de la Generalitat Valenciana** (`aux-gva`): 1.074 preguntas (194 nuevas comprobadas, `valencia/`), entrada en `oposiciones.json` con tres bloques, dos simulacros y dos planes, normas valencianas, DOGV y Ley 31/1995 en `NORMAS`, página para Google, `tema_maximo_op` (legislación hasta el 20) y política RLS aplicadas, preguntas y precios en Supabase y pruebas en `probar_web.py`.
