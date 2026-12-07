@@ -144,5 +144,42 @@ def como_funciona(od):
     pie(im, d, 2, 3, True); S.append(im)
     for i, im in enumerate(S): im.save(f'{od}/post-como-funciona-{i + 1}.jpg', quality=92)
 
+def oposiciones(od):
+    """Carrusel de la fijada «ta»: las oposiciones disponibles y las que vienen (portada: mosaico-3)."""
+    import json
+    ops = json.load(open(os.path.join(RAIZ, 'oposiciones.json')))
+    disp = [o['corto'] for k, o in ops.items() if os.path.exists(os.path.join(RAIZ, 'bancos', k + '.json')) or k == 'aux-cm']
+    prox = [o['corto'] for k, o in ops.items() if not (os.path.exists(os.path.join(RAIZ, 'bancos', k + '.json')) or k == 'aux-cm')]
+    S = []
+    im, d = lienzo()
+    y = titulo(d, [f'{len(disp)} OPOSICIONES', 'DISPONIBLES'], 130, 104)
+    y += 70
+    for c in disp:
+        cuerpo, _, sitio = c.partition(' · ')
+        d.ellipse([80, y + 14, 108, y + 42], fill=TEAL)
+        d.line([(87, y + 28), (93, y + 34), (102, y + 22)], fill=WHITE, width=4)
+        d.text((132, y), sitio or cuerpo, font=BODYS(44), fill=INK)
+        d.text((132 + d.textlength(sitio or cuerpo, font=BODYS(44)) + 18, y + 8), cuerpo.upper() if sitio else '', font=CONDB(34), fill=MUTED)
+        y += 88
+    pie(im, d, 0, 3); S.append(im)
+    im, d = lienzo()
+    y = titulo(d, ['PRÓXIMAMENTE'], 150, 118)
+    d.text((80, y + 10), 'Apúntate a la lista de espera en la web', font=BODYS(46), fill=MUTED)
+    y += 120
+    for c in prox:
+        d.rounded_rectangle([80, y, W - 80, y + 104], 26, fill=WHITE, outline=LINE, width=3)
+        d.text((120, y + 52), c, font=BODYS(46), fill=INK, anchor='lm'); y += 130
+    pie(im, d, 1, 3); S.append(im)
+    im, d = lienzo(True)
+    y = titulo(d, ['PRUÉBALA', 'GRATIS'], 220, 170, WHITE)
+    for k, ln in enumerate(['Tests y simulacros con el formato', 'del examen real, cada pregunta con', 'su artículo y enlace al BOE.']):
+        d.text((80, y + 60 + k * 62), ln, font=BODYS(48), fill=WHITE)
+    y += 320
+    cta = 'ENLACE EN LA BIO'
+    d.rounded_rectangle([80, y, 80 + d.textlength(cta, font=COND(60)) + 80, y + 104], 52, fill=MINT)
+    d.text((120, y + 52), cta, font=COND(60), fill=INK, anchor='lm')
+    pie(im, d, 2, 3, True); S.append(im)
+    for i, im in enumerate(S): im.save(f'{od}/post-oposiciones-{i + 1}.jpg', quality=92)
+
 if __name__ == '__main__':
-    od = sys.argv[1]; os.makedirs(od, exist_ok=True); ofrecemos(od); como_funciona(od)
+    od = sys.argv[1]; os.makedirs(od, exist_ok=True); ofrecemos(od); como_funciona(od); oposiciones(od)
