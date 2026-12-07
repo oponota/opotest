@@ -184,13 +184,13 @@
     "eyebrow": "Auxiliar Administrativo del Estado · C2 · Toda España",
     "titulo": "Test de Auxiliar Administrativo del Estado",
     "sub": "Preguntas tipo examen de los 28 temas del programa y psicotécnicos, cada una con su explicación: la legislación, con el artículo exacto y comprobada con los textos consolidados del BOE; la ofimática, con Windows 11 y Microsoft 365.",
-    "plazas": 1700,
-    "plazasNota": "última convocatoria",
+    "plazas": 1450,
+    "plazasNota": "convocatoria de 2026",
     "examen": "",
     "examenOficial": false,
-    "examenTxt": "Por convocar (OEP 2026)",
+    "examenTxt": "Por fijar (convocatoria de noviembre de 2026)",
     "examenLbl": "Examen",
-    "programa": "Resolución de 18 de diciembre de 2025 (BOE de 22 de diciembre), anexo I",
+    "programa": "Convocatoria de 2026 (BOE-A-2026-24839, BOE de 26 de noviembre de 2026)",
     "temario": [
       [
         1,
@@ -330,9 +330,9 @@
       {
         "id": "age-p1",
         "nombre": "Simulacro 1.ª parte",
-        "desc": "30 preguntas del bloque I (temas 1-16) y 30 psicotécnicas: 60 preguntas en 50 minutos. Cada fallo resta un tercio.",
+        "desc": "30 preguntas del bloque I (temas 1-16) y 30 psicotécnicas: 60 preguntas en 60 minutos. Cada fallo resta un tercio.",
         "n": 60,
-        "min": 50,
+        "min": 60,
         "ex": 1,
         "desde": 1,
         "hasta": 29,
@@ -354,9 +354,9 @@
       {
         "id": "age-p2",
         "nombre": "Simulacro 2.ª parte",
-        "desc": "Bloque II (temas 17-28): 50 preguntas en 40 minutos. Cada fallo resta un tercio.",
+        "desc": "Bloque II (temas 17-28): 50 preguntas en 50 minutos. Cada fallo resta un tercio.",
         "n": 50,
-        "min": 40,
+        "min": 50,
         "ex": 2,
         "desde": 17,
         "hasta": 28,
@@ -364,7 +364,7 @@
         "equilibrar": true
       }
     ],
-    "faqExamen": "Un ejercicio único tipo test de 90 minutos con dos partes que se hacen juntas. La primera tiene 60 preguntas: 30 del bloque I (organización pública) y 30 psicotécnicas. La segunda, 50 preguntas del bloque II (actividad administrativa y ofimática). Cada parte vale 50 puntos, hay que sacar al menos 25 en cada una y cada fallo resta un tercio de acierto. Los simulacros reparten los 90 minutos entre las dos partes.",
+    "faqExamen": "Un ejercicio único tipo test de 110 minutos con dos partes que se hacen juntas. La primera tiene 60 preguntas: 30 del bloque I (organización pública) y 30 psicotécnicas. La segunda, 50 preguntas del bloque II (actividad administrativa y ofimática). Cada parte vale 50 puntos, hay que sacar al menos 25 en cada una y cada fallo resta un tercio de acierto. Los simulacros reparten los 110 minutos entre las dos partes.",
     "planes": [
       {
         "id": "legislacion",
@@ -406,11 +406,15 @@
     ],
     "enlaces": [
       {
-        "t": "Última convocatoria en el BOE",
+        "t": "Convocatoria de 2026 en el BOE",
+        "u": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839"
+      },
+      {
+        "t": "Convocatoria anterior (2025) en el BOE",
         "u": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26262"
       }
     ],
-    "enlacesTxt": "Bases y programa de la última convocatoria. La de la Oferta de Empleo Público de 2026 aún no se ha publicado."
+    "enlacesTxt": "Bases y programa de la convocatoria de 2026 (OEP 2026): solicitudes en 20 días hábiles contados desde el día siguiente a su publicación (26 de noviembre de 2026)."
   },
   "adm-cm": {
     "nombre": "Administrativo de la Comunidad de Madrid",

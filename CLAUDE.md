@@ -80,7 +80,7 @@ Estrategia: priorizar oposiciones con muchos aspirantes que OpositaTest no cubre
 ## Convocatorias disponibles
 
 - **Auxiliar Administrativo C2 de la Comunidad de Madrid** (`aux-cm`). Orden 1628/2026, BOCM n.º 165 de 13/07/2026, con 673 plazas de acceso libre. Primer ejercicio: 40 preguntas más 5 de reserva, 45 min, temas 1 a 15. Segundo ejercicio: 30 preguntas más 5 de reserva, 35 min, ofimática (temas 16 a 21, Windows 11 y Microsoft 365). Cada ejercicio se puntúa de 0 a 50 y se supera con 25; un error resta 1/3. Examen previsto en junio de 2027.
-- **Auxiliar Administrativo del Estado C2** (`aux-age`). Última convocatoria: BOE-A-2025-26262, con 1.700 plazas libres. La OEP 2026 está aprobada (RD 387/2026), pero aún no hay convocatoria. Ejercicio único de 90 minutos:
+- **Auxiliar Administrativo del Estado C2** (`aux-age`). Convocatoria de 2026: BOE-A-2026-24839 (BOE de 26/11/2026, OEP 2026), con 1.450 plazas (la anterior, BOE-A-2025-26262, tenía 1.700); solicitudes en 20 días hábiles. Ejercicio único de 110 minutos:
   - 1.ª parte: 30 preguntas del bloque I (temas 1 a 16) y 30 psicotécnicos (tema 29 en la web);
   - 2.ª parte: 50 preguntas del bloque II (temas 17 a 28);
   - cada parte se puntúa de 0 a 50, hay que sacar 25 en cada una y un error resta 1/3.
@@ -172,13 +172,14 @@ Estrategia: priorizar oposiciones con muchos aspirantes que OpositaTest no cubre
 
 Quién está trabajando ahora en qué. Apúntate antes de empezar algo grande (sobre todo si toca `template.html` o la base de datos) y bórrate al terminar.
 
-- 30/11/2026 · Edu (Claude) · Oposiciones nuevas: Andalucía y Generalitat Valenciana ya publicadas; sigue el Administrativo del Estado C1. Tocará `oposiciones.json`, `NORMAS` de `template.html`, `supabase/8-oposiciones.sql` y la tabla `preguntas`. Alex: avisa si vas a añadir alguna de estas.
+- 07/12/2026 · Edu (Claude) · Oposiciones nuevas: **Administrativo del Estado C1** (`adm-age`, carpeta `c1age/`, en marcha), después **Auxiliar Administrativo del SAS** y **Celador**. Tocará `oposiciones.json`, `NORMAS` de `template.html`, `supabase/8-oposiciones.sql` y la tabla `preguntas`. Alex: avisa si vas a añadir alguna de estas.
 
 
 ## Registro de cambios
 
 Una línea por cambio importante, la más reciente arriba: fecha · quién · qué.
 
+- 07/12/2026 · Edu · Auxiliar del Estado actualizado a la convocatoria de 2026 (BOE-A-2026-24839, BOE de 26/11/2026): 1.450 plazas, ejercicio de 110 minutos (simulacros de 60 y 50 minutos) y enlaces nuevos.
 - 06/12/2026 · Edu · Redes: vídeo «Así funciona OpoNota» (29 s) con capturas reales de la web y progreso de ejemplo (`redes/demo_capturas.py` + `redes/hacer_demo.py`), publicado en Instagram el 6/12 a las 22:00 y para fijar en el perfil.
 - 30/11/2026 · Alex · Publicada la oposición **Auxiliar Administrativo de la Junta de Castilla y León** (`aux-jcyl`): 1.467 preguntas (312 nuevas comprobadas en el BOE, `cyl/`), entrada en `oposiciones.json` con tres bloques, dos simulacros y dos planes, normas de CyL, LO 11/1985 y RDL 17/1977 en `NORMAS`, página para Google, `tema_maximo_op` (legislación hasta el 24) y política RLS, preguntas y precios en Supabase y pruebas en `probar_web.py`.
 - 30/11/2026 · Alex · Navarra: +75 preguntas en los temas 1, 4, 5, 15, 19 y 24 (LF 12/2019, LF 9/2026 de Archivos, LF 14/2004, Leyes 39 y 40/2015, LF 11/1992, LF 5/2018 y Windows 10), normas nuevas en `NORMAS` y RD 208/1996 (tipos de información) al tema 1. Total 1.960.
